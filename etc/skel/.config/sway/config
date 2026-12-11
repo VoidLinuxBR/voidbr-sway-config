@@ -51,9 +51,10 @@ default_floating_border pixel 2
 #exec_always swaymsg gaps inner current set 10
 #exec_always swaymsg gaps outer current set 5
 
-# xdg-user
-exec --no-startup-id xdg-user-dirs-update
-exec --no-startup-id xdg-user-dirs-gtk-update
+# Pastas do usuário no idioma da sessão (xdg-user-dirs), uma depois da outra:
+# primeiro cria as pastas, depois os favoritos do Thunar (e pergunta se quer
+# renomear as pastas quando o idioma muda)
+exec --no-startup-id sh -c 'xdg-user-dirs-update; xdg-user-dirs-gtk-update'
 
 # Bordas das janelas
 default_border pixel 2

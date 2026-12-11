@@ -3,7 +3,7 @@
 #
 #   voidbr-sway-tweaks
 #   Created: seg 23 nov 2026 01:21:24 -04
-#   Updated: sex 11 dez 2026 00:16:19 -04
+#   Updated: sex 11 dez 2026 04:05:57 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -39,6 +39,10 @@
 #     login. A aba Teclado e touchpad fica com Num Lock, repetição e touchpad.
 #   - v1.5 (2026-12-11): Textos traduzidos (gettext, domínio voidbr-sway-tweaks): o app
 #     segue o idioma do sistema, como no Mango e no Enlightenment.
+#   - v1.6 (2026-12-11): O config do usuário passa a ter sempre a linha das pastas
+#     (xdg-user-dirs-update e depois xdg-user-dirs-gtk-update, uma depois da outra),
+#     inclusive depois do "Padrão Sway", que copia o config original sem ela. As duas
+#     linhas separadas antigas (rodavam ao mesmo tempo) viram essa linha só.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -115,7 +119,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.5"
+VERSAO = "1.6"
 APP_ID = "org.voidbr.SwayTweaks"
 
 HOME = os.path.expanduser("~")
@@ -129,6 +133,8 @@ SWAY_CONF = os.path.join(SWAY_DIR, "config")
 TWEAKS_CONF = os.path.join(SWAY_DIR, "config.d", "90-voidbr-tweaks.conf")
 INCLUDE = "include ~/.config/sway/config.d/*"
 EXEC_TECLADO = "exec_always /usr/local/bin/voidbr-session-keyboard -q sway"
+# pastas do usuário no idioma da sessão: primeiro as pastas, depois os favoritos do Thunar
+EXEC_PASTAS = "exec --no-startup-id sh -c 'xdg-user-dirs-update; xdg-user-dirs-gtk-update'"
 SWAY_ORIGINAL = "/etc/sway/config"
 WAYBAR_DIR = os.path.join(CONFIG, "waybar")
 WAYBAR_CSS = os.path.join(WAYBAR_DIR, "style.css")
@@ -418,7 +424,8 @@ def _sway_comando(cmd, e, vars_, caminho, profundidade):
 def sway_garantir_include():
     """O config do usuário precisa ler o config.d no fim (é o que deixa os
     ajustes valerem por cima). Desliga também o "exec_always swaymsg gaps"
-    antigo do skel, que desfazia os espaços a cada recarga."""
+    antigo do skel, que desfazia os espaços a cada recarga. Garante ainda as
+    linhas do teclado do sistema e das pastas do usuário (xdg-user-dirs)."""
     garantir_do_skel(SWAY_CONF, "sway/config")
     texto = ler_texto(SWAY_CONF)
     linhas = texto.splitlines()
@@ -428,6 +435,8 @@ def sway_garantir_include():
         if re.match(r"^\s*exec_always\s+swaymsg\s+gaps\s", linha):
             saida.append("# (desligado pelo voidbr-sway-tweaks) " + linha.strip())
             mudou = True
+        elif re.match(r"^\s*exec\s+(--no-startup-id\s+)?xdg-user-dirs-(gtk-)?update\s*$", linha):
+            mudou = True  # linhas separadas antigas: rodavam ao mesmo tempo; vira EXEC_PASTAS
         else:
             saida.append(linha)
     tem = any(re.match(r"^\s*include\s+(~|\$HOME|" + re.escape(HOME) + r")/\.config/sway/config\.d",
@@ -441,6 +450,11 @@ def sway_garantir_include():
             not any("voidbr-session-keyboard" in linha for linha in saida):
         saida += ["", "# Teclado do sistema (/etc/rc.conf), igual ao do terminal e da tela de login",
                   EXEC_TECLADO]
+        mudou = True
+    # pastas do usuário no idioma da sessão (o config original do Sway não tem)
+    if shutil.which("xdg-user-dirs-update") and \
+            not any("xdg-user-dirs-update;" in linha for linha in saida):
+        saida += ["", "# Pastas do usuário no idioma da sessão (xdg-user-dirs)", EXEC_PASTAS]
         mudou = True
     if mudou:
         gravar_texto(SWAY_CONF, "\n".join(saida).rstrip("\n") + "\n")

@@ -69,6 +69,12 @@ post_install() {
 			printf '\n# Ajustes do VoidBR Sway Tweaks (por último, valem por cima do resto)\ninclude ~/.config/sway/config.d/*\n' >>"$dir/config"
 		grep -q 'voidbr-session-keyboard' "$dir/config" ||
 			printf '\n# Teclado do sistema (/etc/rc.conf), igual ao do terminal e da tela de login\nexec_always /usr/local/bin/voidbr-session-keyboard -q sway\n' >>"$dir/config"
+		# pastas do usuário: as duas linhas separadas rodavam ao mesmo tempo
+		if grep -qE '^[[:space:]]*exec[[:space:]]+(--no-startup-id[[:space:]]+)?xdg-user-dirs-gtk-update[[:space:]]*$' "$dir/config"; then
+			sed -i -E \
+				-e "s|^[[:space:]]*exec[[:space:]]+(--no-startup-id[[:space:]]+)?xdg-user-dirs-update[[:space:]]*\$|exec --no-startup-id sh -c 'xdg-user-dirs-update; xdg-user-dirs-gtk-update'|" \
+				-e '/^[[:space:]]*exec[[:space:]]+(--no-startup-id[[:space:]]+)?xdg-user-dirs-gtk-update[[:space:]]*$/d' "$dir/config"
+		fi
 		[ -f "$dir/config.d/90-voidbr-tweaks.conf" ] &&
 			sed -i -E '/^[[:space:]]*xkb_(layout|variant|model|options)[[:space:]]/d' "$dir/config.d/90-voidbr-tweaks.conf"
 	done
