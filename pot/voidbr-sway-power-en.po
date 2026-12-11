@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-sway-power\n"
-"POT-Creation-Date: 2026-12-11 00:16-0400\n"
-"PO-Revision-Date: 2026-12-11 00:16-0400\n"
+"POT-Creation-Date: 2026-12-11 04:40-0400\n"
+"PO-Revision-Date: 2026-12-11 04:40-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: en <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: en\n"
@@ -14,22 +14,22 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/local/bin/voidbr-sway-power:23
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:23
 msgid "Bloquear"
 msgstr "Lock"
 
-#: usr/local/bin/voidbr-sway-power:25
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:25
 msgid "Sair"
 msgstr "Log out"
 
-#: usr/local/bin/voidbr-sway-power:27
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:27
 msgid "Suspender"
 msgstr "Suspend"
 
-#: usr/local/bin/voidbr-sway-power:29
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:29
 msgid "Reiniciar"
 msgstr "Restart"
 
-#: usr/local/bin/voidbr-sway-power:31
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:31
 msgid "Desligar"
 msgstr "Shut down"

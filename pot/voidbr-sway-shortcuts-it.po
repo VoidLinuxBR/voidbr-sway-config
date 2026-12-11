@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-sway-shortcuts\n"
-"POT-Creation-Date: 2026-12-11 00:16-0400\n"
-"PO-Revision-Date: 2026-12-11 00:16-0400\n"
+"POT-Creation-Date: 2026-12-11 04:40-0400\n"
+"PO-Revision-Date: 2026-12-11 04:40-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: it\n"
@@ -14,226 +14,226 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/local/bin/voidbr-sway-shortcuts:16
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:16
 msgid "Geral"
 msgstr "Generale"
 
-#: usr/local/bin/voidbr-sway-shortcuts:17
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:17
 msgid "Abrir terminal"
 msgstr "Apri il terminale"
 
-#: usr/local/bin/voidbr-sway-shortcuts:18
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:18
 msgid "Abrir lançador de aplicativos"
 msgstr "Apri il lanciatore di applicazioni"
 
-#: usr/local/bin/voidbr-sway-shortcuts:19
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:19
 msgid "Recarregar configuração do Sway"
 msgstr "Ricarica la configurazione di Sway"
 
-#: usr/local/bin/voidbr-sway-shortcuts:20
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:20
 msgid "Reiniciar o Sway"
 msgstr "Riavvia Sway"
 
-#: usr/local/bin/voidbr-sway-shortcuts:21
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:21
 msgid "Encerrar sessão do Sway"
 msgstr "Termina la sessione di Sway"
 
-#: usr/local/bin/voidbr-sway-shortcuts:22
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:22
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "Apri VoidBR Sway Tweaks"
 
-#: usr/local/bin/voidbr-sway-shortcuts:23
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:23
 msgid "Fechar janela em foco"
 msgstr "Chiudi la finestra attiva"
 
-#: usr/local/bin/voidbr-sway-shortcuts:24
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:24
 msgid "Bloquear tela"
 msgstr "Blocca lo schermo"
 
-#: usr/local/bin/voidbr-sway-shortcuts:25
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:25
 msgid "Capturar tela"
 msgstr "Cattura lo schermo"
 
-#: usr/local/bin/voidbr-sway-shortcuts:27
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:27
 msgid "Foco"
 msgstr "Focus"
 
-#: usr/local/bin/voidbr-sway-shortcuts:28 usr/local/bin/voidbr-sway-shortcuts:32
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:28 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:32
 msgid "Mover foco para a esquerda"
 msgstr "Sposta il focus a sinistra"
 
-#: usr/local/bin/voidbr-sway-shortcuts:29 usr/local/bin/voidbr-sway-shortcuts:33
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:29 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:33
 msgid "Mover foco para baixo"
 msgstr "Sposta il focus in basso"
 
-#: usr/local/bin/voidbr-sway-shortcuts:30 usr/local/bin/voidbr-sway-shortcuts:34
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:30 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:34
 msgid "Mover foco para cima"
 msgstr "Sposta il focus in alto"
 
-#: usr/local/bin/voidbr-sway-shortcuts:31 usr/local/bin/voidbr-sway-shortcuts:35
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:31 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:35
 msgid "Mover foco para a direita"
 msgstr "Sposta il focus a destra"
 
-#: usr/local/bin/voidbr-sway-shortcuts:36
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:36
 msgid "Mover foco para o contêiner pai"
 msgstr "Sposta il focus al contenitore padre"
 
-#: usr/local/bin/voidbr-sway-shortcuts:37
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:37
 msgid "Alternar para a janela anterior"
 msgstr "Passa alla finestra precedente"
 
-#: usr/local/bin/voidbr-sway-shortcuts:39
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:39
 msgid "Mover Janelas"
 msgstr "Sposta finestre"
 
-#: usr/local/bin/voidbr-sway-shortcuts:40 usr/local/bin/voidbr-sway-shortcuts:44
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:40 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:44
 msgid "Mover janela para a esquerda"
 msgstr "Sposta la finestra a sinistra"
 
-#: usr/local/bin/voidbr-sway-shortcuts:41 usr/local/bin/voidbr-sway-shortcuts:45
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:41 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:45
 msgid "Mover janela para baixo"
 msgstr "Sposta la finestra in basso"
 
-#: usr/local/bin/voidbr-sway-shortcuts:42 usr/local/bin/voidbr-sway-shortcuts:46
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:42 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:46
 msgid "Mover janela para cima"
 msgstr "Sposta la finestra in alto"
 
-#: usr/local/bin/voidbr-sway-shortcuts:43 usr/local/bin/voidbr-sway-shortcuts:47
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:43 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:47
 msgid "Mover janela para a direita"
 msgstr "Sposta la finestra a destra"
 
-#: usr/local/bin/voidbr-sway-shortcuts:49
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:49
 msgid "Layouts"
 msgstr "Layout"
 
-#: usr/local/bin/voidbr-sway-shortcuts:50
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:50
 msgid "Divisão horizontal"
 msgstr "Divisione orizzontale"
 
-#: usr/local/bin/voidbr-sway-shortcuts:51
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:51
 msgid "Divisão vertical"
 msgstr "Divisione verticale"
 
-#: usr/local/bin/voidbr-sway-shortcuts:52
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:52
 msgid "Layout empilhado"
 msgstr "Layout impilato"
 
-#: usr/local/bin/voidbr-sway-shortcuts:53
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:53
 msgid "Layout em abas"
 msgstr "Layout a schede"
 
-#: usr/local/bin/voidbr-sway-shortcuts:54
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:54
 msgid "Alternar modo de divisão"
 msgstr "Cambia la modalità di divisione"
 
-#: usr/local/bin/voidbr-sway-shortcuts:55
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:55
 msgid "Alternar tela cheia"
 msgstr "Attiva/disattiva schermo intero"
 
-#: usr/local/bin/voidbr-sway-shortcuts:56
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:56
 msgid "Alternar modo flutuante"
 msgstr "Attiva/disattiva modalità flottante"
 
-#: usr/local/bin/voidbr-sway-shortcuts:57
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:57
 msgid "Alternar modo de foco"
 msgstr "Cambia la modalità focus"
 
-#: usr/local/bin/voidbr-sway-shortcuts:59
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:59
 msgid "Scratchpad"
 msgstr "Scratchpad"
 
-#: usr/local/bin/voidbr-sway-shortcuts:60
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:60
 msgid "Enviar janela para o scratchpad"
 msgstr "Invia la finestra allo scratchpad"
 
-#: usr/local/bin/voidbr-sway-shortcuts:61
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:61
 msgid "Exibir scratchpad"
 msgstr "Mostra lo scratchpad"
 
-#: usr/local/bin/voidbr-sway-shortcuts:63
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:63
 msgid "Áreas de Trabalho"
 msgstr "Aree di lavoro"
 
-#: usr/local/bin/voidbr-sway-shortcuts:64
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:64
 msgid "Alternar área de trabalho"
 msgstr "Cambia area di lavoro"
 
-#: usr/local/bin/voidbr-sway-shortcuts:65
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:65
 msgid "Mover janela para a área de trabalho"
 msgstr "Sposta la finestra nell'area di lavoro"
 
-#: usr/local/bin/voidbr-sway-shortcuts:67
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:67
 msgid "Redimensionamento"
 msgstr "Ridimensionamento"
 
-#: usr/local/bin/voidbr-sway-shortcuts:68
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:68
 msgid "Entrar no modo de redimensionamento"
 msgstr "Entra nella modalità di ridimensionamento"
 
-#: usr/local/bin/voidbr-sway-shortcuts:69 usr/local/bin/voidbr-sway-shortcuts:84
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:69 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:84
 msgid "Redimensionar janela"
 msgstr "Ridimensiona la finestra"
 
-#: usr/local/bin/voidbr-sway-shortcuts:70
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:70
 msgid "Sair do modo de redimensionamento"
 msgstr "Esci dalla modalità di ridimensionamento"
 
-#: usr/local/bin/voidbr-sway-shortcuts:72
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:72
 msgid "Multimídia"
 msgstr "Multimedia"
 
-#: usr/local/bin/voidbr-sway-shortcuts:73
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:73
 msgid "Aumentar volume"
 msgstr "Alza il volume"
 
-#: usr/local/bin/voidbr-sway-shortcuts:74
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:74
 msgid "Diminuir volume"
 msgstr "Abbassa il volume"
 
-#: usr/local/bin/voidbr-sway-shortcuts:75
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:75
 msgid "Ativar/Desativar mudo"
 msgstr "Attiva/disattiva muto"
 
-#: usr/local/bin/voidbr-sway-shortcuts:76
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:76
 msgid "Reproduzir/Pausar"
 msgstr "Riproduci/Pausa"
 
-#: usr/local/bin/voidbr-sway-shortcuts:77
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:77
 msgid "Próxima faixa"
 msgstr "Traccia successiva"
 
-#: usr/local/bin/voidbr-sway-shortcuts:78
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:78
 msgid "Faixa anterior"
 msgstr "Traccia precedente"
 
-#: usr/local/bin/voidbr-sway-shortcuts:79
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:79
 msgid "Aumentar brilho"
 msgstr "Aumenta la luminosità"
 
-#: usr/local/bin/voidbr-sway-shortcuts:80
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:80
 msgid "Diminuir brilho"
 msgstr "Diminuisci la luminosità"
 
-#: usr/local/bin/voidbr-sway-shortcuts:82
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:82
 msgid "Mouse"
 msgstr "Mouse"
 
-#: usr/local/bin/voidbr-sway-shortcuts:83
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:83
 msgid "Mover janela"
 msgstr "Sposta finestra"
 
-#: usr/local/bin/voidbr-sway-shortcuts:86
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:86
 msgid "VoidBR"
 msgstr "VoidBR"
 
-#: usr/local/bin/voidbr-sway-shortcuts:87 usr/local/bin/voidbr-sway-shortcuts:103 usr/local/bin/voidbr-sway-shortcuts:114
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:87 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:103 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:114
 msgid "Atalhos do VoidBR Sway"
 msgstr "Scorciatoie di VoidBR Sway"
 
-#: usr/local/bin/voidbr-sway-shortcuts:125
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:125
 msgid "Pesquisar atalhos..."
 msgstr "Cerca scorciatoie..."
 
-#: usr/local/bin/voidbr-sway-shortcuts:163
+#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:163
 msgid "Fechar"
 msgstr "Chiudi"
