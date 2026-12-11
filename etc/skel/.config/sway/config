@@ -15,7 +15,7 @@ bindsym $mod+Shift+q kill
 # Recarregar / sair
 bindsym $mod+Shift+c reload
 bindsym $mod+Shift+r restart
-bindsym $mod+Shift+e exec swaynag -t warning -m 'Sair do Sway?' -b 'Sim' 'swaymsg exit'
+bindsym $mod+Shift+e exec /usr/local/bin/voidbr-sway-exit
 
 # Foco com hjkl
 bindsym $mod+h focus left
@@ -119,8 +119,9 @@ input type:touchpad {
 }
 
 # Screenshots
-bindsym Print exec mkdir -p ~/Imagens/Screenshots && grim ~/Imagens/Screenshots/screenshot-$(date +'%Y-%m-%d-%H%M%S').png
-bindsym Shift+Print exec mkdir -p ~/Imagens/Screenshots && grim -g "$(slurp)" ~/Imagens/Screenshots/screenshot-$(date +'%Y-%m-%d-%H%M%S').png
+# pasta de imagens no idioma do usuário (xdg-user-dirs): Imagens, Pictures, Bilder...
+bindsym Print exec d="$(xdg-user-dir PICTURES)/Screenshots" && mkdir -p "$d" && grim "$d/screenshot-$(date +'%Y-%m-%d-%H%M%S').png"
+bindsym Shift+Print exec d="$(xdg-user-dir PICTURES)/Screenshots" && mkdir -p "$d" && grim -g "$(slurp)" "$d/screenshot-$(date +'%Y-%m-%d-%H%M%S').png"
 bindsym Ctrl+Print exec grim -g "$(slurp)" - | wl-copy
 
 # Áudio

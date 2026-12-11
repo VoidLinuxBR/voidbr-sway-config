@@ -1,0 +1,23 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-sway-exit package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-sway-exit\n"
+"POT-Creation-Date: 2026-12-11 00:16-0400\n"
+"PO-Revision-Date: 2026-12-11 00:16-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/local/bin/voidbr-sway-exit:13
+msgid "Sair do Sway?"
+msgstr "Sway beenden?"
+
+#: usr/local/bin/voidbr-sway-exit:13
+msgid "Sim, sair"
+msgstr "Ja, beenden"

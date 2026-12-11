@@ -1,0 +1,239 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-sway-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-sway-shortcuts\n"
+"POT-Creation-Date: 2026-12-11 00:16-0400\n"
+"PO-Revision-Date: 2026-12-11 00:16-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-sway-shortcuts:16
+msgid "Geral"
+msgstr "一般"
+
+#: usr/local/bin/voidbr-sway-shortcuts:17
+msgid "Abrir terminal"
+msgstr "開啟終端機"
+
+#: usr/local/bin/voidbr-sway-shortcuts:18
+msgid "Abrir lançador de aplicativos"
+msgstr "開啟應用程式啟動器"
+
+#: usr/local/bin/voidbr-sway-shortcuts:19
+msgid "Recarregar configuração do Sway"
+msgstr "重新載入 Sway 設定"
+
+#: usr/local/bin/voidbr-sway-shortcuts:20
+msgid "Reiniciar o Sway"
+msgstr "重新啟動 Sway"
+
+#: usr/local/bin/voidbr-sway-shortcuts:21
+msgid "Encerrar sessão do Sway"
+msgstr "結束 Sway 工作階段"
+
+#: usr/local/bin/voidbr-sway-shortcuts:22
+msgid "Abrir o VoidBR Sway Tweaks"
+msgstr "開啟 VoidBR Sway Tweaks"
+
+#: usr/local/bin/voidbr-sway-shortcuts:23
+msgid "Fechar janela em foco"
+msgstr "關閉目前視窗"
+
+#: usr/local/bin/voidbr-sway-shortcuts:24
+msgid "Bloquear tela"
+msgstr "鎖定螢幕"
+
+#: usr/local/bin/voidbr-sway-shortcuts:25
+msgid "Capturar tela"
+msgstr "截圖"
+
+#: usr/local/bin/voidbr-sway-shortcuts:27
+msgid "Foco"
+msgstr "焦點"
+
+#: usr/local/bin/voidbr-sway-shortcuts:28 usr/local/bin/voidbr-sway-shortcuts:32
+msgid "Mover foco para a esquerda"
+msgstr "焦點左移"
+
+#: usr/local/bin/voidbr-sway-shortcuts:29 usr/local/bin/voidbr-sway-shortcuts:33
+msgid "Mover foco para baixo"
+msgstr "焦點下移"
+
+#: usr/local/bin/voidbr-sway-shortcuts:30 usr/local/bin/voidbr-sway-shortcuts:34
+msgid "Mover foco para cima"
+msgstr "焦點上移"
+
+#: usr/local/bin/voidbr-sway-shortcuts:31 usr/local/bin/voidbr-sway-shortcuts:35
+msgid "Mover foco para a direita"
+msgstr "焦點右移"
+
+#: usr/local/bin/voidbr-sway-shortcuts:36
+msgid "Mover foco para o contêiner pai"
+msgstr "焦點移到上層容器"
+
+#: usr/local/bin/voidbr-sway-shortcuts:37
+msgid "Alternar para a janela anterior"
+msgstr "切換到上一個視窗"
+
+#: usr/local/bin/voidbr-sway-shortcuts:39
+msgid "Mover Janelas"
+msgstr "移動視窗"
+
+#: usr/local/bin/voidbr-sway-shortcuts:40 usr/local/bin/voidbr-sway-shortcuts:44
+msgid "Mover janela para a esquerda"
+msgstr "視窗左移"
+
+#: usr/local/bin/voidbr-sway-shortcuts:41 usr/local/bin/voidbr-sway-shortcuts:45
+msgid "Mover janela para baixo"
+msgstr "視窗下移"
+
+#: usr/local/bin/voidbr-sway-shortcuts:42 usr/local/bin/voidbr-sway-shortcuts:46
+msgid "Mover janela para cima"
+msgstr "視窗上移"
+
+#: usr/local/bin/voidbr-sway-shortcuts:43 usr/local/bin/voidbr-sway-shortcuts:47
+msgid "Mover janela para a direita"
+msgstr "視窗右移"
+
+#: usr/local/bin/voidbr-sway-shortcuts:49
+msgid "Layouts"
+msgstr "版面配置"
+
+#: usr/local/bin/voidbr-sway-shortcuts:50
+msgid "Divisão horizontal"
+msgstr "水平分割"
+
+#: usr/local/bin/voidbr-sway-shortcuts:51
+msgid "Divisão vertical"
+msgstr "垂直分割"
+
+#: usr/local/bin/voidbr-sway-shortcuts:52
+msgid "Layout empilhado"
+msgstr "堆疊版面"
+
+#: usr/local/bin/voidbr-sway-shortcuts:53
+msgid "Layout em abas"
+msgstr "分頁版面"
+
+#: usr/local/bin/voidbr-sway-shortcuts:54
+msgid "Alternar modo de divisão"
+msgstr "切換分割模式"
+
+#: usr/local/bin/voidbr-sway-shortcuts:55
+msgid "Alternar tela cheia"
+msgstr "切換全螢幕"
+
+#: usr/local/bin/voidbr-sway-shortcuts:56
+msgid "Alternar modo flutuante"
+msgstr "切換浮動模式"
+
+#: usr/local/bin/voidbr-sway-shortcuts:57
+msgid "Alternar modo de foco"
+msgstr "切換焦點模式"
+
+#: usr/local/bin/voidbr-sway-shortcuts:59
+msgid "Scratchpad"
+msgstr "暫存區"
+
+#: usr/local/bin/voidbr-sway-shortcuts:60
+msgid "Enviar janela para o scratchpad"
+msgstr "將視窗送到暫存區"
+
+#: usr/local/bin/voidbr-sway-shortcuts:61
+msgid "Exibir scratchpad"
+msgstr "顯示暫存區"
+
+#: usr/local/bin/voidbr-sway-shortcuts:63
+msgid "Áreas de Trabalho"
+msgstr "工作區"
+
+#: usr/local/bin/voidbr-sway-shortcuts:64
+msgid "Alternar área de trabalho"
+msgstr "切換工作區"
+
+#: usr/local/bin/voidbr-sway-shortcuts:65
+msgid "Mover janela para a área de trabalho"
+msgstr "將視窗移到工作區"
+
+#: usr/local/bin/voidbr-sway-shortcuts:67
+msgid "Redimensionamento"
+msgstr "調整大小"
+
+#: usr/local/bin/voidbr-sway-shortcuts:68
+msgid "Entrar no modo de redimensionamento"
+msgstr "進入調整大小模式"
+
+#: usr/local/bin/voidbr-sway-shortcuts:69 usr/local/bin/voidbr-sway-shortcuts:84
+msgid "Redimensionar janela"
+msgstr "調整視窗大小"
+
+#: usr/local/bin/voidbr-sway-shortcuts:70
+msgid "Sair do modo de redimensionamento"
+msgstr "結束調整大小模式"
+
+#: usr/local/bin/voidbr-sway-shortcuts:72
+msgid "Multimídia"
+msgstr "多媒體"
+
+#: usr/local/bin/voidbr-sway-shortcuts:73
+msgid "Aumentar volume"
+msgstr "提高音量"
+
+#: usr/local/bin/voidbr-sway-shortcuts:74
+msgid "Diminuir volume"
+msgstr "降低音量"
+
+#: usr/local/bin/voidbr-sway-shortcuts:75
+msgid "Ativar/Desativar mudo"
+msgstr "靜音/取消靜音"
+
+#: usr/local/bin/voidbr-sway-shortcuts:76
+msgid "Reproduzir/Pausar"
+msgstr "播放/暫停"
+
+#: usr/local/bin/voidbr-sway-shortcuts:77
+msgid "Próxima faixa"
+msgstr "下一首"
+
+#: usr/local/bin/voidbr-sway-shortcuts:78
+msgid "Faixa anterior"
+msgstr "上一首"
+
+#: usr/local/bin/voidbr-sway-shortcuts:79
+msgid "Aumentar brilho"
+msgstr "提高亮度"
+
+#: usr/local/bin/voidbr-sway-shortcuts:80
+msgid "Diminuir brilho"
+msgstr "降低亮度"
+
+#: usr/local/bin/voidbr-sway-shortcuts:82
+msgid "Mouse"
+msgstr "滑鼠"
+
+#: usr/local/bin/voidbr-sway-shortcuts:83
+msgid "Mover janela"
+msgstr "移動視窗"
+
+#: usr/local/bin/voidbr-sway-shortcuts:86
+msgid "VoidBR"
+msgstr "VoidBR"
+
+#: usr/local/bin/voidbr-sway-shortcuts:87 usr/local/bin/voidbr-sway-shortcuts:103 usr/local/bin/voidbr-sway-shortcuts:114
+msgid "Atalhos do VoidBR Sway"
+msgstr "VoidBR Sway 快速鍵"
+
+#: usr/local/bin/voidbr-sway-shortcuts:125
+msgid "Pesquisar atalhos..."
+msgstr "搜尋快速鍵..."
+
+#: usr/local/bin/voidbr-sway-shortcuts:163
+msgid "Fechar"
+msgstr "關閉"

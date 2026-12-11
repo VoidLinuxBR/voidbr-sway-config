@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# ====================================================================
+# VoidBR Sway - Menu de energia (nwg-bar) com os nomes traduzidos
+# Gera o modelo do nwg-bar no idioma da sessão (~/.cache/voidbr) e abre.
+# Created: sex 11 dez 2026 00:16:19 -04
+# Updated: sex 11 dez 2026 00:16:19 -04
+# Version: 1.0.0
+# ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-sway-power.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-sway-power
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+json_esc() { local s="$1"; s="${s//\\/\\\\}"; s="${s//\"/\\\"}"; printf '%s' "$s"; }
+
+# já aberto: fecha
+pkill -x nwg-bar && exit 0
+
+modelo="${XDG_CACHE_HOME:-$HOME/.cache}/voidbr/nwg-bar.json"
+mkdir -p "${modelo%/*}"
+item() { printf '  {"label": "%s", "exec": "%s", "icon": "%s"}' "$(json_esc "$1")" "$2" "$3"; }
+{
+	echo '['
+	item "$(gettext 'Bloquear')" "swaylock -f -c 000000" system-lock-screen
+	echo ','
+	item "$(gettext 'Sair')" "swaymsg exit" system-log-out
+	echo ','
+	item "$(gettext 'Suspender')" "loginctl suspend" system-suspend
+	echo ','
+	item "$(gettext 'Reiniciar')" "loginctl reboot" system-reboot
+	echo ','
+	item "$(gettext 'Desligar')" "loginctl poweroff" system-shutdown
+	printf '\n]\n'
+} >"$modelo"
+
+exec nwg-bar -t "$modelo"

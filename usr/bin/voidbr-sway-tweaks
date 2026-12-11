@@ -3,7 +3,7 @@
 #
 #   voidbr-sway-tweaks
 #   Created: seg 23 nov 2026 01:21:24 -04
-#   Updated: qui 10 dez 2026 23:59:20 -04
+#   Updated: sex 11 dez 2026 00:16:19 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -37,6 +37,8 @@
 #     O layout do teclado passa a ser o do sistema (/etc/rc.conf), fonte única do
 #     VoidBR: o voidbr-session-keyboard gera o config.d/10-voidbr-keyboard.conf a cada
 #     login. A aba Teclado e touchpad fica com Num Lock, repetição e touchpad.
+#   - v1.5 (2026-12-11): Textos traduzidos (gettext, domínio voidbr-sway-tweaks): o app
+#     segue o idioma do sistema, como no Mango e no Enlightenment.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -103,10 +105,17 @@ import subprocess
 import sys
 import threading
 
+# Tradução (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-sway-tweaks.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-sway-tweaks", "/usr/share/locale")
+gettext.textdomain("voidbr-sway-tweaks")
+_ = gettext.gettext
+
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.4"
+VERSAO = "1.5"
 APP_ID = "org.voidbr.SwayTweaks"
 
 HOME = os.path.expanduser("~")
@@ -133,8 +142,8 @@ TELA_MIN, TELA_MAX = 80, 200  # "Escala da interface" (output * scale), em %
 PAPEL_PASTAS = ["/usr/share/backgrounds/voidbr", os.path.join(DADOS, "backgrounds")]
 PAPEL_VOIDBR = os.path.join(DADOS, "backgrounds", "void.png")
 PAPEL_EXT = (".avif", ".jpg", ".jpeg", ".png", ".webp", ".jxl", ".svg")
-PAPEL_MODOS = [("fill", "Preencher (corta as sobras)"), ("fit", "Caber (sem cortar)"),
-               ("stretch", "Esticar"), ("center", "Centralizar"), ("tile", "Lado a lado")]
+PAPEL_MODOS = [("fill", _("Preencher (corta as sobras)")), ("fit", _("Caber (sem cortar)")),
+               ("stretch", _("Esticar")), ("center", _("Centralizar")), ("tile", _("Lado a lado"))]
 
 PASTAS_TEMAS = ["/usr/share/themes", os.path.join(HOME, ".themes"),
                 os.path.join(DADOS, "themes")]
@@ -152,39 +161,39 @@ VOIDBR_APARENCIA = {
     "escuro": True,
 }
 
-BORDAS = [("pixel", "Só a borda (sem barra de título)"), ("normal", "Com barra de título"),
-          ("none", "Sem borda")]
-LAYOUTS_SWAY = [("default", "Lado a lado (divide a tela)"), ("tabbed", "Em abas"),
-                ("stacking", "Empilhado")]
+BORDAS = [("pixel", _("Só a borda (sem barra de título)")), ("normal", _("Com barra de título")),
+          ("none", _("Sem borda"))]
+LAYOUTS_SWAY = [("default", _("Lado a lado (divide a tela)")), ("tabbed", _("Em abas")),
+                ("stacking", _("Empilhado"))]
 # cor da janela em foco: (chave, rótulo, cor) — cor None = padrão do próprio sway
 CORES = [
-    ("sway", "Padrão do Sway (azul acinzentado)", None),
-    ("blue", "Azul Tokyo Night", "#7aa2f7"),
-    ("cyan", "Ciano", "#7dcfff"),
-    ("green", "Verde", "#9ece6a"),
-    ("magenta", "Lilás", "#bb9af7"),
-    ("orange", "Laranja", "#ff9e64"),
-    ("red", "Vermelho", "#f7768e"),
+    ("sway", _("Padrão do Sway (azul acinzentado)"), None),
+    ("blue", _("Azul Tokyo Night"), "#7aa2f7"),
+    ("cyan", _("Ciano"), "#7dcfff"),
+    ("green", _("Verde"), "#9ece6a"),
+    ("magenta", _("Lilás"), "#bb9af7"),
+    ("orange", _("Laranja"), "#ff9e64"),
+    ("red", _("Vermelho"), "#f7768e"),
 ]
-ESTILOS = [("ilha", "Ilha VoidBR (flutuante, cantos arredondados)"),
-           ("inteira", "Inteira (de ponta a ponta, colada na borda)")]
-POSICOES = [("top", "Em cima"), ("bottom", "Embaixo")]
-FORMATOS_AREAS = [("{icon}", "Ícones (padrão VoidBR)"), ("{value}", "Número e nome (1:Web)"),
-                  ("{name}", "Só o nome (Web)")]
+ESTILOS = [("ilha", _("Ilha VoidBR (flutuante, cantos arredondados)")),
+           ("inteira", _("Inteira (de ponta a ponta, colada na borda)"))]
+POSICOES = [("top", _("Em cima")), ("bottom", _("Embaixo"))]
+FORMATOS_AREAS = [("{icon}", _("Ícones (padrão VoidBR)")), ("{value}", _("Número e nome (1:Web)")),
+                  ("{name}", _("Só o nome (Web)"))]
 
 # módulos da Waybar: (nome, seção padrão, título, dica)
 MODULOS = [
-    ("sway/window", "modules-center", "Título da janela", "nome da janela em foco no meio "
-                                                          "da barra"),
-    ("custom/menu", "modules-right", "Botão de aplicativos", "abre a grade de apps (nwggrid)"),
-    ("custom/help", "modules-right", "Botão de atalhos", "lista dos atalhos (Super+F1)"),
-    ("pulseaudio", "modules-right", "Volume e microfone", None),
+    ("sway/window", "modules-center", _("Título da janela"), _("nome da janela em foco no meio "
+                                                          "da barra")),
+    ("custom/menu", "modules-right", _("Botão de aplicativos"), _("abre a grade de apps (nwggrid)")),
+    ("custom/help", "modules-right", _("Botão de atalhos"), _("lista dos atalhos (Super+F1)")),
+    ("pulseaudio", "modules-right", _("Volume e microfone"), None),
     ("cpu", "modules-right", "CPU", None),
-    ("memory", "modules-right", "Memória", None),
-    ("battery", "modules-right", "Bateria", "só aparece em notebook"),
-    ("clock", "modules-right", "Relógio e calendário", None),
-    ("network", "modules-right", "Rede", None),
-    ("tray", "modules-right", "Bandeja", "rede, Bluetooth, pendrives e apps em segundo plano"),
+    ("memory", "modules-right", _("Memória"), None),
+    ("battery", "modules-right", _("Bateria"), _("só aparece em notebook")),
+    ("clock", "modules-right", _("Relógio e calendário"), None),
+    ("network", "modules-right", _("Rede"), None),
+    ("tray", "modules-right", _("Bandeja"), _("rede, Bluetooth, pendrives e apps em segundo plano")),
 ]
 # ordem de cada seção no padrão VoidBR (para devolver um módulo ao lugar certo)
 ORDEM = {
@@ -549,7 +558,7 @@ def tweaks_gravar(v, secoes=TODAS):
             os.remove(TWEAKS_CONF)
         else:
             gravar_texto(TWEAKS_CONF, antigo)
-        raise RuntimeError("O sway recusou a configuração e nada foi mudado:\n" + erro)
+        raise RuntimeError(_("O sway recusou a configuração e nada foi mudado:\n") + erro)
 
 
 # ---------------------------------------------------------------------------
@@ -699,11 +708,11 @@ def modulos_ativos(dados):
     ativos = set()
     for secao in ORDEM:
         ativos.update(dados.get(secao, []))
-    return {m: (m in ativos) for m, *_ in MODULOS}
+    return {m: (m in ativos) for m, *_r in MODULOS}
 
 
 def modulos_aplicar(dados, escolha):
-    for nome, secao, *_ in MODULOS:
+    for nome, secao, *_r in MODULOS:
         ligado = escolha.get(nome)
         presente = [s for s in ORDEM if nome in dados.get(s, [])]
         if not ligado:
@@ -1034,10 +1043,10 @@ GRUPOS = {
     "touchpad": ("toque", "natural", "digitando", "velocidade"),
     "areas": ("areas_num", "areas_nomes", "areas_formato"),
 }
-NOMES_GRUPOS = {"janelas": "janelas", "barra": "barra", "aparencia": "aparência",
-                "escala": "escala da interface",
-                "papel": "papel de parede", "teclado": "teclado", "touchpad": "touchpad",
-                "areas": "áreas de trabalho"}
+NOMES_GRUPOS = {"janelas": _("janelas"), "barra": _("barra"), "aparencia": _("aparência"),
+                "escala": _("escala da interface"),
+                "papel": _("papel de parede"), "teclado": _("teclado"), "touchpad": _("touchpad"),
+                "areas": _("áreas de trabalho")}
 
 
 def aplicar(v, antes, progresso=lambda _t: None):
@@ -1050,11 +1059,11 @@ def aplicar(v, antes, progresso=lambda _t: None):
         v["_escala_fixa"] = True
     if sway_muda:
         # o arquivo inteiro sai dos valores da tela: nada fica velho nele
-        progresso("Conferindo e gravando a configuração do Sway…")
+        progresso(_("Conferindo e gravando a configuração do Sway…"))
         tweaks_gravar(v)
 
     if "aparencia" in mudou:
-        progresso("Aparência…")
+        progresso(_("Aparência…"))
         gs_gravar("gtk-theme", v["gtk"])
         gs_gravar("icon-theme", v["icones"])
         gs_gravar("cursor-theme", v["cursor"])
@@ -1066,7 +1075,7 @@ def aplicar(v, antes, progresso=lambda _t: None):
 
     barra = {"barra", "areas"} & set(mudou)
     if barra:
-        progresso("Barra…")
+        progresso(_("Barra…"))
         wb = waybar_ler()
         mudancas = {}
         if "barra" in mudou:
@@ -1087,7 +1096,7 @@ def aplicar(v, antes, progresso=lambda _t: None):
         waybar_gravar(mudancas)
 
     if sway_muda:
-        progresso("Recarregando o Sway…")
+        progresso(_("Recarregando o Sway…"))
         sway_recarregar(v)  # o reload do VoidBR já reinicia a Waybar (exec_always)
     if barra and not (sway_muda and sway_rodando()):
         waybar_recarregar()
@@ -1110,11 +1119,11 @@ def fazer_backup():
 
 def restaurar(base, progresso=lambda _t: None):
     """base: "voidbr" (skel completo) ou "sway" (config original do sway)."""
-    progresso("Guardando a configuração atual…")
+    progresso(_("Guardando a configuração atual…"))
     atual = valores_atuais()
     destino = fazer_backup()
     if base == "voidbr":
-        progresso("Voltando ao padrão VoidBR…")
+        progresso(_("Voltando ao padrão VoidBR…"))
         for rel in ("sway/config", "waybar/config", "waybar/style.css",
                     "xsettingsd/xsettingsd.conf"):
             origem = os.path.join(SKEL, rel)
@@ -1139,7 +1148,7 @@ def restaurar(base, progresso=lambda _t: None):
             gs_gravar(chave, val)
         sinal("xsettingsd", signal.SIGHUP)
     else:
-        progresso("Voltando ao padrão do Sway…")
+        progresso(_("Voltando ao padrão do Sway…"))
         if os.path.exists(SWAY_ORIGINAL):
             shutil.copy2(SWAY_ORIGINAL, SWAY_CONF)
         sway_garantir_include()
@@ -1163,7 +1172,7 @@ def _escolha(dd, opcoes, valor):
             return
     if valor not in (None, ""):
         # valor que não está na lista (ex.: tema removido): mostra mesmo assim
-        rotulo = f"{os.path.basename(str(valor))} (atual)"
+        rotulo = _("%s (atual)") % os.path.basename(str(valor))
         opcoes.append((valor, rotulo))
         dd.get_model().append(rotulo)
         dd.set_selected(len(opcoes) - 1)
@@ -1205,9 +1214,9 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         self.set_titlebar(cab)
         fonte = Gtk.Box()
         fonte.add_css_class("linked")
-        self.b_menor = Gtk.Button(label="A−", tooltip_text="Diminuir a fonte (Ctrl -)")
-        self.b_escala = Gtk.Button(label="100%", tooltip_text="Tamanho normal (Ctrl 0)")
-        self.b_maior = Gtk.Button(label="A+", tooltip_text="Aumentar a fonte (Ctrl +)")
+        self.b_menor = Gtk.Button(label="A−", tooltip_text=_("Diminuir a fonte (Ctrl -)"))
+        self.b_escala = Gtk.Button(label="100%", tooltip_text=_("Tamanho normal (Ctrl 0)"))
+        self.b_maior = Gtk.Button(label="A+", tooltip_text=_("Aumentar a fonte (Ctrl +)"))
         for b, passo in ((self.b_menor, -1), (self.b_escala, 0), (self.b_maior, 1)):
             b.add_css_class("botao-fonte")
             b.connect("clicked", lambda _b, p=passo: self.mudar_fonte(p))
@@ -1215,18 +1224,18 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         cab.pack_start(fonte)
 
         menu = Gio.Menu()
-        menu.append("📂 Abrir a pasta de configuração do Sway", "win.pasta")
-        menu.append("🗂️ Abrir os backups do app", "win.backups")
-        menu.append("ℹ️ Sobre / Créditos", "win.sobre")
+        menu.append(_("📂 Abrir a pasta de configuração do Sway"), "win.pasta")
+        menu.append(_("🗂️ Abrir os backups do app"), "win.backups")
+        menu.append(_("ℹ️ Sobre / Créditos"), "win.sobre")
         bmenu = Gtk.MenuButton(icon_name="open-menu-symbolic")
         bmenu.set_menu_model(menu)
         cab.pack_end(bmenu)
         for nome, cb in (("sobre", self.ao_clicar_sobre),
-                         ("pasta", lambda *_: self.abrir_pasta(SWAY_DIR)),
-                         ("backups", lambda *_: self.abrir_pasta(BACKUP_DIR)),
-                         ("fonte_mais", lambda *_: self.mudar_fonte(1)),
-                         ("fonte_menos", lambda *_: self.mudar_fonte(-1)),
-                         ("fonte_normal", lambda *_: self.mudar_fonte(0))):
+                         ("pasta", lambda *_a: self.abrir_pasta(SWAY_DIR)),
+                         ("backups", lambda *_a: self.abrir_pasta(BACKUP_DIR)),
+                         ("fonte_mais", lambda *_a: self.mudar_fonte(1)),
+                         ("fonte_menos", lambda *_a: self.mudar_fonte(-1)),
+                         ("fonte_normal", lambda *_a: self.mudar_fonte(0))):
             acao = Gio.SimpleAction.new(nome, None)
             acao.connect("activate", cb)
             self.add_action(acao)
@@ -1245,20 +1254,20 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         titulo = Gtk.Label(label="🛠️ VoidBR Sway Tweaks", xalign=0)
         titulo.add_css_class("titulo-app")
         caixa.append(titulo)
-        sub = Gtk.Label(label="Janelas, barra em ilha, aparência, papel de parede, teclado e "
-                              "áreas de trabalho", xalign=0, wrap=True)
+        sub = Gtk.Label(label=_("Janelas, barra em ilha, aparência, papel de parede, teclado e "
+                              "áreas de trabalho"), xalign=0, wrap=True)
         sub.add_css_class("subtitulo")
         caixa.append(sub)
 
         self.abas = Gtk.Notebook(scrollable=True)
         self.abas.set_vexpand(True)
         self.indice_aba = {}
-        for chave, rotulo, fabrica in (("janelas", "🪟 Janelas", self._aba_janelas),
-                                       ("barra", "🧱 Barra", self._aba_barra),
-                                       ("aparencia", "🎨 Aparência", self._aba_aparencia),
-                                       ("papel", "🖼️ Papel de parede", self._aba_papel),
-                                       ("teclado", "⌨️ Teclado e touchpad", self._aba_teclado),
-                                       ("areas", "🗂️ Áreas de trabalho", self._aba_areas)):
+        for chave, rotulo, fabrica in (("janelas", _("🪟 Janelas"), self._aba_janelas),
+                                       ("barra", _("🧱 Barra"), self._aba_barra),
+                                       ("aparencia", _("🎨 Aparência"), self._aba_aparencia),
+                                       ("papel", _("🖼️ Papel de parede"), self._aba_papel),
+                                       ("teclado", _("⌨️ Teclado e touchpad"), self._aba_teclado),
+                                       ("areas", _("🗂️ Áreas de trabalho"), self._aba_areas)):
             rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
             rolagem.set_child(fabrica())
             self.indice_aba[chave] = self.abas.append_page(rolagem, Gtk.Label(label=rotulo))
@@ -1270,12 +1279,12 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
             rolagem.set_child(voidbr_regiao_aba.criar_aba(self))
             self.indice_aba["regiao"] = self.abas.append_page(
-                rolagem, Gtk.Label(label="🌐 Idioma e região"))
+                rolagem, Gtk.Label(label=_("🌐 Idioma e região")))
             self.abas.set_scrollable(True)
         except ImportError:
             pass  # sem o voidbr-utils novo: o app segue sem a aba
         except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
-            print(f"aba Idioma e região desligada: {erro}", file=sys.stderr)
+            print(_("aba Idioma e região desligada: %s") % erro, file=sys.stderr)
         # aba "Tela de login": vem do voidbr-sddm-themes (só aparece se ele estiver instalado)
         self.aba_login = None
         try:
@@ -1288,13 +1297,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
                 self.aba_login = voidbr_sddm_aba.criar_aba(self)
             rolagem.set_child(self.aba_login)
             self.indice_aba["login"] = self.abas.append_page(
-                rolagem, Gtk.Label(label="🔐 Tela de login"))
+                rolagem, Gtk.Label(label=_("🔐 Tela de login")))
             self.abas.set_scrollable(True)
         except ImportError:
             pass  # sem o voidbr-sddm-themes: o app segue sem a aba
         except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
             self.aba_login = None
-            print(f"aba Tela de login desligada: {erro}", file=sys.stderr)
+            print(_("aba Tela de login desligada: %s") % erro, file=sys.stderr)
         caixa.append(self.abas)
 
         st = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
@@ -1304,19 +1313,19 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         caixa.append(st)
 
         linha = Gtk.Box(spacing=8, halign=Gtk.Align.END)
-        b_sway = Gtk.Button(label="🔵 Padrão Sway",
-                            tooltip_text="Volta o config ao original do Sway (atalhos, janelas e "
+        b_sway = Gtk.Button(label=_("🔵 Padrão Sway"),
+                            tooltip_text=_("Volta o config ao original do Sway (atalhos, janelas e "
                                          "a swaybar do próprio Sway, sem nada do VoidBR). "
-                                         "Teclado, touchpad, cursor e papel de parede continuam.")
+                                         "Teclado, touchpad, cursor e papel de parede continuam."))
         b_sway.add_css_class("botao-azul")
-        b_sway.connect("clicked", lambda *_: self.confirmar_restaurar("sway"))
-        b_voidbr = Gtk.Button(label="↩️ Padrão VoidBR",
-                              tooltip_text="Volta ao visual VoidBR completo: barra em ilha, "
-                                           "atalhos, tema e cores Tokyo Night.")
+        b_sway.connect("clicked", lambda *_a: self.confirmar_restaurar("sway"))
+        b_voidbr = Gtk.Button(label=_("↩️ Padrão VoidBR"),
+                              tooltip_text=_("Volta ao visual VoidBR completo: barra em ilha, "
+                                           "atalhos, tema e cores Tokyo Night."))
         b_voidbr.add_css_class("botao-laranja")
-        b_voidbr.connect("clicked", lambda *_: self.confirmar_restaurar("voidbr"))
+        b_voidbr.connect("clicked", lambda *_a: self.confirmar_restaurar("voidbr"))
         self.b_restaurar = (b_sway, b_voidbr)
-        self.b_aplicar = Gtk.Button(label="✅ Aplicar")
+        self.b_aplicar = Gtk.Button(label=_("✅ Aplicar"))
         self.b_aplicar.add_css_class("botao-verde")
         self.b_aplicar.connect("clicked", self.ao_clicar_aplicar)
         for b in (b_sway, b_voidbr, self.b_aplicar):
@@ -1408,122 +1417,122 @@ class JanelaTweaks(Gtk.ApplicationWindow):
     # ----- abas -----
 
     def _aba_janelas(self):
-        g = self._grade("Bordas")
-        self.w_borda = self._lista(g, "Estilo da borda", BORDAS,
-                                   "Com barra de título mostra o nome da janela em cima dela.")
-        self.w_borda_px = self._escala(g, "Espessura da borda", 1, 10, 1, " px")
+        g = self._grade(_("Bordas"))
+        self.w_borda = self._lista(g, _("Estilo da borda"), BORDAS,
+                                   _("Com barra de título mostra o nome da janela em cima dela."))
+        self.w_borda_px = self._escala(g, _("Espessura da borda"), 1, 10, 1, " px")
         self.op_cor = [(k, r) for k, r, _c in CORES]
-        self.w_cor = self._lista(g, "Cor da janela em foco", self.op_cor)
-        self.w_smart_borders = self._chave(g, "Esconder a borda com uma janela só",
-                                           "Sem borda quando a janela ocupa a área sozinha.")
-        self._secao(g, "Espaços entre as janelas")
-        self.w_gaps_inner = self._escala(g, "Entre as janelas", 0, 40, 1, " px")
-        self.w_gaps_outer = self._escala(g, "Até a borda da tela", 0, 40, 1, " px",
-                                         "Somado ao espaço entre as janelas.")
-        self.w_smart_gaps = self._chave(g, "Sem espaço com uma janela só",
-                                        "A janela sozinha ocupa a tela inteira.")
-        self._secao(g, "Fonte do título")
+        self.w_cor = self._lista(g, _("Cor da janela em foco"), self.op_cor)
+        self.w_smart_borders = self._chave(g, _("Esconder a borda com uma janela só"),
+                                           _("Sem borda quando a janela ocupa a área sozinha."))
+        self._secao(g, _("Espaços entre as janelas"))
+        self.w_gaps_inner = self._escala(g, _("Entre as janelas"), 0, 40, 1, " px")
+        self.w_gaps_outer = self._escala(g, _("Até a borda da tela"), 0, 40, 1, " px",
+                                         _("Somado ao espaço entre as janelas."))
+        self.w_smart_gaps = self._chave(g, _("Sem espaço com uma janela só"),
+                                        _("A janela sozinha ocupa a tela inteira."))
+        self._secao(g, _("Fonte do título"))
         self.op_fonte = familias_fonte(g)
-        self.w_fonte_nome = self._lista(g, "Fonte", self.op_fonte, busca=True)
-        self.w_fonte_tam = self._escala(g, "Tamanho", 8, 16, 1, " pt")
-        self._secao(g, "Comportamento")
-        self.w_layout = self._lista(g, "Layout das áreas novas", LAYOUTS_SWAY,
-                                    "Como as janelas se arrumam numa área de trabalho nova. "
-                                    "Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora.")
-        self.w_foco = self._chave(g, "Foco segue o mouse",
-                                  "A janela sob o mouse recebe o teclado, sem precisar clicar.")
+        self.w_fonte_nome = self._lista(g, _("Fonte"), self.op_fonte, busca=True)
+        self.w_fonte_tam = self._escala(g, _("Tamanho"), 8, 16, 1, " pt")
+        self._secao(g, _("Comportamento"))
+        self.w_layout = self._lista(g, _("Layout das áreas novas"), LAYOUTS_SWAY,
+                                    _("Como as janelas se arrumam numa área de trabalho nova. "
+                                    "Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."))
+        self.w_foco = self._chave(g, _("Foco segue o mouse"),
+                                  _("A janela sob o mouse recebe o teclado, sem precisar clicar."))
         return g
 
     def _aba_barra(self):
-        g = self._grade("Estilo")
-        self.w_estilo = self._lista(g, "Estilo da barra", ESTILOS,
-                                    "Ilha VoidBR: flutua afastada da borda, com cantos "
-                                    "arredondados.")
-        self.w_opacidade = self._escala(g, "Opacidade do fundo", 30, 100, 1, "%",
-                                        "100% é o fundo sólido; menos deixa o papel de parede "
-                                        "aparecer.")
-        self._secao(g, "Posição e tamanho")
-        self.w_posicao = self._lista(g, "Posição na tela", POSICOES)
-        self.w_altura = self._escala(g, "Altura", 24, 56, 1, " px")
-        self._secao(g, "Módulos")
+        g = self._grade(_("Estilo"))
+        self.w_estilo = self._lista(g, _("Estilo da barra"), ESTILOS,
+                                    _("Ilha VoidBR: flutua afastada da borda, com cantos "
+                                    "arredondados."))
+        self.w_opacidade = self._escala(g, _("Opacidade do fundo"), 30, 100, 1, "%",
+                                        _("100% é o fundo sólido; menos deixa o papel de parede "
+                                        "aparecer."))
+        self._secao(g, _("Posição e tamanho"))
+        self.w_posicao = self._lista(g, _("Posição na tela"), POSICOES)
+        self.w_altura = self._escala(g, _("Altura"), 24, 56, 1, " px")
+        self._secao(g, _("Módulos"))
         self.w_mod = {}
         for nome, _secao, titulo, dica in MODULOS:
             self.w_mod[nome] = self._chave(g, titulo, dica)
-        self._aviso(g, "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia "
-                       "ficam sempre na barra.")
+        self._aviso(g, _("O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia "
+                       "ficam sempre na barra."))
         return g
 
     def _aba_aparencia(self):
-        g = self._grade("Tema dos aplicativos")
+        g = self._grade(_("Tema dos aplicativos"))
         self.op_gtk = temas_gtk()
-        self.w_gtk = self._lista(g, "Tema GTK", self.op_gtk,
-                                 "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também "
-                                 "para os apps X11 pelo xsettingsd e aparece no nwg-look.")
-        self.w_escuro = self._chave(g, "Preferir modo escuro",
-                                    "Apps que seguem o sistema (Firefox…) abrem no escuro.")
+        self.w_gtk = self._lista(g, _("Tema GTK"), self.op_gtk,
+                                 _("Visual dos apps GTK (Thunar, Firefox, este app…). Vale também "
+                                 "para os apps X11 pelo xsettingsd e aparece no nwg-look."))
+        self.w_escuro = self._chave(g, _("Preferir modo escuro"),
+                                    _("Apps que seguem o sistema (Firefox…) abrem no escuro."))
         self.op_icones = temas_icones()
-        self.w_icones = self._lista(g, "Ícones", self.op_icones)
-        self._secao(g, "Cursor")
+        self.w_icones = self._lista(g, _("Ícones"), self.op_icones)
+        self._secao(g, _("Cursor"))
         self.op_cursor = temas_cursor()
-        self.w_cursor = self._lista(g, "Tema do cursor", self.op_cursor)
-        self.w_cursor_tam = self._escala(g, "Tamanho do cursor", 16, 64, 8, " px",
-                                         "Nos apps já abertos o cursor muda no próximo login.")
-        self._secao(g, "Tamanho")
-        self.w_escala = self._escala(g, "Escala da interface", TELA_MIN, TELA_MAX, 10, "%",
-                                     "Aumenta tudo na tela: janelas, barra, textos e cursor "
+        self.w_cursor = self._lista(g, _("Tema do cursor"), self.op_cursor)
+        self.w_cursor_tam = self._escala(g, _("Tamanho do cursor"), 16, 64, 8, " px",
+                                         _("Nos apps já abertos o cursor muda no próximo login."))
+        self._secao(g, _("Tamanho"))
+        self.w_escala = self._escala(g, _("Escala da interface"), TELA_MIN, TELA_MAX, 10, "%",
+                                     _("Aumenta tudo na tela: janelas, barra, textos e cursor "
                                      "(útil em telas de alta resolução). Vale para todos os "
                                      "monitores. Fora de 100% e 200%, apps antigos (X11) podem "
-                                     "ficar um pouco borrados.")
-        self._secao(g, "Fonte da interface")
+                                     "ficar um pouco borrados."))
+        self._secao(g, _("Fonte da interface"))
         self.op_fonte_ui = familias_fonte(g)
-        self.w_fonte_ui = self._lista(g, "Fonte", self.op_fonte_ui, busca=True)
-        self.w_fonte_ui_tam = self._escala(g, "Tamanho", 8, 16, 1, " pt")
+        self.w_fonte_ui = self._lista(g, _("Fonte"), self.op_fonte_ui, busca=True)
+        self.w_fonte_ui_tam = self._escala(g, _("Tamanho"), 8, 16, 1, " pt")
         return g
 
     def _aba_papel(self):
-        g = self._grade("Papel de parede")
+        g = self._grade(_("Papel de parede"))
         self.op_papel = papeis()
-        self.w_papel = self._lista(g, "Imagem", self.op_papel,
-                                   "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds.",
+        self.w_papel = self._lista(g, _("Imagem"), self.op_papel,
+                                   _("Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."),
                                    busca=True)
-        botao = Gtk.Button(label="📂 Escolher outra imagem…", halign=Gtk.Align.START)
+        botao = Gtk.Button(label=_("📂 Escolher outra imagem…"), halign=Gtk.Align.START)
         botao.connect("clicked", self.ao_escolher_imagem)
         g.attach(botao, 0, g._linha, 3, 1)
         g._linha += 1
-        self.w_papel_modo = self._lista(g, "Ajuste na tela", PAPEL_MODOS,
-                                        "Como a imagem ocupa a tela quando o tamanho não bate.")
-        self._aviso(g, "Vale para todas as áreas de trabalho e todos os monitores.")
+        self.w_papel_modo = self._lista(g, _("Ajuste na tela"), PAPEL_MODOS,
+                                        _("Como a imagem ocupa a tela quando o tamanho não bate."))
+        self._aviso(g, _("Vale para todas as áreas de trabalho e todos os monitores."))
         return g
 
     def _aba_teclado(self):
-        g = self._grade("Teclado")
-        self._aviso(g, "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela "
-                       "de login: troque na aba 🌐 Idioma e região.")
-        self.w_numlock = self._chave(g, "Num Lock ligado ao entrar", "Vale no próximo login.")
-        self.w_repeticao = self._escala(g, "Velocidade de repetição", 10, 60, 1, "/s",
-                                        "Quantas vezes por segundo a tecla segurada se repete.")
-        self.w_atraso = self._escala(g, "Espera antes de repetir", 150, 1000, 50, " ms")
-        self._secao(g, "Touchpad")
-        self.w_toque = self._chave(g, "Toque para clicar")
-        self.w_natural = self._chave(g, "Rolagem natural",
-                                     "O conteúdo acompanha os dedos, como no celular.")
-        self.w_digitando = self._chave(g, "Desligar enquanto digita",
-                                       "Evita clique sem querer com a palma da mão.")
-        self.w_velocidade = self._escala(g, "Velocidade do ponteiro", -1.0, 1.0, 0.1, "",
-                                         "0 é o padrão.", casas=1)
+        g = self._grade(_("Teclado"))
+        self._aviso(g, _("ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela "
+                       "de login: troque na aba 🌐 Idioma e região."))
+        self.w_numlock = self._chave(g, _("Num Lock ligado ao entrar"), _("Vale no próximo login."))
+        self.w_repeticao = self._escala(g, _("Velocidade de repetição"), 10, 60, 1, "/s",
+                                        _("Quantas vezes por segundo a tecla segurada se repete."))
+        self.w_atraso = self._escala(g, _("Espera antes de repetir"), 150, 1000, 50, " ms")
+        self._secao(g, _("Touchpad"))
+        self.w_toque = self._chave(g, _("Toque para clicar"))
+        self.w_natural = self._chave(g, _("Rolagem natural"),
+                                     _("O conteúdo acompanha os dedos, como no celular."))
+        self.w_digitando = self._chave(g, _("Desligar enquanto digita"),
+                                       _("Evita clique sem querer com a palma da mão."))
+        self.w_velocidade = self._escala(g, _("Velocidade do ponteiro"), -1.0, 1.0, 0.1, "",
+                                         _("0 é o padrão."), casas=1)
         return g
 
     def _aba_areas(self):
-        g = self._grade("Áreas de trabalho")
-        self.w_areas_num = self._escala(g, "Sempre na barra", 1, 10, 1, "",
-                                        "Quantas áreas aparecem fixas na barra, mesmo vazias. "
-                                        "As outras surgem quando forem usadas.")
-        self.w_areas_nomes = self._texto(g, "Nomes", "Separados por vírgula, na ordem. O que "
-                                         "faltar fica só com o número. Ex.: Web, Código, Chat",
-                                         "Web, Código, Chat")
-        self.w_areas_formato = self._lista(g, "Na barra mostrar", FORMATOS_AREAS)
-        self._aviso(g, "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. "
-                       "Os atalhos acompanham os nomes.")
+        g = self._grade(_("Áreas de trabalho"))
+        self.w_areas_num = self._escala(g, _("Sempre na barra"), 1, 10, 1, "",
+                                        _("Quantas áreas aparecem fixas na barra, mesmo vazias. "
+                                        "As outras surgem quando forem usadas."))
+        self.w_areas_nomes = self._texto(g, _("Nomes"), _("Separados por vírgula, na ordem. O que "
+                                         "faltar fica só com o número. Ex.: Web, Código, Chat"),
+                                         _("Web, Código, Chat"))
+        self.w_areas_formato = self._lista(g, _("Na barra mostrar"), FORMATOS_AREAS)
+        self._aviso(g, _("Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. "
+                       "Os atalhos acompanham os nomes."))
         return g
 
     # ----- valores <-> interface -----
@@ -1618,9 +1627,9 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         self.antes = valores_atuais()
         self.mostrar(self.antes)
         self.antes = self.coletar()  # o que a tela mostra é a referência do "mudou"
-        self.status("✔ Configuração atual carregada." +
-                    ("" if sway_rodando() else " — o Sway não está rodando: as mudanças "
-                                               "valem no próximo login."))
+        self.status(_("✔ Configuração atual carregada.") +
+                    ("" if sway_rodando() else _(" — o Sway não está rodando: as mudanças "
+                                               "valem no próximo login.")))
 
     def status(self, texto):
         self.label_status.set_text(texto)
@@ -1632,7 +1641,7 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         for b in (self.b_aplicar, *self.b_restaurar):
             b.set_sensitive(ligados)
 
-    def ao_clicar_aplicar(self, *_):
+    def ao_clicar_aplicar(self, *_args):
         # a tela de login (aba do voidbr-sddm-themes) vai junto no mesmo Aplicar
         pendente = getattr(self.aba_login, "pendente", None)  # aba antiga não tem
         if pendente is not None and pendente():
@@ -1654,24 +1663,24 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             self.status(f"⚠️ {erro}")
         elif not feito:
             if not getattr(self.aba_login, "ocupado", False):
-                self.status("ℹ️ Nada mudou.")
+                self.status(_("ℹ️ Nada mudou."))
         else:
             self.antes = copy.deepcopy(v)
-            self.status("✅ Aplicado: " + ", ".join(feito) + ". As janelas continuam abertas.")
+            self.status(_("✅ Aplicado: %s. As janelas continuam abertas.") % ", ".join(feito))
         return False
 
     def confirmar_restaurar(self, base):
         if base == "voidbr":
-            msg = "Restaurar o padrão VoidBR?"
-            det = ("Atalhos, janelas, teclado, barra, tema, cursor, fonte e papel de parede "
-                   "voltam ao padrão do VoidBR.")
+            msg = _("Restaurar o padrão VoidBR?")
+            det = (_("Atalhos, janelas, teclado, barra, tema, cursor, fonte e papel de parede "
+                   "voltam ao padrão do VoidBR."))
         else:
-            msg = "Restaurar o padrão do Sway?"
-            det = ("O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio "
+            msg = _("Restaurar o padrão do Sway?")
+            det = (_("O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio "
                    "Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede "
-                   "continuam.")
-        det += f"\n\nA configuração atual fica guardada em {BACKUP_DIR}."
-        dlg = Gtk.AlertDialog(message=msg, detail=det, buttons=["Cancelar", "Restaurar"],
+                   "continuam."))
+        det += "\n\n" + _("A configuração atual fica guardada em %s.") % BACKUP_DIR
+        dlg = Gtk.AlertDialog(message=msg, detail=det, buttons=[_("Cancelar"), _("Restaurar")],
                               cancel_button=0, default_button=1)
         dlg.choose(self, None, self._resposta_restaurar, base)
 
@@ -1698,13 +1707,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             return False
         self.recarregar()
         nome = "VoidBR" if base == "voidbr" else "Sway"
-        self.status(f"✅ Padrão {nome} restaurado. Backup em {destino}.")
+        self.status(_("✅ Padrão %s restaurado. Backup em %s.") % (nome, destino))
         return False
 
-    def ao_escolher_imagem(self, *_):
-        dlg = Gtk.FileDialog(title="Imagem do papel de parede", modal=True)
+    def ao_escolher_imagem(self, *_args):
+        dlg = Gtk.FileDialog(title=_("Imagem do papel de parede"), modal=True)
         filtro = Gtk.FileFilter()
-        filtro.set_name("Imagens")
+        filtro.set_name(_("Imagens"))
         for ext in PAPEL_EXT:
             filtro.add_pattern("*" + ext)
             filtro.add_pattern("*" + ext.upper())
@@ -1762,12 +1771,12 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         except OSError:
             pass
 
-    def ao_clicar_sobre(self, *_):
+    def ao_clicar_sobre(self, *_args):
         sobre = Gtk.AboutDialog(transient_for=self, modal=True)
         sobre.set_program_name("VoidBR Sway Tweaks")
         sobre.set_version(VERSAO)
-        sobre.set_comments("Ajustes do Sway do VoidBR:\njanelas, barra em ilha, aparência,\n"
-                           "papel de parede, teclado e áreas de trabalho.")
+        sobre.set_comments(_("Ajustes do Sway do VoidBR:\njanelas, barra em ilha, aparência,\n"
+                           "papel de parede, teclado e áreas de trabalho."))
         sobre.set_authors(["Vilmar Catafesta <vcatafesta@gmail.com>"])
         sobre.set_copyright("© 2026 Vilmar Catafesta")
         sobre.set_website("https://voidbr.org")
@@ -1795,12 +1804,12 @@ def main():
         print(f"voidbr-sway-tweaks {VERSAO}")
         return 0
     if "--help" in args or "-h" in args:
-        print("Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
-              "                          [--padrao-voidbr | --padrao-sway]")
+        print(_("Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+              "                          [--padrao-voidbr | --padrao-sway]"))
         return 0
     if "--padrao-voidbr" in args or "--padrao-sway" in args:
         destino = restaurar("voidbr" if "--padrao-voidbr" in args else "sway", print)
-        print(f"Padrão restaurado. Backup em {destino}")
+        print(_("Padrão restaurado. Backup em %s") % destino)
         return 0
     aba = None
     if "--aba" in args:

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# ====================================================================
+# VoidBR Sway - Pergunta antes de sair do Sway (Super+Shift+E)
+# Created: sex 11 dez 2026 00:16:19 -04
+# Updated: sex 11 dez 2026 00:16:19 -04
+# Version: 1.0.0
+# ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-sway-exit.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-sway-exit
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+exec swaynag -t warning -m "$(gettext 'Sair do Sway?')" -b "$(gettext 'Sim, sair')" 'swaymsg exit'

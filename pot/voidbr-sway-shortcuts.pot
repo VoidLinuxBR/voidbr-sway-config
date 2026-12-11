@@ -1,0 +1,239 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-sway-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-sway-shortcuts\n"
+"POT-Creation-Date: 2026-12-11 00:16-0400\n"
+"PO-Revision-Date: 2026-12-11 00:16-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: none\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: usr/local/bin/voidbr-sway-shortcuts:16
+msgid "Geral"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:17
+msgid "Abrir terminal"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:18
+msgid "Abrir lançador de aplicativos"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:19
+msgid "Recarregar configuração do Sway"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:20
+msgid "Reiniciar o Sway"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:21
+msgid "Encerrar sessão do Sway"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:22
+msgid "Abrir o VoidBR Sway Tweaks"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:23
+msgid "Fechar janela em foco"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:24
+msgid "Bloquear tela"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:25
+msgid "Capturar tela"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:27
+msgid "Foco"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:28 usr/local/bin/voidbr-sway-shortcuts:32
+msgid "Mover foco para a esquerda"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:29 usr/local/bin/voidbr-sway-shortcuts:33
+msgid "Mover foco para baixo"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:30 usr/local/bin/voidbr-sway-shortcuts:34
+msgid "Mover foco para cima"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:31 usr/local/bin/voidbr-sway-shortcuts:35
+msgid "Mover foco para a direita"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:36
+msgid "Mover foco para o contêiner pai"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:37
+msgid "Alternar para a janela anterior"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:39
+msgid "Mover Janelas"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:40 usr/local/bin/voidbr-sway-shortcuts:44
+msgid "Mover janela para a esquerda"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:41 usr/local/bin/voidbr-sway-shortcuts:45
+msgid "Mover janela para baixo"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:42 usr/local/bin/voidbr-sway-shortcuts:46
+msgid "Mover janela para cima"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:43 usr/local/bin/voidbr-sway-shortcuts:47
+msgid "Mover janela para a direita"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:49
+msgid "Layouts"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:50
+msgid "Divisão horizontal"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:51
+msgid "Divisão vertical"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:52
+msgid "Layout empilhado"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:53
+msgid "Layout em abas"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:54
+msgid "Alternar modo de divisão"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:55
+msgid "Alternar tela cheia"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:56
+msgid "Alternar modo flutuante"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:57
+msgid "Alternar modo de foco"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:59
+msgid "Scratchpad"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:60
+msgid "Enviar janela para o scratchpad"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:61
+msgid "Exibir scratchpad"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:63
+msgid "Áreas de Trabalho"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:64
+msgid "Alternar área de trabalho"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:65
+msgid "Mover janela para a área de trabalho"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:67
+msgid "Redimensionamento"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:68
+msgid "Entrar no modo de redimensionamento"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:69 usr/local/bin/voidbr-sway-shortcuts:84
+msgid "Redimensionar janela"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:70
+msgid "Sair do modo de redimensionamento"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:72
+msgid "Multimídia"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:73
+msgid "Aumentar volume"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:74
+msgid "Diminuir volume"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:75
+msgid "Ativar/Desativar mudo"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:76
+msgid "Reproduzir/Pausar"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:77
+msgid "Próxima faixa"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:78
+msgid "Faixa anterior"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:79
+msgid "Aumentar brilho"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:80
+msgid "Diminuir brilho"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:82
+msgid "Mouse"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:83
+msgid "Mover janela"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:86
+msgid "VoidBR"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:87 usr/local/bin/voidbr-sway-shortcuts:103 usr/local/bin/voidbr-sway-shortcuts:114
+msgid "Atalhos do VoidBR Sway"
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:125
+msgid "Pesquisar atalhos..."
+msgstr ""
+
+#: usr/local/bin/voidbr-sway-shortcuts:163
+msgid "Fechar"
+msgstr ""

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# ====================================================================
+# VoidBR Sway - Sobre o VoidBR e o sistema (botão VoidBR da Waybar)
+# Mostra o fastfetch numa janela do yad, com o título e o botão traduzidos.
+# Created: sex 11 dez 2026 00:16:19 -04
+# Updated: sex 11 dez 2026 00:16:19 -04
+# Version: 1.0.0
+# ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-sway-about.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-sway-about
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+# já aberto: fecha (o botão funciona como liga/desliga)
+pkill -f '^yad .*--class=voidbr-sway-about' && exit 0
+
+fastfetch --logo none 2>/dev/null |
+	yad --text-info --class=voidbr-sway-about --title="$(gettext 'Sobre o VoidBR')" \
+		--width=460 --height=460 --fontname='monospace 10' \
+		--button="$(gettext 'Fechar'):0"
