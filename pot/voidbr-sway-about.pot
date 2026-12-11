@@ -14,10 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-about:18
+#: usr/local/bin/voidbr-sway-about:18
 msgid "Sobre o VoidBR"
 msgstr ""
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-about:20
+#: usr/local/bin/voidbr-sway-about:20
 msgid "Fechar"
 msgstr ""

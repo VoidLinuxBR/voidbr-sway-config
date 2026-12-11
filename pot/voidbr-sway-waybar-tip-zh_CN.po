@@ -14,30 +14,30 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:22
+#: usr/local/bin/voidbr-sway-waybar-tip:22
 msgid "Sobre o VoidBR e o sistema"
 msgstr "关于 VoidBR 和系统"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:23
+#: usr/local/bin/voidbr-sway-waybar-tip:23
 msgid "Aplicativos"
 msgstr "应用程序"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:24
+#: usr/local/bin/voidbr-sway-waybar-tip:24
 msgid "Atalhos de teclado do VoidBR"
 msgstr "VoidBR 键盘快捷键"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:24 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:25
+#: usr/local/bin/voidbr-sway-waybar-tip:24 usr/local/bin/voidbr-sway-waybar-tip:25
 msgid "Clique ou pressione"
 msgstr "点击或按"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:26
+#: usr/local/bin/voidbr-sway-waybar-tip:26
 msgid "Trocar o papel de parede"
 msgstr "更换壁纸"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:27
+#: usr/local/bin/voidbr-sway-waybar-tip:27
 msgid "Bloquear, sair, suspender, reiniciar ou desligar"
 msgstr "锁定、注销、挂起、重启或关机"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:29
+#: usr/local/bin/voidbr-sway-waybar-tip:29
 msgid "Sintaxe:"
 msgstr "用法："

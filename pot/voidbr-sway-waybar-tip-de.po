@@ -14,30 +14,30 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:22
+#: usr/local/bin/voidbr-sway-waybar-tip:22
 msgid "Sobre o VoidBR e o sistema"
 msgstr "Über VoidBR und das System"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:23
+#: usr/local/bin/voidbr-sway-waybar-tip:23
 msgid "Aplicativos"
 msgstr "Anwendungen"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:24
+#: usr/local/bin/voidbr-sway-waybar-tip:24
 msgid "Atalhos de teclado do VoidBR"
 msgstr "VoidBR-Tastenkürzel"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:24 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:25
+#: usr/local/bin/voidbr-sway-waybar-tip:24 usr/local/bin/voidbr-sway-waybar-tip:25
 msgid "Clique ou pressione"
 msgstr "Klicken oder drücken"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:26
+#: usr/local/bin/voidbr-sway-waybar-tip:26
 msgid "Trocar o papel de parede"
 msgstr "Hintergrundbild wechseln"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:27
+#: usr/local/bin/voidbr-sway-waybar-tip:27
 msgid "Bloquear, sair, suspender, reiniciar ou desligar"
 msgstr "Sperren, abmelden, Bereitschaft, neu starten oder ausschalten"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-waybar-tip:29
+#: usr/local/bin/voidbr-sway-waybar-tip:29
 msgid "Sintaxe:"
 msgstr "Aufruf:"

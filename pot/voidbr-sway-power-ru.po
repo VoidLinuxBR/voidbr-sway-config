@@ -14,22 +14,22 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:23
+#: usr/local/bin/voidbr-sway-power:23
 msgid "Bloquear"
 msgstr "Заблокировать"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:25
+#: usr/local/bin/voidbr-sway-power:25
 msgid "Sair"
 msgstr "Выйти"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:27
+#: usr/local/bin/voidbr-sway-power:27
 msgid "Suspender"
 msgstr "Ждущий режим"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:29
+#: usr/local/bin/voidbr-sway-power:29
 msgid "Reiniciar"
 msgstr "Перезагрузить"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:31
+#: usr/local/bin/voidbr-sway-power:31
 msgid "Desligar"
 msgstr "Выключить"

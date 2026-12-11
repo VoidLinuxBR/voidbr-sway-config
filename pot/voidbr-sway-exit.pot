@@ -14,10 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-exit:13
+#: usr/local/bin/voidbr-sway-exit:13
 msgid "Sair do Sway?"
 msgstr ""
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-exit:13
+#: usr/local/bin/voidbr-sway-exit:13
 msgid "Sim, sair"
 msgstr ""

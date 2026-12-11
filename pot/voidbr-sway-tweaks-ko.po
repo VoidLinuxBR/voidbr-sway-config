@@ -14,677 +14,677 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:151
+#: usr/bin/voidbr-sway-tweaks:151
 msgid "Preencher (corta as sobras)"
 msgstr "채우기 (넘치는 부분 자름)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:151
+#: usr/bin/voidbr-sway-tweaks:151
 msgid "Caber (sem cortar)"
 msgstr "맞추기 (자르지 않음)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Esticar"
 msgstr "늘이기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Centralizar"
 msgstr "가운데"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Lado a lado"
 msgstr "나란히"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:170
+#: usr/bin/voidbr-sway-tweaks:170
 msgid "Só a borda (sem barra de título)"
 msgstr "테두리만 (제목 표시줄 없음)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:170
+#: usr/bin/voidbr-sway-tweaks:170
 msgid "Com barra de título"
 msgstr "제목 표시줄 있음"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:171
+#: usr/bin/voidbr-sway-tweaks:171
 msgid "Sem borda"
 msgstr "테두리 없음"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:172
+#: usr/bin/voidbr-sway-tweaks:172
 msgid "Lado a lado (divide a tela)"
 msgstr "나란히 (화면 분할)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:172
+#: usr/bin/voidbr-sway-tweaks:172
 msgid "Em abas"
 msgstr "탭"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:173
+#: usr/bin/voidbr-sway-tweaks:173
 msgid "Empilhado"
 msgstr "쌓기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:176
+#: usr/bin/voidbr-sway-tweaks:176
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway 기본값 (회청색)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:177
+#: usr/bin/voidbr-sway-tweaks:177
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night 파랑"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:178
+#: usr/bin/voidbr-sway-tweaks:178
 msgid "Ciano"
 msgstr "청록"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:179
+#: usr/bin/voidbr-sway-tweaks:179
 msgid "Verde"
 msgstr "초록"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:180
+#: usr/bin/voidbr-sway-tweaks:180
 msgid "Lilás"
 msgstr "라일락"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:181
+#: usr/bin/voidbr-sway-tweaks:181
 msgid "Laranja"
 msgstr "주황"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:182
+#: usr/bin/voidbr-sway-tweaks:182
 msgid "Vermelho"
 msgstr "빨강"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:184
+#: usr/bin/voidbr-sway-tweaks:184
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 아일랜드 (떠 있는 형태, 둥근 모서리)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:185
+#: usr/bin/voidbr-sway-tweaks:185
 msgid "Inteira (de ponta a ponta, colada na borda)"
 msgstr "전체 너비 (끝에서 끝까지, 가장자리에 붙음)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:186
+#: usr/bin/voidbr-sway-tweaks:186
 msgid "Em cima"
 msgstr "위"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:186
+#: usr/bin/voidbr-sway-tweaks:186
 msgid "Embaixo"
 msgstr "아래"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:187
+#: usr/bin/voidbr-sway-tweaks:187
 msgid "Ícones (padrão VoidBR)"
 msgstr "아이콘 (VoidBR 기본값)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:187
+#: usr/bin/voidbr-sway-tweaks:187
 msgid "Número e nome (1:Web)"
 msgstr "번호와 이름 (1:Web)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:188
+#: usr/bin/voidbr-sway-tweaks:188
 msgid "Só o nome (Web)"
 msgstr "이름만 (Web)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:192
+#: usr/bin/voidbr-sway-tweaks:192
 msgid "Título da janela"
 msgstr "창 제목"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:192
+#: usr/bin/voidbr-sway-tweaks:192
 msgid "nome da janela em foco no meio da barra"
 msgstr "포커스된 창 이름을 바 가운데에"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:194
+#: usr/bin/voidbr-sway-tweaks:194
 msgid "Botão de aplicativos"
 msgstr "앱 버튼"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:194
+#: usr/bin/voidbr-sway-tweaks:194
 msgid "abre a grade de apps (nwggrid)"
 msgstr "앱 그리드를 엽니다 (nwggrid)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:195
+#: usr/bin/voidbr-sway-tweaks:195
 msgid "Botão de atalhos"
 msgstr "단축키 버튼"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:195
+#: usr/bin/voidbr-sway-tweaks:195
 msgid "lista dos atalhos (Super+F1)"
 msgstr "단축키 목록 (Super+F1)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:196
+#: usr/bin/voidbr-sway-tweaks:196
 msgid "Volume e microfone"
 msgstr "볼륨과 마이크"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:198
+#: usr/bin/voidbr-sway-tweaks:198
 msgid "Memória"
 msgstr "메모리"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:199
+#: usr/bin/voidbr-sway-tweaks:199
 msgid "Bateria"
 msgstr "배터리"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:199
+#: usr/bin/voidbr-sway-tweaks:199
 msgid "só aparece em notebook"
 msgstr "노트북에서만 보임"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:200
+#: usr/bin/voidbr-sway-tweaks:200
 msgid "Relógio e calendário"
 msgstr "시계와 달력"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:201
+#: usr/bin/voidbr-sway-tweaks:201
 msgid "Rede"
 msgstr "네트워크"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:202
+#: usr/bin/voidbr-sway-tweaks:202
 msgid "Bandeja"
 msgstr "트레이"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:202
+#: usr/bin/voidbr-sway-tweaks:202
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "네트워크, 블루투스, USB 드라이브, 백그라운드 앱"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:575
+#: usr/bin/voidbr-sway-tweaks:575
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway가 설정을 거부해 아무것도 바뀌지 않았습니다:\n"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "janelas"
 msgstr "창"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "barra"
 msgstr "바"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "aparência"
 msgstr "모양"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1061
+#: usr/bin/voidbr-sway-tweaks:1061
 msgid "escala da interface"
 msgstr "인터페이스 배율"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "papel de parede"
 msgstr "배경 화면"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "teclado"
 msgstr "키보드"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "touchpad"
 msgstr "터치패드"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1063
+#: usr/bin/voidbr-sway-tweaks:1063
 msgid "áreas de trabalho"
 msgstr "작업 공간"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1076
+#: usr/bin/voidbr-sway-tweaks:1076
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Sway 설정을 확인하고 저장하는 중…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1080
+#: usr/bin/voidbr-sway-tweaks:1080
 msgid "Aparência…"
 msgstr "모양…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1092
+#: usr/bin/voidbr-sway-tweaks:1092
 msgid "Barra…"
 msgstr "바…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1113
+#: usr/bin/voidbr-sway-tweaks:1113
 msgid "Recarregando o Sway…"
 msgstr "Sway를 다시 불러오는 중…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1136
+#: usr/bin/voidbr-sway-tweaks:1136
 msgid "Guardando a configuração atual…"
 msgstr "현재 설정을 보관하는 중…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1140
+#: usr/bin/voidbr-sway-tweaks:1140
 msgid "Voltando ao padrão VoidBR…"
 msgstr "VoidBR 기본값으로 되돌리는 중…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1165
+#: usr/bin/voidbr-sway-tweaks:1165
 msgid "Voltando ao padrão do Sway…"
 msgstr "Sway 기본값으로 되돌리는 중…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1189
+#: usr/bin/voidbr-sway-tweaks:1189
 #, python-format
 msgid "%s (atual)"
 msgstr "%s (현재)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1231
+#: usr/bin/voidbr-sway-tweaks:1231
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "글꼴 작게 (Ctrl -)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1232
+#: usr/bin/voidbr-sway-tweaks:1232
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "기본 크기 (Ctrl 0)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1233
+#: usr/bin/voidbr-sway-tweaks:1233
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "글꼴 크게 (Ctrl +)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1241
+#: usr/bin/voidbr-sway-tweaks:1241
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Sway 설정 폴더 열기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1242
+#: usr/bin/voidbr-sway-tweaks:1242
 msgid "🗂️ Abrir os backups do app"
 msgstr "🗂️ 앱 백업 열기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1243
+#: usr/bin/voidbr-sway-tweaks:1243
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ 정보 / 만든 사람"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1271
+#: usr/bin/voidbr-sway-tweaks:1271
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "창, 섬 모양 바, 모양, 배경 화면, 키보드, 작업 공간"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1279
+#: usr/bin/voidbr-sway-tweaks:1279
 msgid "🪟 Janelas"
 msgstr "🪟 창"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1280
+#: usr/bin/voidbr-sway-tweaks:1280
 msgid "🧱 Barra"
 msgstr "🧱 바"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1281
+#: usr/bin/voidbr-sway-tweaks:1281
 msgid "🎨 Aparência"
 msgstr "🎨 모양"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1282
+#: usr/bin/voidbr-sway-tweaks:1282
 msgid "🖼️ Papel de parede"
 msgstr "🖼️ 배경 화면"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1283
+#: usr/bin/voidbr-sway-tweaks:1283
 msgid "⌨️ Teclado e touchpad"
 msgstr "⌨️ 키보드와 터치패드"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1284
+#: usr/bin/voidbr-sway-tweaks:1284
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ 작업 공간"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1296
+#: usr/bin/voidbr-sway-tweaks:1296
 msgid "🌐 Idioma e região"
 msgstr "🌐 언어 및 지역"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1301
+#: usr/bin/voidbr-sway-tweaks:1301
 #, python-format
 msgid "aba Idioma e região desligada: %s"
 msgstr "언어 및 지역 탭 꺼짐: %s"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1314
+#: usr/bin/voidbr-sway-tweaks:1314
 msgid "🔐 Tela de login"
 msgstr "🔐 로그인 화면"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1320
+#: usr/bin/voidbr-sway-tweaks:1320
 #, python-format
 msgid "aba Tela de login desligada: %s"
 msgstr "로그인 화면 탭 비활성화: %s"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1330
+#: usr/bin/voidbr-sway-tweaks:1330
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway 기본값"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1331
+#: usr/bin/voidbr-sway-tweaks:1331
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config를 Sway 원래 상태로 되돌립니다 (Sway 자체의 단축키, 창, swaybar, VoidBR 것 없음). 키보드, 터치패드, 커서, 배경 화면은 그대로입니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1336
+#: usr/bin/voidbr-sway-tweaks:1336
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR 기본값"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1337
+#: usr/bin/voidbr-sway-tweaks:1337
 msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores Tokyo Night."
 msgstr "VoidBR 모양 전체로 돌아갑니다: 섬 모양 바, 단축키, 테마, Tokyo Night 색상."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1342
+#: usr/bin/voidbr-sway-tweaks:1342
 msgid "✅ Aplicar"
 msgstr "✅ 적용"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1434
+#: usr/bin/voidbr-sway-tweaks:1434
 msgid "Bordas"
 msgstr "테두리"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1435
+#: usr/bin/voidbr-sway-tweaks:1435
 msgid "Estilo da borda"
 msgstr "테두리 스타일"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1436
+#: usr/bin/voidbr-sway-tweaks:1436
 msgid "Com barra de título mostra o nome da janela em cima dela."
 msgstr "제목 표시줄이 있으면 창 위에 이름이 보입니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1437
+#: usr/bin/voidbr-sway-tweaks:1437
 msgid "Espessura da borda"
 msgstr "테두리 두께"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1439
+#: usr/bin/voidbr-sway-tweaks:1439
 msgid "Cor da janela em foco"
 msgstr "포커스된 창 색상"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1440
+#: usr/bin/voidbr-sway-tweaks:1440
 msgid "Esconder a borda com uma janela só"
 msgstr "창이 하나면 테두리 숨기기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1441
+#: usr/bin/voidbr-sway-tweaks:1441
 msgid "Sem borda quando a janela ocupa a área sozinha."
 msgstr "창이 작업 공간에 혼자 있으면 테두리가 없습니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1442
+#: usr/bin/voidbr-sway-tweaks:1442
 msgid "Espaços entre as janelas"
 msgstr "창 사이 간격"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1443
+#: usr/bin/voidbr-sway-tweaks:1443
 msgid "Entre as janelas"
 msgstr "창 사이"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1444
+#: usr/bin/voidbr-sway-tweaks:1444
 msgid "Até a borda da tela"
 msgstr "화면 가장자리까지"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1445
+#: usr/bin/voidbr-sway-tweaks:1445
 msgid "Somado ao espaço entre as janelas."
 msgstr "창 사이 간격에 더해집니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1446
+#: usr/bin/voidbr-sway-tweaks:1446
 msgid "Sem espaço com uma janela só"
 msgstr "창이 하나면 간격 없음"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1447
+#: usr/bin/voidbr-sway-tweaks:1447
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "창이 하나면 화면 전체를 씁니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1448
+#: usr/bin/voidbr-sway-tweaks:1448
 msgid "Fonte do título"
 msgstr "제목 글꼴"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1450 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1502
+#: usr/bin/voidbr-sway-tweaks:1450 usr/bin/voidbr-sway-tweaks:1502
 msgid "Fonte"
 msgstr "글꼴"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1451 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1494 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1503
+#: usr/bin/voidbr-sway-tweaks:1451 usr/bin/voidbr-sway-tweaks:1494 usr/bin/voidbr-sway-tweaks:1503
 msgid "Tamanho"
 msgstr "크기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1452
+#: usr/bin/voidbr-sway-tweaks:1452
 msgid "Comportamento"
 msgstr "동작"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1453
+#: usr/bin/voidbr-sway-tweaks:1453
 msgid "Layout das áreas novas"
 msgstr "새 작업 공간 레이아웃"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1454
+#: usr/bin/voidbr-sway-tweaks:1454
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "새 작업 공간에서 창이 배치되는 방식입니다. Super+Q(탭), Super+S(쌓기), Super+E로 바로 바뀝니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1456
+#: usr/bin/voidbr-sway-tweaks:1456
 msgid "Foco segue o mouse"
 msgstr "포커스가 마우스를 따라감"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1457
+#: usr/bin/voidbr-sway-tweaks:1457
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "클릭하지 않아도 마우스 아래 창이 키보드 입력을 받습니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1461
+#: usr/bin/voidbr-sway-tweaks:1461
 msgid "Estilo"
 msgstr "스타일"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1462
+#: usr/bin/voidbr-sway-tweaks:1462
 msgid "Estilo da barra"
 msgstr "바 스타일"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1463
+#: usr/bin/voidbr-sway-tweaks:1463
 msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
 msgstr "VoidBR 섬: 가장자리에서 떨어져 떠 있고 모서리가 둥급니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1465
+#: usr/bin/voidbr-sway-tweaks:1465
 msgid "Opacidade do fundo"
 msgstr "배경 불투명도"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1466
+#: usr/bin/voidbr-sway-tweaks:1466
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100%는 불투명한 배경이고, 낮추면 배경 화면이 비칩니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1468
+#: usr/bin/voidbr-sway-tweaks:1468
 msgid "Posição e tamanho"
 msgstr "위치와 크기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1469
+#: usr/bin/voidbr-sway-tweaks:1469
 msgid "Posição na tela"
 msgstr "화면 위치"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1470
+#: usr/bin/voidbr-sway-tweaks:1470
 msgid "Altura"
 msgstr "높이"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1471
+#: usr/bin/voidbr-sway-tweaks:1471
 msgid "Módulos"
 msgstr "모듈"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1475
+#: usr/bin/voidbr-sway-tweaks:1475
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR 버튼, 작업 공간, 이 앱의 버튼, 전원 버튼은 항상 바에 있습니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1480
+#: usr/bin/voidbr-sway-tweaks:1480
 msgid "Tema dos aplicativos"
 msgstr "앱 테마"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1482
+#: usr/bin/voidbr-sway-tweaks:1482
 msgid "Tema GTK"
 msgstr "GTK 테마"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1483
+#: usr/bin/voidbr-sway-tweaks:1483
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "GTK 앱(Thunar, Firefox, 이 앱…)의 모양입니다. xsettingsd를 통해 X11 앱에도 적용되고 nwg-look에도 보입니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1485
+#: usr/bin/voidbr-sway-tweaks:1485
 msgid "Preferir modo escuro"
 msgstr "어두운 모드 선호"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1486
+#: usr/bin/voidbr-sway-tweaks:1486
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "시스템을 따르는 앱(Firefox…)이 어둡게 열립니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1488
+#: usr/bin/voidbr-sway-tweaks:1488
 msgid "Ícones"
 msgstr "아이콘"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1489
+#: usr/bin/voidbr-sway-tweaks:1489
 msgid "Cursor"
 msgstr "커서"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1491
+#: usr/bin/voidbr-sway-tweaks:1491
 msgid "Tema do cursor"
 msgstr "커서 테마"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1492
+#: usr/bin/voidbr-sway-tweaks:1492
 msgid "Tamanho do cursor"
 msgstr "커서 크기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1493
+#: usr/bin/voidbr-sway-tweaks:1493
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "이미 열린 앱에서는 다음 로그인 때 커서가 바뀝니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1495
+#: usr/bin/voidbr-sway-tweaks:1495
 msgid "Escala da interface"
 msgstr "인터페이스 배율"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1496
+#: usr/bin/voidbr-sway-tweaks:1496
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "화면의 모든 것(창, 바, 글자, 커서)을 크게 합니다 (고해상도 화면에 유용). 모든 모니터에 적용됩니다. 100%와 200%가 아니면 오래된 앱(X11)이 조금 흐릿할 수 있습니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1500
+#: usr/bin/voidbr-sway-tweaks:1500
 msgid "Fonte da interface"
 msgstr "인터페이스 글꼴"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1507
+#: usr/bin/voidbr-sway-tweaks:1507
 msgid "Papel de parede"
 msgstr "배경 화면"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1509
+#: usr/bin/voidbr-sway-tweaks:1509
 msgid "Imagem"
 msgstr "이미지"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1510
+#: usr/bin/voidbr-sway-tweaks:1510
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "voidbr-wallpapers와 ~/.local/share/backgrounds의 이미지."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1512
+#: usr/bin/voidbr-sway-tweaks:1512
 msgid "📂 Escolher outra imagem…"
 msgstr "📂 다른 이미지 선택…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1516
+#: usr/bin/voidbr-sway-tweaks:1516
 msgid "Ajuste na tela"
 msgstr "화면 맞춤"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1517
+#: usr/bin/voidbr-sway-tweaks:1517
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "이미지 크기가 맞지 않을 때 화면을 채우는 방식입니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1518
+#: usr/bin/voidbr-sway-tweaks:1518
 msgid "Vale para todas as áreas de trabalho e todos os monitores."
 msgstr "모든 작업 공간과 모든 모니터에 적용됩니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1522
+#: usr/bin/voidbr-sway-tweaks:1522
 msgid "Teclado"
 msgstr "키보드"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1523
+#: usr/bin/voidbr-sway-tweaks:1523
 msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
 msgstr "ℹ️ 키보드 배열은 시스템 설정으로, 터미널과 로그인 화면과 같습니다. 🌐 언어 및 지역 탭에서 바꾸세요."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1525
+#: usr/bin/voidbr-sway-tweaks:1525
 msgid "Num Lock ligado ao entrar"
 msgstr "로그인 시 Num Lock 켜기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1525
+#: usr/bin/voidbr-sway-tweaks:1525
 msgid "Vale no próximo login."
 msgstr "다음 로그인부터 적용됩니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1526
+#: usr/bin/voidbr-sway-tweaks:1526
 msgid "Velocidade de repetição"
 msgstr "반복 속도"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1527
+#: usr/bin/voidbr-sway-tweaks:1527
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "누르고 있는 키가 1초에 반복되는 횟수입니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1528
+#: usr/bin/voidbr-sway-tweaks:1528
 msgid "Espera antes de repetir"
 msgstr "반복 전 대기 시간"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1529
+#: usr/bin/voidbr-sway-tweaks:1529
 msgid "Touchpad"
 msgstr "터치패드"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1530
+#: usr/bin/voidbr-sway-tweaks:1530
 msgid "Toque para clicar"
 msgstr "탭하여 클릭"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1531
+#: usr/bin/voidbr-sway-tweaks:1531
 msgid "Rolagem natural"
 msgstr "자연스러운 스크롤"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1532
+#: usr/bin/voidbr-sway-tweaks:1532
 msgid "O conteúdo acompanha os dedos, como no celular."
 msgstr "휴대폰처럼 내용이 손가락을 따라 움직입니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1533
+#: usr/bin/voidbr-sway-tweaks:1533
 msgid "Desligar enquanto digita"
 msgstr "입력 중에는 끄기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1534
+#: usr/bin/voidbr-sway-tweaks:1534
 msgid "Evita clique sem querer com a palma da mão."
 msgstr "손바닥으로 잘못 클릭하는 것을 막습니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1535
+#: usr/bin/voidbr-sway-tweaks:1535
 msgid "Velocidade do ponteiro"
 msgstr "포인터 속도"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1536
+#: usr/bin/voidbr-sway-tweaks:1536
 msgid "0 é o padrão."
 msgstr "0이 기본값입니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1540
+#: usr/bin/voidbr-sway-tweaks:1540
 msgid "Áreas de trabalho"
 msgstr "작업 공간"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1541
+#: usr/bin/voidbr-sway-tweaks:1541
 msgid "Sempre na barra"
 msgstr "항상 바에 표시"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1542
+#: usr/bin/voidbr-sway-tweaks:1542
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "비어 있어도 바에 고정할 작업 공간 수입니다. 나머지는 사용할 때 나타납니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1544
+#: usr/bin/voidbr-sway-tweaks:1544
 msgid "Nomes"
 msgstr "이름"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1544
+#: usr/bin/voidbr-sway-tweaks:1544
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "쉼표로 구분해 순서대로. 빠진 것은 번호만 남습니다. 예: Web, 코드, 채팅"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1546
+#: usr/bin/voidbr-sway-tweaks:1546
 msgid "Web, Código, Chat"
 msgstr "Web, 코드, 채팅"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1547
+#: usr/bin/voidbr-sway-tweaks:1547
 msgid "Na barra mostrar"
 msgstr "바에 표시"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1548
+#: usr/bin/voidbr-sway-tweaks:1548
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0은 작업 공간으로 이동하고, Super+Shift+1…0은 창을 함께 옮깁니다. 단축키는 이름을 따라갑니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1644
+#: usr/bin/voidbr-sway-tweaks:1644
 msgid "✔ Configuração atual carregada."
 msgstr "✔ 현재 설정을 불러왔습니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1645
+#: usr/bin/voidbr-sway-tweaks:1645
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway가 실행 중이 아닙니다: 변경 사항은 다음 로그인부터 적용됩니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1680
+#: usr/bin/voidbr-sway-tweaks:1680
 msgid "ℹ️ Nada mudou."
 msgstr "ℹ️ 바뀐 것이 없습니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1683
+#: usr/bin/voidbr-sway-tweaks:1683
 #, python-format
 msgid "✅ Aplicado: %s. As janelas continuam abertas."
 msgstr "✅ 적용됨: %s. 창은 그대로 열려 있습니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1688
+#: usr/bin/voidbr-sway-tweaks:1688
 msgid "Restaurar o padrão VoidBR?"
 msgstr "VoidBR 기본값으로 되돌릴까요?"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1689
+#: usr/bin/voidbr-sway-tweaks:1689
 msgid "Atalhos, janelas, teclado, barra, tema, cursor, fonte e papel de parede voltam ao padrão do VoidBR."
 msgstr "단축키, 창, 키보드, 바, 테마, 커서, 글꼴, 배경 화면이 VoidBR 기본값으로 돌아갑니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1692
+#: usr/bin/voidbr-sway-tweaks:1692
 msgid "Restaurar o padrão do Sway?"
 msgstr "Sway 기본값으로 되돌릴까요?"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1693
+#: usr/bin/voidbr-sway-tweaks:1693
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config가 Sway 원래 상태로 돌아갑니다: Sway 자체의 단축키, 창, swaybar이며 VoidBR 것은 없습니다. 키보드, 터치패드, 커서, 배경 화면은 그대로입니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1696
+#: usr/bin/voidbr-sway-tweaks:1696
 #, python-format
 msgid "A configuração atual fica guardada em %s."
 msgstr "현재 설정은 %s에 보관됩니다."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1697
+#: usr/bin/voidbr-sway-tweaks:1697
 msgid "Cancelar"
 msgstr "취소"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1697
+#: usr/bin/voidbr-sway-tweaks:1697
 msgid "Restaurar"
 msgstr "되돌리기"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1724
+#: usr/bin/voidbr-sway-tweaks:1724
 #, python-format
 msgid "✅ Padrão %s restaurado. Backup em %s."
 msgstr "✅ %s 기본값으로 되돌렸습니다. 백업: %s."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1728
+#: usr/bin/voidbr-sway-tweaks:1728
 msgid "Imagem do papel de parede"
 msgstr "배경 화면 이미지"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1730
+#: usr/bin/voidbr-sway-tweaks:1730
 msgid "Imagens"
 msgstr "이미지"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1792
+#: usr/bin/voidbr-sway-tweaks:1792
 msgid ""
 "Ajustes do Sway do VoidBR:\n"
 "janelas, barra em ilha, aparência,\n"
@@ -694,7 +694,7 @@ msgstr ""
 "창, 섬 모양 바, 모양,\n"
 "배경 화면, 키보드, 작업 공간."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1821
+#: usr/bin/voidbr-sway-tweaks:1821
 msgid ""
 "Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
@@ -702,7 +702,7 @@ msgstr ""
 "사용법: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1826
+#: usr/bin/voidbr-sway-tweaks:1826
 #, python-format
 msgid "Padrão restaurado. Backup em %s"
 msgstr "기본값으로 되돌렸습니다. 백업: %s"

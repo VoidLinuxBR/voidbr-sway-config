@@ -14,226 +14,226 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:16
+#: usr/local/bin/voidbr-sway-shortcuts:16
 msgid "Geral"
 msgstr "全般"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:17
+#: usr/local/bin/voidbr-sway-shortcuts:17
 msgid "Abrir terminal"
 msgstr "端末を開く"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:18
+#: usr/local/bin/voidbr-sway-shortcuts:18
 msgid "Abrir lançador de aplicativos"
 msgstr "アプリケーションランチャーを開く"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:19
+#: usr/local/bin/voidbr-sway-shortcuts:19
 msgid "Recarregar configuração do Sway"
 msgstr "Sway の設定を再読み込み"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:20
+#: usr/local/bin/voidbr-sway-shortcuts:20
 msgid "Reiniciar o Sway"
 msgstr "Sway を再起動"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:21
+#: usr/local/bin/voidbr-sway-shortcuts:21
 msgid "Encerrar sessão do Sway"
 msgstr "Sway のセッションを終了"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:22
+#: usr/local/bin/voidbr-sway-shortcuts:22
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "VoidBR Sway Tweaks を開く"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:23
+#: usr/local/bin/voidbr-sway-shortcuts:23
 msgid "Fechar janela em foco"
 msgstr "フォーカス中のウィンドウを閉じる"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:24
+#: usr/local/bin/voidbr-sway-shortcuts:24
 msgid "Bloquear tela"
 msgstr "画面をロック"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:25
+#: usr/local/bin/voidbr-sway-shortcuts:25
 msgid "Capturar tela"
 msgstr "スクリーンショット"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:27
+#: usr/local/bin/voidbr-sway-shortcuts:27
 msgid "Foco"
 msgstr "フォーカス"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:28 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:32
+#: usr/local/bin/voidbr-sway-shortcuts:28 usr/local/bin/voidbr-sway-shortcuts:32
 msgid "Mover foco para a esquerda"
 msgstr "フォーカスを左へ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:29 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:33
+#: usr/local/bin/voidbr-sway-shortcuts:29 usr/local/bin/voidbr-sway-shortcuts:33
 msgid "Mover foco para baixo"
 msgstr "フォーカスを下へ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:30 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:34
+#: usr/local/bin/voidbr-sway-shortcuts:30 usr/local/bin/voidbr-sway-shortcuts:34
 msgid "Mover foco para cima"
 msgstr "フォーカスを上へ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:31 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:35
+#: usr/local/bin/voidbr-sway-shortcuts:31 usr/local/bin/voidbr-sway-shortcuts:35
 msgid "Mover foco para a direita"
 msgstr "フォーカスを右へ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:36
+#: usr/local/bin/voidbr-sway-shortcuts:36
 msgid "Mover foco para o contêiner pai"
 msgstr "フォーカスを親コンテナへ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:37
+#: usr/local/bin/voidbr-sway-shortcuts:37
 msgid "Alternar para a janela anterior"
 msgstr "前のウィンドウに切り替え"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:39
+#: usr/local/bin/voidbr-sway-shortcuts:39
 msgid "Mover Janelas"
 msgstr "ウィンドウの移動"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:40 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:44
+#: usr/local/bin/voidbr-sway-shortcuts:40 usr/local/bin/voidbr-sway-shortcuts:44
 msgid "Mover janela para a esquerda"
 msgstr "ウィンドウを左へ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:41 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:45
+#: usr/local/bin/voidbr-sway-shortcuts:41 usr/local/bin/voidbr-sway-shortcuts:45
 msgid "Mover janela para baixo"
 msgstr "ウィンドウを下へ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:42 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:46
+#: usr/local/bin/voidbr-sway-shortcuts:42 usr/local/bin/voidbr-sway-shortcuts:46
 msgid "Mover janela para cima"
 msgstr "ウィンドウを上へ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:43 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:47
+#: usr/local/bin/voidbr-sway-shortcuts:43 usr/local/bin/voidbr-sway-shortcuts:47
 msgid "Mover janela para a direita"
 msgstr "ウィンドウを右へ"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:49
+#: usr/local/bin/voidbr-sway-shortcuts:49
 msgid "Layouts"
 msgstr "レイアウト"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:50
+#: usr/local/bin/voidbr-sway-shortcuts:50
 msgid "Divisão horizontal"
 msgstr "水平分割"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:51
+#: usr/local/bin/voidbr-sway-shortcuts:51
 msgid "Divisão vertical"
 msgstr "垂直分割"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:52
+#: usr/local/bin/voidbr-sway-shortcuts:52
 msgid "Layout empilhado"
 msgstr "スタックレイアウト"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:53
+#: usr/local/bin/voidbr-sway-shortcuts:53
 msgid "Layout em abas"
 msgstr "タブレイアウト"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:54
+#: usr/local/bin/voidbr-sway-shortcuts:54
 msgid "Alternar modo de divisão"
 msgstr "分割モードを切り替え"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:55
+#: usr/local/bin/voidbr-sway-shortcuts:55
 msgid "Alternar tela cheia"
 msgstr "全画面表示の切り替え"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:56
+#: usr/local/bin/voidbr-sway-shortcuts:56
 msgid "Alternar modo flutuante"
 msgstr "フローティング表示の切り替え"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:57
+#: usr/local/bin/voidbr-sway-shortcuts:57
 msgid "Alternar modo de foco"
 msgstr "フォーカスモードを切り替え"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:59
+#: usr/local/bin/voidbr-sway-shortcuts:59
 msgid "Scratchpad"
 msgstr "スクラッチパッド"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:60
+#: usr/local/bin/voidbr-sway-shortcuts:60
 msgid "Enviar janela para o scratchpad"
 msgstr "ウィンドウをスクラッチパッドへ送る"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:61
+#: usr/local/bin/voidbr-sway-shortcuts:61
 msgid "Exibir scratchpad"
 msgstr "スクラッチパッドを表示"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:63
+#: usr/local/bin/voidbr-sway-shortcuts:63
 msgid "Áreas de Trabalho"
 msgstr "ワークスペース"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:64
+#: usr/local/bin/voidbr-sway-shortcuts:64
 msgid "Alternar área de trabalho"
 msgstr "ワークスペースを切り替え"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:65
+#: usr/local/bin/voidbr-sway-shortcuts:65
 msgid "Mover janela para a área de trabalho"
 msgstr "ウィンドウをワークスペースへ移動"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:67
+#: usr/local/bin/voidbr-sway-shortcuts:67
 msgid "Redimensionamento"
 msgstr "サイズ変更"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:68
+#: usr/local/bin/voidbr-sway-shortcuts:68
 msgid "Entrar no modo de redimensionamento"
 msgstr "サイズ変更モードに入る"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:69 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:84
+#: usr/local/bin/voidbr-sway-shortcuts:69 usr/local/bin/voidbr-sway-shortcuts:84
 msgid "Redimensionar janela"
 msgstr "ウィンドウのサイズを変更"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:70
+#: usr/local/bin/voidbr-sway-shortcuts:70
 msgid "Sair do modo de redimensionamento"
 msgstr "サイズ変更モードを終了"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:72
+#: usr/local/bin/voidbr-sway-shortcuts:72
 msgid "Multimídia"
 msgstr "マルチメディア"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:73
+#: usr/local/bin/voidbr-sway-shortcuts:73
 msgid "Aumentar volume"
 msgstr "音量を上げる"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:74
+#: usr/local/bin/voidbr-sway-shortcuts:74
 msgid "Diminuir volume"
 msgstr "音量を下げる"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:75
+#: usr/local/bin/voidbr-sway-shortcuts:75
 msgid "Ativar/Desativar mudo"
 msgstr "ミュートの切り替え"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:76
+#: usr/local/bin/voidbr-sway-shortcuts:76
 msgid "Reproduzir/Pausar"
 msgstr "再生/一時停止"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:77
+#: usr/local/bin/voidbr-sway-shortcuts:77
 msgid "Próxima faixa"
 msgstr "次のトラック"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:78
+#: usr/local/bin/voidbr-sway-shortcuts:78
 msgid "Faixa anterior"
 msgstr "前のトラック"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:79
+#: usr/local/bin/voidbr-sway-shortcuts:79
 msgid "Aumentar brilho"
 msgstr "明るさを上げる"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:80
+#: usr/local/bin/voidbr-sway-shortcuts:80
 msgid "Diminuir brilho"
 msgstr "明るさを下げる"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:82
+#: usr/local/bin/voidbr-sway-shortcuts:82
 msgid "Mouse"
 msgstr "マウス"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:83
+#: usr/local/bin/voidbr-sway-shortcuts:83
 msgid "Mover janela"
 msgstr "ウィンドウを移動"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:86
+#: usr/local/bin/voidbr-sway-shortcuts:86
 msgid "VoidBR"
 msgstr "VoidBR"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:87 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:103 /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:114
+#: usr/local/bin/voidbr-sway-shortcuts:87 usr/local/bin/voidbr-sway-shortcuts:103 usr/local/bin/voidbr-sway-shortcuts:114
 msgid "Atalhos do VoidBR Sway"
 msgstr "VoidBR Sway のショートカット"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:125
+#: usr/local/bin/voidbr-sway-shortcuts:125
 msgid "Pesquisar atalhos..."
 msgstr "ショートカットを検索..."
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-shortcuts:163
+#: usr/local/bin/voidbr-sway-shortcuts:163
 msgid "Fechar"
 msgstr "閉じる"

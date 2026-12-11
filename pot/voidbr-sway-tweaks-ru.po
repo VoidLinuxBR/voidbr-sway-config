@@ -14,677 +14,677 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:151
+#: usr/bin/voidbr-sway-tweaks:151
 msgid "Preencher (corta as sobras)"
 msgstr "Заполнить (обрезая лишнее)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:151
+#: usr/bin/voidbr-sway-tweaks:151
 msgid "Caber (sem cortar)"
 msgstr "Вписать (без обрезки)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Esticar"
 msgstr "Растянуть"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Centralizar"
 msgstr "По центру"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Lado a lado"
 msgstr "Рядом"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:170
+#: usr/bin/voidbr-sway-tweaks:170
 msgid "Só a borda (sem barra de título)"
 msgstr "Только рамка (без заголовка)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:170
+#: usr/bin/voidbr-sway-tweaks:170
 msgid "Com barra de título"
 msgstr "С заголовком"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:171
+#: usr/bin/voidbr-sway-tweaks:171
 msgid "Sem borda"
 msgstr "Без рамки"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:172
+#: usr/bin/voidbr-sway-tweaks:172
 msgid "Lado a lado (divide a tela)"
 msgstr "Рядом (делит экран)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:172
+#: usr/bin/voidbr-sway-tweaks:172
 msgid "Em abas"
 msgstr "Вкладками"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:173
+#: usr/bin/voidbr-sway-tweaks:173
 msgid "Empilhado"
 msgstr "Стопкой"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:176
+#: usr/bin/voidbr-sway-tweaks:176
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "По умолчанию Sway (серо-синий)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:177
+#: usr/bin/voidbr-sway-tweaks:177
 msgid "Azul Tokyo Night"
 msgstr "Синий Tokyo Night"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:178
+#: usr/bin/voidbr-sway-tweaks:178
 msgid "Ciano"
 msgstr "Голубой"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:179
+#: usr/bin/voidbr-sway-tweaks:179
 msgid "Verde"
 msgstr "Зелёный"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:180
+#: usr/bin/voidbr-sway-tweaks:180
 msgid "Lilás"
 msgstr "Сиреневый"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:181
+#: usr/bin/voidbr-sway-tweaks:181
 msgid "Laranja"
 msgstr "Оранжевый"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:182
+#: usr/bin/voidbr-sway-tweaks:182
 msgid "Vermelho"
 msgstr "Красный"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:184
+#: usr/bin/voidbr-sway-tweaks:184
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "Остров VoidBR (плавающая, скруглённые углы)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:185
+#: usr/bin/voidbr-sway-tweaks:185
 msgid "Inteira (de ponta a ponta, colada na borda)"
 msgstr "Во всю ширину (от края до края, у края экрана)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:186
+#: usr/bin/voidbr-sway-tweaks:186
 msgid "Em cima"
 msgstr "Вверху"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:186
+#: usr/bin/voidbr-sway-tweaks:186
 msgid "Embaixo"
 msgstr "Внизу"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:187
+#: usr/bin/voidbr-sway-tweaks:187
 msgid "Ícones (padrão VoidBR)"
 msgstr "Значки (по умолчанию VoidBR)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:187
+#: usr/bin/voidbr-sway-tweaks:187
 msgid "Número e nome (1:Web)"
 msgstr "Номер и имя (1:Web)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:188
+#: usr/bin/voidbr-sway-tweaks:188
 msgid "Só o nome (Web)"
 msgstr "Только имя (Web)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:192
+#: usr/bin/voidbr-sway-tweaks:192
 msgid "Título da janela"
 msgstr "Заголовок окна"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:192
+#: usr/bin/voidbr-sway-tweaks:192
 msgid "nome da janela em foco no meio da barra"
 msgstr "имя активного окна в середине панели"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:194
+#: usr/bin/voidbr-sway-tweaks:194
 msgid "Botão de aplicativos"
 msgstr "Кнопка приложений"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:194
+#: usr/bin/voidbr-sway-tweaks:194
 msgid "abre a grade de apps (nwggrid)"
 msgstr "открывает сетку приложений (nwggrid)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:195
+#: usr/bin/voidbr-sway-tweaks:195
 msgid "Botão de atalhos"
 msgstr "Кнопка горячих клавиш"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:195
+#: usr/bin/voidbr-sway-tweaks:195
 msgid "lista dos atalhos (Super+F1)"
 msgstr "список горячих клавиш (Super+F1)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:196
+#: usr/bin/voidbr-sway-tweaks:196
 msgid "Volume e microfone"
 msgstr "Громкость и микрофон"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:198
+#: usr/bin/voidbr-sway-tweaks:198
 msgid "Memória"
 msgstr "Память"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:199
+#: usr/bin/voidbr-sway-tweaks:199
 msgid "Bateria"
 msgstr "Батарея"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:199
+#: usr/bin/voidbr-sway-tweaks:199
 msgid "só aparece em notebook"
 msgstr "показывается только на ноутбуках"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:200
+#: usr/bin/voidbr-sway-tweaks:200
 msgid "Relógio e calendário"
 msgstr "Часы и календарь"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:201
+#: usr/bin/voidbr-sway-tweaks:201
 msgid "Rede"
 msgstr "Сеть"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:202
+#: usr/bin/voidbr-sway-tweaks:202
 msgid "Bandeja"
 msgstr "Трей"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:202
+#: usr/bin/voidbr-sway-tweaks:202
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "сеть, Bluetooth, флешки и фоновые приложения"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:575
+#: usr/bin/voidbr-sway-tweaks:575
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway отклонил настройки, ничего не изменено:\n"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "janelas"
 msgstr "окна"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "barra"
 msgstr "панель"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "aparência"
 msgstr "внешний вид"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1061
+#: usr/bin/voidbr-sway-tweaks:1061
 msgid "escala da interface"
 msgstr "масштаб интерфейса"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "papel de parede"
 msgstr "обои"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "teclado"
 msgstr "клавиатура"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "touchpad"
 msgstr "тачпад"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1063
+#: usr/bin/voidbr-sway-tweaks:1063
 msgid "áreas de trabalho"
 msgstr "рабочие столы"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1076
+#: usr/bin/voidbr-sway-tweaks:1076
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Проверка и сохранение настроек Sway…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1080
+#: usr/bin/voidbr-sway-tweaks:1080
 msgid "Aparência…"
 msgstr "Внешний вид…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1092
+#: usr/bin/voidbr-sway-tweaks:1092
 msgid "Barra…"
 msgstr "Панель…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1113
+#: usr/bin/voidbr-sway-tweaks:1113
 msgid "Recarregando o Sway…"
 msgstr "Перезагрузка Sway…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1136
+#: usr/bin/voidbr-sway-tweaks:1136
 msgid "Guardando a configuração atual…"
 msgstr "Сохранение текущих настроек…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1140
+#: usr/bin/voidbr-sway-tweaks:1140
 msgid "Voltando ao padrão VoidBR…"
 msgstr "Возврат к настройкам VoidBR…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1165
+#: usr/bin/voidbr-sway-tweaks:1165
 msgid "Voltando ao padrão do Sway…"
 msgstr "Возврат к настройкам Sway…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1189
+#: usr/bin/voidbr-sway-tweaks:1189
 #, python-format
 msgid "%s (atual)"
 msgstr "%s (текущий)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1231
+#: usr/bin/voidbr-sway-tweaks:1231
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "Уменьшить шрифт (Ctrl -)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1232
+#: usr/bin/voidbr-sway-tweaks:1232
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "Обычный размер (Ctrl 0)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1233
+#: usr/bin/voidbr-sway-tweaks:1233
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "Увеличить шрифт (Ctrl +)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1241
+#: usr/bin/voidbr-sway-tweaks:1241
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Открыть папку настроек Sway"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1242
+#: usr/bin/voidbr-sway-tweaks:1242
 msgid "🗂️ Abrir os backups do app"
 msgstr "🗂️ Открыть резервные копии приложения"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1243
+#: usr/bin/voidbr-sway-tweaks:1243
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ О программе / Авторы"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1271
+#: usr/bin/voidbr-sway-tweaks:1271
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "Окна, панель-остров, внешний вид, обои, клавиатура и рабочие столы"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1279
+#: usr/bin/voidbr-sway-tweaks:1279
 msgid "🪟 Janelas"
 msgstr "🪟 Окна"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1280
+#: usr/bin/voidbr-sway-tweaks:1280
 msgid "🧱 Barra"
 msgstr "🧱 Панель"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1281
+#: usr/bin/voidbr-sway-tweaks:1281
 msgid "🎨 Aparência"
 msgstr "🎨 Внешний вид"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1282
+#: usr/bin/voidbr-sway-tweaks:1282
 msgid "🖼️ Papel de parede"
 msgstr "🖼️ Обои"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1283
+#: usr/bin/voidbr-sway-tweaks:1283
 msgid "⌨️ Teclado e touchpad"
 msgstr "⌨️ Клавиатура и тачпад"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1284
+#: usr/bin/voidbr-sway-tweaks:1284
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ Рабочие столы"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1296
+#: usr/bin/voidbr-sway-tweaks:1296
 msgid "🌐 Idioma e região"
 msgstr "🌐 Язык и регион"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1301
+#: usr/bin/voidbr-sway-tweaks:1301
 #, python-format
 msgid "aba Idioma e região desligada: %s"
 msgstr "вкладка «Язык и регион» отключена: %s"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1314
+#: usr/bin/voidbr-sway-tweaks:1314
 msgid "🔐 Tela de login"
 msgstr "🔐 Экран входа"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1320
+#: usr/bin/voidbr-sway-tweaks:1320
 #, python-format
 msgid "aba Tela de login desligada: %s"
 msgstr "вкладка «Экран входа» отключена: %s"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1330
+#: usr/bin/voidbr-sway-tweaks:1330
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Стандарт Sway"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1331
+#: usr/bin/voidbr-sway-tweaks:1331
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "Возвращает исходный config Sway (горячие клавиши, окна и swaybar самого Sway, без VoidBR). Клавиатура, тачпад, курсор и обои остаются."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1336
+#: usr/bin/voidbr-sway-tweaks:1336
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ Стандарт VoidBR"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1337
+#: usr/bin/voidbr-sway-tweaks:1337
 msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores Tokyo Night."
 msgstr "Возвращает полный вид VoidBR: панель-остров, горячие клавиши, тема и цвета Tokyo Night."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1342
+#: usr/bin/voidbr-sway-tweaks:1342
 msgid "✅ Aplicar"
 msgstr "✅ Применить"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1434
+#: usr/bin/voidbr-sway-tweaks:1434
 msgid "Bordas"
 msgstr "Рамки"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1435
+#: usr/bin/voidbr-sway-tweaks:1435
 msgid "Estilo da borda"
 msgstr "Стиль рамки"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1436
+#: usr/bin/voidbr-sway-tweaks:1436
 msgid "Com barra de título mostra o nome da janela em cima dela."
 msgstr "С заголовком имя окна показано над ним."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1437
+#: usr/bin/voidbr-sway-tweaks:1437
 msgid "Espessura da borda"
 msgstr "Толщина рамки"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1439
+#: usr/bin/voidbr-sway-tweaks:1439
 msgid "Cor da janela em foco"
 msgstr "Цвет активного окна"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1440
+#: usr/bin/voidbr-sway-tweaks:1440
 msgid "Esconder a borda com uma janela só"
 msgstr "Скрывать рамку, если окно одно"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1441
+#: usr/bin/voidbr-sway-tweaks:1441
 msgid "Sem borda quando a janela ocupa a área sozinha."
 msgstr "Без рамки, когда окно на столе одно."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1442
+#: usr/bin/voidbr-sway-tweaks:1442
 msgid "Espaços entre as janelas"
 msgstr "Отступы между окнами"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1443
+#: usr/bin/voidbr-sway-tweaks:1443
 msgid "Entre as janelas"
 msgstr "Между окнами"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1444
+#: usr/bin/voidbr-sway-tweaks:1444
 msgid "Até a borda da tela"
 msgstr "До края экрана"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1445
+#: usr/bin/voidbr-sway-tweaks:1445
 msgid "Somado ao espaço entre as janelas."
 msgstr "Прибавляется к отступу между окнами."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1446
+#: usr/bin/voidbr-sway-tweaks:1446
 msgid "Sem espaço com uma janela só"
 msgstr "Без отступов, если окно одно"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1447
+#: usr/bin/voidbr-sway-tweaks:1447
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "Единственное окно занимает весь экран."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1448
+#: usr/bin/voidbr-sway-tweaks:1448
 msgid "Fonte do título"
 msgstr "Шрифт заголовка"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1450 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1502
+#: usr/bin/voidbr-sway-tweaks:1450 usr/bin/voidbr-sway-tweaks:1502
 msgid "Fonte"
 msgstr "Шрифт"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1451 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1494 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1503
+#: usr/bin/voidbr-sway-tweaks:1451 usr/bin/voidbr-sway-tweaks:1494 usr/bin/voidbr-sway-tweaks:1503
 msgid "Tamanho"
 msgstr "Размер"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1452
+#: usr/bin/voidbr-sway-tweaks:1452
 msgid "Comportamento"
 msgstr "Поведение"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1453
+#: usr/bin/voidbr-sway-tweaks:1453
 msgid "Layout das áreas novas"
 msgstr "Раскладка новых столов"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1454
+#: usr/bin/voidbr-sway-tweaks:1454
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "Как окна располагаются на новом рабочем столе. Super+Q (вкладки), Super+S (стопка) и Super+E переключают сразу."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1456
+#: usr/bin/voidbr-sway-tweaks:1456
 msgid "Foco segue o mouse"
 msgstr "Фокус следует за мышью"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1457
+#: usr/bin/voidbr-sway-tweaks:1457
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "Окно под мышью получает ввод с клавиатуры без щелчка."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1461
+#: usr/bin/voidbr-sway-tweaks:1461
 msgid "Estilo"
 msgstr "Стиль"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1462
+#: usr/bin/voidbr-sway-tweaks:1462
 msgid "Estilo da barra"
 msgstr "Стиль панели"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1463
+#: usr/bin/voidbr-sway-tweaks:1463
 msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
 msgstr "Остров VoidBR: парит в стороне от края, со скруглёнными углами."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1465
+#: usr/bin/voidbr-sway-tweaks:1465
 msgid "Opacidade do fundo"
 msgstr "Непрозрачность фона"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1466
+#: usr/bin/voidbr-sway-tweaks:1466
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100% — сплошной фон; меньше — сквозь него видны обои."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1468
+#: usr/bin/voidbr-sway-tweaks:1468
 msgid "Posição e tamanho"
 msgstr "Положение и размер"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1469
+#: usr/bin/voidbr-sway-tweaks:1469
 msgid "Posição na tela"
 msgstr "Положение на экране"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1470
+#: usr/bin/voidbr-sway-tweaks:1470
 msgid "Altura"
 msgstr "Высота"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1471
+#: usr/bin/voidbr-sway-tweaks:1471
 msgid "Módulos"
 msgstr "Модули"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1475
+#: usr/bin/voidbr-sway-tweaks:1475
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "Кнопка VoidBR, рабочие столы, кнопка этого приложения и кнопка питания всегда остаются на панели."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1480
+#: usr/bin/voidbr-sway-tweaks:1480
 msgid "Tema dos aplicativos"
 msgstr "Тема приложений"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1482
+#: usr/bin/voidbr-sway-tweaks:1482
 msgid "Tema GTK"
 msgstr "Тема GTK"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1483
+#: usr/bin/voidbr-sway-tweaks:1483
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "Вид приложений GTK (Thunar, Firefox, это приложение…). Действует и для приложений X11 через xsettingsd и видно в nwg-look."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1485
+#: usr/bin/voidbr-sway-tweaks:1485
 msgid "Preferir modo escuro"
 msgstr "Предпочитать тёмный режим"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1486
+#: usr/bin/voidbr-sway-tweaks:1486
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "Приложения, следующие системе (Firefox…), открываются в тёмном режиме."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1488
+#: usr/bin/voidbr-sway-tweaks:1488
 msgid "Ícones"
 msgstr "Значки"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1489
+#: usr/bin/voidbr-sway-tweaks:1489
 msgid "Cursor"
 msgstr "Курсор"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1491
+#: usr/bin/voidbr-sway-tweaks:1491
 msgid "Tema do cursor"
 msgstr "Тема курсора"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1492
+#: usr/bin/voidbr-sway-tweaks:1492
 msgid "Tamanho do cursor"
 msgstr "Размер курсора"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1493
+#: usr/bin/voidbr-sway-tweaks:1493
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "В уже открытых приложениях курсор сменится при следующем входе."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1495
+#: usr/bin/voidbr-sway-tweaks:1495
 msgid "Escala da interface"
 msgstr "Масштаб интерфейса"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1496
+#: usr/bin/voidbr-sway-tweaks:1496
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "Увеличивает всё на экране: окна, панель, текст и курсор (полезно на экранах высокого разрешения). Действует для всех мониторов. Вне 100% и 200% старые приложения (X11) могут выглядеть слегка размытыми."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1500
+#: usr/bin/voidbr-sway-tweaks:1500
 msgid "Fonte da interface"
 msgstr "Шрифт интерфейса"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1507
+#: usr/bin/voidbr-sway-tweaks:1507
 msgid "Papel de parede"
 msgstr "Обои"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1509
+#: usr/bin/voidbr-sway-tweaks:1509
 msgid "Imagem"
 msgstr "Изображение"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1510
+#: usr/bin/voidbr-sway-tweaks:1510
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "Изображения из voidbr-wallpapers и ~/.local/share/backgrounds."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1512
+#: usr/bin/voidbr-sway-tweaks:1512
 msgid "📂 Escolher outra imagem…"
 msgstr "📂 Выбрать другое изображение…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1516
+#: usr/bin/voidbr-sway-tweaks:1516
 msgid "Ajuste na tela"
 msgstr "Размещение на экране"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1517
+#: usr/bin/voidbr-sway-tweaks:1517
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "Как изображение занимает экран, если размер не совпадает."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1518
+#: usr/bin/voidbr-sway-tweaks:1518
 msgid "Vale para todas as áreas de trabalho e todos os monitores."
 msgstr "Действует для всех рабочих столов и всех мониторов."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1522
+#: usr/bin/voidbr-sway-tweaks:1522
 msgid "Teclado"
 msgstr "Клавиатура"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1523
+#: usr/bin/voidbr-sway-tweaks:1523
 msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
 msgstr "ℹ️ Раскладка клавиатуры — системная, та же, что в терминале и на экране входа: меняется на вкладке 🌐 Язык и регион."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1525
+#: usr/bin/voidbr-sway-tweaks:1525
 msgid "Num Lock ligado ao entrar"
 msgstr "Num Lock включён при входе"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1525
+#: usr/bin/voidbr-sway-tweaks:1525
 msgid "Vale no próximo login."
 msgstr "Начнёт действовать при следующем входе."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1526
+#: usr/bin/voidbr-sway-tweaks:1526
 msgid "Velocidade de repetição"
 msgstr "Скорость повтора"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1527
+#: usr/bin/voidbr-sway-tweaks:1527
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "Сколько раз в секунду повторяется удерживаемая клавиша."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1528
+#: usr/bin/voidbr-sway-tweaks:1528
 msgid "Espera antes de repetir"
 msgstr "Задержка перед повтором"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1529
+#: usr/bin/voidbr-sway-tweaks:1529
 msgid "Touchpad"
 msgstr "Тачпад"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1530
+#: usr/bin/voidbr-sway-tweaks:1530
 msgid "Toque para clicar"
 msgstr "Касание для щелчка"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1531
+#: usr/bin/voidbr-sway-tweaks:1531
 msgid "Rolagem natural"
 msgstr "Естественная прокрутка"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1532
+#: usr/bin/voidbr-sway-tweaks:1532
 msgid "O conteúdo acompanha os dedos, como no celular."
 msgstr "Содержимое движется за пальцами, как на телефоне."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1533
+#: usr/bin/voidbr-sway-tweaks:1533
 msgid "Desligar enquanto digita"
 msgstr "Отключать при наборе текста"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1534
+#: usr/bin/voidbr-sway-tweaks:1534
 msgid "Evita clique sem querer com a palma da mão."
 msgstr "Защищает от случайных нажатий ладонью."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1535
+#: usr/bin/voidbr-sway-tweaks:1535
 msgid "Velocidade do ponteiro"
 msgstr "Скорость указателя"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1536
+#: usr/bin/voidbr-sway-tweaks:1536
 msgid "0 é o padrão."
 msgstr "0 — значение по умолчанию."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1540
+#: usr/bin/voidbr-sway-tweaks:1540
 msgid "Áreas de trabalho"
 msgstr "Рабочие столы"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1541
+#: usr/bin/voidbr-sway-tweaks:1541
 msgid "Sempre na barra"
 msgstr "Всегда на панели"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1542
+#: usr/bin/voidbr-sway-tweaks:1542
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "Сколько рабочих столов всегда на панели, даже пустых. Остальные появляются при использовании."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1544
+#: usr/bin/voidbr-sway-tweaks:1544
 msgid "Nomes"
 msgstr "Имена"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1544
+#: usr/bin/voidbr-sway-tweaks:1544
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "Через запятую, по порядку. Недостающие остаются только с номером. Пример: Web, Код, Чат"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1546
+#: usr/bin/voidbr-sway-tweaks:1546
 msgid "Web, Código, Chat"
 msgstr "Web, Код, Чат"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1547
+#: usr/bin/voidbr-sway-tweaks:1547
 msgid "Na barra mostrar"
 msgstr "Показывать на панели"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1548
+#: usr/bin/voidbr-sway-tweaks:1548
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 — перейти на стол; Super+Shift+1…0 — перенести туда окно. Горячие клавиши следуют за именами."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1644
+#: usr/bin/voidbr-sway-tweaks:1644
 msgid "✔ Configuração atual carregada."
 msgstr "✔ Текущие настройки загружены."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1645
+#: usr/bin/voidbr-sway-tweaks:1645
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway не запущен: изменения вступят в силу при следующем входе."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1680
+#: usr/bin/voidbr-sway-tweaks:1680
 msgid "ℹ️ Nada mudou."
 msgstr "ℹ️ Ничего не изменилось."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1683
+#: usr/bin/voidbr-sway-tweaks:1683
 #, python-format
 msgid "✅ Aplicado: %s. As janelas continuam abertas."
 msgstr "✅ Применено: %s. Окна остаются открытыми."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1688
+#: usr/bin/voidbr-sway-tweaks:1688
 msgid "Restaurar o padrão VoidBR?"
 msgstr "Восстановить настройки VoidBR?"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1689
+#: usr/bin/voidbr-sway-tweaks:1689
 msgid "Atalhos, janelas, teclado, barra, tema, cursor, fonte e papel de parede voltam ao padrão do VoidBR."
 msgstr "Горячие клавиши, окна, клавиатура, панель, тема, курсор, шрифт и обои вернутся к настройкам VoidBR."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1692
+#: usr/bin/voidbr-sway-tweaks:1692
 msgid "Restaurar o padrão do Sway?"
 msgstr "Восстановить настройки Sway?"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1693
+#: usr/bin/voidbr-sway-tweaks:1693
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "Config вернётся к исходному Sway: горячие клавиши, окна и swaybar самого Sway, без VoidBR. Клавиатура, тачпад, курсор и обои останутся."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1696
+#: usr/bin/voidbr-sway-tweaks:1696
 #, python-format
 msgid "A configuração atual fica guardada em %s."
 msgstr "Текущие настройки сохраняются в %s."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1697
+#: usr/bin/voidbr-sway-tweaks:1697
 msgid "Cancelar"
 msgstr "Отмена"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1697
+#: usr/bin/voidbr-sway-tweaks:1697
 msgid "Restaurar"
 msgstr "Восстановить"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1724
+#: usr/bin/voidbr-sway-tweaks:1724
 #, python-format
 msgid "✅ Padrão %s restaurado. Backup em %s."
 msgstr "✅ Настройки %s восстановлены. Резервная копия в %s."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1728
+#: usr/bin/voidbr-sway-tweaks:1728
 msgid "Imagem do papel de parede"
 msgstr "Изображение для обоев"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1730
+#: usr/bin/voidbr-sway-tweaks:1730
 msgid "Imagens"
 msgstr "Изображения"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1792
+#: usr/bin/voidbr-sway-tweaks:1792
 msgid ""
 "Ajustes do Sway do VoidBR:\n"
 "janelas, barra em ilha, aparência,\n"
@@ -694,7 +694,7 @@ msgstr ""
 "окна, панель-остров, внешний вид,\n"
 "обои, клавиатура и рабочие столы."
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1821
+#: usr/bin/voidbr-sway-tweaks:1821
 msgid ""
 "Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
@@ -702,7 +702,7 @@ msgstr ""
 "Использование: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1826
+#: usr/bin/voidbr-sway-tweaks:1826
 #, python-format
 msgid "Padrão restaurado. Backup em %s"
 msgstr "Настройки по умолчанию восстановлены. Резервная копия в %s"

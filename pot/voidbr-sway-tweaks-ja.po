@@ -14,677 +14,677 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:151
+#: usr/bin/voidbr-sway-tweaks:151
 msgid "Preencher (corta as sobras)"
 msgstr "全体に表示（はみ出しを切り取る）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:151
+#: usr/bin/voidbr-sway-tweaks:151
 msgid "Caber (sem cortar)"
 msgstr "収める（切り取らない）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Esticar"
 msgstr "引き伸ばす"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Centralizar"
 msgstr "中央に配置"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:152
+#: usr/bin/voidbr-sway-tweaks:152
 msgid "Lado a lado"
 msgstr "横並び"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:170
+#: usr/bin/voidbr-sway-tweaks:170
 msgid "Só a borda (sem barra de título)"
 msgstr "枠だけ（タイトルバーなし）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:170
+#: usr/bin/voidbr-sway-tweaks:170
 msgid "Com barra de título"
 msgstr "タイトルバーあり"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:171
+#: usr/bin/voidbr-sway-tweaks:171
 msgid "Sem borda"
 msgstr "枠なし"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:172
+#: usr/bin/voidbr-sway-tweaks:172
 msgid "Lado a lado (divide a tela)"
 msgstr "並べる（画面を分割）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:172
+#: usr/bin/voidbr-sway-tweaks:172
 msgid "Em abas"
 msgstr "タブ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:173
+#: usr/bin/voidbr-sway-tweaks:173
 msgid "Empilhado"
 msgstr "スタック"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:176
+#: usr/bin/voidbr-sway-tweaks:176
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway の既定（灰色がかった青）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:177
+#: usr/bin/voidbr-sway-tweaks:177
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night ブルー"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:178
+#: usr/bin/voidbr-sway-tweaks:178
 msgid "Ciano"
 msgstr "シアン"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:179
+#: usr/bin/voidbr-sway-tweaks:179
 msgid "Verde"
 msgstr "グリーン"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:180
+#: usr/bin/voidbr-sway-tweaks:180
 msgid "Lilás"
 msgstr "ライラック"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:181
+#: usr/bin/voidbr-sway-tweaks:181
 msgid "Laranja"
 msgstr "オレンジ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:182
+#: usr/bin/voidbr-sway-tweaks:182
 msgid "Vermelho"
 msgstr "レッド"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:184
+#: usr/bin/voidbr-sway-tweaks:184
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR アイランド（フローティング、角丸）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:185
+#: usr/bin/voidbr-sway-tweaks:185
 msgid "Inteira (de ponta a ponta, colada na borda)"
 msgstr "全幅（端から端まで、画面の縁に密着）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:186
+#: usr/bin/voidbr-sway-tweaks:186
 msgid "Em cima"
 msgstr "上"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:186
+#: usr/bin/voidbr-sway-tweaks:186
 msgid "Embaixo"
 msgstr "下"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:187
+#: usr/bin/voidbr-sway-tweaks:187
 msgid "Ícones (padrão VoidBR)"
 msgstr "アイコン（VoidBR の既定）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:187
+#: usr/bin/voidbr-sway-tweaks:187
 msgid "Número e nome (1:Web)"
 msgstr "番号と名前（1:Web）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:188
+#: usr/bin/voidbr-sway-tweaks:188
 msgid "Só o nome (Web)"
 msgstr "名前だけ（Web）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:192
+#: usr/bin/voidbr-sway-tweaks:192
 msgid "Título da janela"
 msgstr "ウィンドウのタイトル"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:192
+#: usr/bin/voidbr-sway-tweaks:192
 msgid "nome da janela em foco no meio da barra"
 msgstr "フォーカス中のウィンドウ名をバーの中央に"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:194
+#: usr/bin/voidbr-sway-tweaks:194
 msgid "Botão de aplicativos"
 msgstr "アプリケーションボタン"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:194
+#: usr/bin/voidbr-sway-tweaks:194
 msgid "abre a grade de apps (nwggrid)"
 msgstr "アプリのグリッドを開く（nwggrid）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:195
+#: usr/bin/voidbr-sway-tweaks:195
 msgid "Botão de atalhos"
 msgstr "ショートカットボタン"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:195
+#: usr/bin/voidbr-sway-tweaks:195
 msgid "lista dos atalhos (Super+F1)"
 msgstr "ショートカットの一覧（Super+F1）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:196
+#: usr/bin/voidbr-sway-tweaks:196
 msgid "Volume e microfone"
 msgstr "音量とマイク"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:198
+#: usr/bin/voidbr-sway-tweaks:198
 msgid "Memória"
 msgstr "メモリー"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:199
+#: usr/bin/voidbr-sway-tweaks:199
 msgid "Bateria"
 msgstr "バッテリー"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:199
+#: usr/bin/voidbr-sway-tweaks:199
 msgid "só aparece em notebook"
 msgstr "ノートパソコンでのみ表示"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:200
+#: usr/bin/voidbr-sway-tweaks:200
 msgid "Relógio e calendário"
 msgstr "時計とカレンダー"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:201
+#: usr/bin/voidbr-sway-tweaks:201
 msgid "Rede"
 msgstr "ネットワーク"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:202
+#: usr/bin/voidbr-sway-tweaks:202
 msgid "Bandeja"
 msgstr "トレイ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:202
+#: usr/bin/voidbr-sway-tweaks:202
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "ネットワーク・Bluetooth・USB メモリー・バックグラウンドアプリ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:575
+#: usr/bin/voidbr-sway-tweaks:575
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway が設定を受け付けなかったため、何も変更していません:\n"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "janelas"
 msgstr "ウィンドウ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "barra"
 msgstr "バー"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1060
+#: usr/bin/voidbr-sway-tweaks:1060
 msgid "aparência"
 msgstr "外観"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1061
+#: usr/bin/voidbr-sway-tweaks:1061
 msgid "escala da interface"
 msgstr "画面の倍率"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "papel de parede"
 msgstr "壁紙"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "teclado"
 msgstr "キーボード"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1062
+#: usr/bin/voidbr-sway-tweaks:1062
 msgid "touchpad"
 msgstr "タッチパッド"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1063
+#: usr/bin/voidbr-sway-tweaks:1063
 msgid "áreas de trabalho"
 msgstr "ワークスペース"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1076
+#: usr/bin/voidbr-sway-tweaks:1076
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Sway の設定を確認して保存しています…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1080
+#: usr/bin/voidbr-sway-tweaks:1080
 msgid "Aparência…"
 msgstr "外観…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1092
+#: usr/bin/voidbr-sway-tweaks:1092
 msgid "Barra…"
 msgstr "バー…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1113
+#: usr/bin/voidbr-sway-tweaks:1113
 msgid "Recarregando o Sway…"
 msgstr "Sway を再読み込みしています…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1136
+#: usr/bin/voidbr-sway-tweaks:1136
 msgid "Guardando a configuração atual…"
 msgstr "現在の設定を保存しています…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1140
+#: usr/bin/voidbr-sway-tweaks:1140
 msgid "Voltando ao padrão VoidBR…"
 msgstr "VoidBR の既定に戻しています…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1165
+#: usr/bin/voidbr-sway-tweaks:1165
 msgid "Voltando ao padrão do Sway…"
 msgstr "Sway の既定に戻しています…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1189
+#: usr/bin/voidbr-sway-tweaks:1189
 #, python-format
 msgid "%s (atual)"
 msgstr "%s（現在）"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1231
+#: usr/bin/voidbr-sway-tweaks:1231
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "文字を小さく (Ctrl -)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1232
+#: usr/bin/voidbr-sway-tweaks:1232
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "標準サイズ (Ctrl 0)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1233
+#: usr/bin/voidbr-sway-tweaks:1233
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "文字を大きく (Ctrl +)"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1241
+#: usr/bin/voidbr-sway-tweaks:1241
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Sway の設定フォルダーを開く"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1242
+#: usr/bin/voidbr-sway-tweaks:1242
 msgid "🗂️ Abrir os backups do app"
 msgstr "🗂️ アプリのバックアップを開く"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1243
+#: usr/bin/voidbr-sway-tweaks:1243
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ このアプリについて / クレジット"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1271
+#: usr/bin/voidbr-sway-tweaks:1271
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "ウィンドウ・アイランドバー・外観・壁紙・キーボード・ワークスペース"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1279
+#: usr/bin/voidbr-sway-tweaks:1279
 msgid "🪟 Janelas"
 msgstr "🪟 ウィンドウ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1280
+#: usr/bin/voidbr-sway-tweaks:1280
 msgid "🧱 Barra"
 msgstr "🧱 バー"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1281
+#: usr/bin/voidbr-sway-tweaks:1281
 msgid "🎨 Aparência"
 msgstr "🎨 外観"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1282
+#: usr/bin/voidbr-sway-tweaks:1282
 msgid "🖼️ Papel de parede"
 msgstr "🖼️ 壁紙"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1283
+#: usr/bin/voidbr-sway-tweaks:1283
 msgid "⌨️ Teclado e touchpad"
 msgstr "⌨️ キーボードとタッチパッド"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1284
+#: usr/bin/voidbr-sway-tweaks:1284
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ ワークスペース"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1296
+#: usr/bin/voidbr-sway-tweaks:1296
 msgid "🌐 Idioma e região"
 msgstr "🌐 言語と地域"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1301
+#: usr/bin/voidbr-sway-tweaks:1301
 #, python-format
 msgid "aba Idioma e região desligada: %s"
 msgstr "「言語と地域」タブを無効化: %s"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1314
+#: usr/bin/voidbr-sway-tweaks:1314
 msgid "🔐 Tela de login"
 msgstr "🔐 ログイン画面"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1320
+#: usr/bin/voidbr-sway-tweaks:1320
 #, python-format
 msgid "aba Tela de login desligada: %s"
 msgstr "ログイン画面タブを無効化: %s"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1330
+#: usr/bin/voidbr-sway-tweaks:1330
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway の既定"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1331
+#: usr/bin/voidbr-sway-tweaks:1331
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config を Sway 本来のもの（Sway 自身のショートカット・ウィンドウ・swaybar、VoidBR のものなし）に戻します。キーボード・タッチパッド・カーソル・壁紙はそのままです。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1336
+#: usr/bin/voidbr-sway-tweaks:1336
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR の既定"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1337
+#: usr/bin/voidbr-sway-tweaks:1337
 msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores Tokyo Night."
 msgstr "VoidBR の外観すべてに戻します: アイランドバー・ショートカット・テーマ・Tokyo Night の配色。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1342
+#: usr/bin/voidbr-sway-tweaks:1342
 msgid "✅ Aplicar"
 msgstr "✅ 適用"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1434
+#: usr/bin/voidbr-sway-tweaks:1434
 msgid "Bordas"
 msgstr "枠"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1435
+#: usr/bin/voidbr-sway-tweaks:1435
 msgid "Estilo da borda"
 msgstr "枠のスタイル"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1436
+#: usr/bin/voidbr-sway-tweaks:1436
 msgid "Com barra de título mostra o nome da janela em cima dela."
 msgstr "タイトルバーありだと、ウィンドウ名が上に表示されます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1437
+#: usr/bin/voidbr-sway-tweaks:1437
 msgid "Espessura da borda"
 msgstr "枠の太さ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1439
+#: usr/bin/voidbr-sway-tweaks:1439
 msgid "Cor da janela em foco"
 msgstr "フォーカス中のウィンドウの色"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1440
+#: usr/bin/voidbr-sway-tweaks:1440
 msgid "Esconder a borda com uma janela só"
 msgstr "ウィンドウが 1 つなら枠を隠す"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1441
+#: usr/bin/voidbr-sway-tweaks:1441
 msgid "Sem borda quando a janela ocupa a área sozinha."
 msgstr "ウィンドウだけがワークスペースにあるときは枠なし。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1442
+#: usr/bin/voidbr-sway-tweaks:1442
 msgid "Espaços entre as janelas"
 msgstr "ウィンドウ間の隙間"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1443
+#: usr/bin/voidbr-sway-tweaks:1443
 msgid "Entre as janelas"
 msgstr "ウィンドウの間"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1444
+#: usr/bin/voidbr-sway-tweaks:1444
 msgid "Até a borda da tela"
 msgstr "画面の端まで"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1445
+#: usr/bin/voidbr-sway-tweaks:1445
 msgid "Somado ao espaço entre as janelas."
 msgstr "ウィンドウ間の隙間に加算されます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1446
+#: usr/bin/voidbr-sway-tweaks:1446
 msgid "Sem espaço com uma janela só"
 msgstr "ウィンドウが 1 つなら隙間なし"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1447
+#: usr/bin/voidbr-sway-tweaks:1447
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "1 つだけのウィンドウが画面全体を使います。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1448
+#: usr/bin/voidbr-sway-tweaks:1448
 msgid "Fonte do título"
 msgstr "タイトルのフォント"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1450 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1502
+#: usr/bin/voidbr-sway-tweaks:1450 usr/bin/voidbr-sway-tweaks:1502
 msgid "Fonte"
 msgstr "フォント"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1451 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1494 /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1503
+#: usr/bin/voidbr-sway-tweaks:1451 usr/bin/voidbr-sway-tweaks:1494 usr/bin/voidbr-sway-tweaks:1503
 msgid "Tamanho"
 msgstr "サイズ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1452
+#: usr/bin/voidbr-sway-tweaks:1452
 msgid "Comportamento"
 msgstr "動作"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1453
+#: usr/bin/voidbr-sway-tweaks:1453
 msgid "Layout das áreas novas"
 msgstr "新しいワークスペースのレイアウト"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1454
+#: usr/bin/voidbr-sway-tweaks:1454
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "新しいワークスペースでのウィンドウの並べ方です。Super+Q（タブ）、Super+S（スタック）、Super+E ですぐに切り替わります。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1456
+#: usr/bin/voidbr-sway-tweaks:1456
 msgid "Foco segue o mouse"
 msgstr "マウスに合わせてフォーカス"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1457
+#: usr/bin/voidbr-sway-tweaks:1457
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "クリックしなくても、マウスの下のウィンドウにキー入力が入ります。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1461
+#: usr/bin/voidbr-sway-tweaks:1461
 msgid "Estilo"
 msgstr "スタイル"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1462
+#: usr/bin/voidbr-sway-tweaks:1462
 msgid "Estilo da barra"
 msgstr "バーのスタイル"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1463
+#: usr/bin/voidbr-sway-tweaks:1463
 msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
 msgstr "VoidBR アイランド: 画面の縁から離れて浮かび、角が丸くなります。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1465
+#: usr/bin/voidbr-sway-tweaks:1465
 msgid "Opacidade do fundo"
 msgstr "背景の不透明度"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1466
+#: usr/bin/voidbr-sway-tweaks:1466
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100% で不透明、下げると壁紙が透けて見えます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1468
+#: usr/bin/voidbr-sway-tweaks:1468
 msgid "Posição e tamanho"
 msgstr "位置とサイズ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1469
+#: usr/bin/voidbr-sway-tweaks:1469
 msgid "Posição na tela"
 msgstr "画面上の位置"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1470
+#: usr/bin/voidbr-sway-tweaks:1470
 msgid "Altura"
 msgstr "高さ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1471
+#: usr/bin/voidbr-sway-tweaks:1471
 msgid "Módulos"
 msgstr "モジュール"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1475
+#: usr/bin/voidbr-sway-tweaks:1475
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR ボタン・ワークスペース・このアプリのボタン・電源ボタンは常にバーに表示されます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1480
+#: usr/bin/voidbr-sway-tweaks:1480
 msgid "Tema dos aplicativos"
 msgstr "アプリのテーマ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1482
+#: usr/bin/voidbr-sway-tweaks:1482
 msgid "Tema GTK"
 msgstr "GTK テーマ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1483
+#: usr/bin/voidbr-sway-tweaks:1483
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "GTK アプリ（Thunar・Firefox・このアプリ…）の見た目です。xsettingsd 経由で X11 アプリにも反映され、nwg-look にも表示されます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1485
+#: usr/bin/voidbr-sway-tweaks:1485
 msgid "Preferir modo escuro"
 msgstr "ダークモードを優先"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1486
+#: usr/bin/voidbr-sway-tweaks:1486
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "システムに合わせるアプリ（Firefox…）はダークで開きます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1488
+#: usr/bin/voidbr-sway-tweaks:1488
 msgid "Ícones"
 msgstr "アイコン"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1489
+#: usr/bin/voidbr-sway-tweaks:1489
 msgid "Cursor"
 msgstr "カーソル"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1491
+#: usr/bin/voidbr-sway-tweaks:1491
 msgid "Tema do cursor"
 msgstr "カーソルのテーマ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1492
+#: usr/bin/voidbr-sway-tweaks:1492
 msgid "Tamanho do cursor"
 msgstr "カーソルのサイズ"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1493
+#: usr/bin/voidbr-sway-tweaks:1493
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "すでに開いているアプリでは、次回のログインでカーソルが変わります。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1495
+#: usr/bin/voidbr-sway-tweaks:1495
 msgid "Escala da interface"
 msgstr "インターフェースの倍率"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1496
+#: usr/bin/voidbr-sway-tweaks:1496
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "画面のすべて（ウィンドウ・バー・文字・カーソル）を大きくします（高解像度の画面で便利）。すべてのモニターに適用されます。100% と 200% 以外では、古いアプリ（X11）が少しぼやけることがあります。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1500
+#: usr/bin/voidbr-sway-tweaks:1500
 msgid "Fonte da interface"
 msgstr "画面のフォント"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1507
+#: usr/bin/voidbr-sway-tweaks:1507
 msgid "Papel de parede"
 msgstr "壁紙"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1509
+#: usr/bin/voidbr-sway-tweaks:1509
 msgid "Imagem"
 msgstr "画像"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1510
+#: usr/bin/voidbr-sway-tweaks:1510
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "voidbr-wallpapers と ~/.local/share/backgrounds の画像。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1512
+#: usr/bin/voidbr-sway-tweaks:1512
 msgid "📂 Escolher outra imagem…"
 msgstr "📂 ほかの画像を選ぶ…"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1516
+#: usr/bin/voidbr-sway-tweaks:1516
 msgid "Ajuste na tela"
 msgstr "画面への合わせ方"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1517
+#: usr/bin/voidbr-sway-tweaks:1517
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "画像のサイズが画面と合わないときの表示方法です。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1518
+#: usr/bin/voidbr-sway-tweaks:1518
 msgid "Vale para todas as áreas de trabalho e todos os monitores."
 msgstr "すべてのワークスペースとモニターに適用されます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1522
+#: usr/bin/voidbr-sway-tweaks:1522
 msgid "Teclado"
 msgstr "キーボード"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1523
+#: usr/bin/voidbr-sway-tweaks:1523
 msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
 msgstr "ℹ️ キー配列はシステムのもので、端末やログイン画面と同じです。🌐 言語と地域 タブで変更してください。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1525
+#: usr/bin/voidbr-sway-tweaks:1525
 msgid "Num Lock ligado ao entrar"
 msgstr "ログイン時に Num Lock をオン"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1525
+#: usr/bin/voidbr-sway-tweaks:1525
 msgid "Vale no próximo login."
 msgstr "次回のログインから有効です。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1526
+#: usr/bin/voidbr-sway-tweaks:1526
 msgid "Velocidade de repetição"
 msgstr "リピート速度"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1527
+#: usr/bin/voidbr-sway-tweaks:1527
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "押し続けたキーが 1 秒間に繰り返される回数です。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1528
+#: usr/bin/voidbr-sway-tweaks:1528
 msgid "Espera antes de repetir"
 msgstr "リピートまでの待ち時間"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1529
+#: usr/bin/voidbr-sway-tweaks:1529
 msgid "Touchpad"
 msgstr "タッチパッド"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1530
+#: usr/bin/voidbr-sway-tweaks:1530
 msgid "Toque para clicar"
 msgstr "タップでクリック"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1531
+#: usr/bin/voidbr-sway-tweaks:1531
 msgid "Rolagem natural"
 msgstr "ナチュラルスクロール"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1532
+#: usr/bin/voidbr-sway-tweaks:1532
 msgid "O conteúdo acompanha os dedos, como no celular."
 msgstr "スマートフォンのように、指の動きに内容がついてきます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1533
+#: usr/bin/voidbr-sway-tweaks:1533
 msgid "Desligar enquanto digita"
 msgstr "入力中は無効にする"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1534
+#: usr/bin/voidbr-sway-tweaks:1534
 msgid "Evita clique sem querer com a palma da mão."
 msgstr "手のひらによる誤クリックを防ぎます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1535
+#: usr/bin/voidbr-sway-tweaks:1535
 msgid "Velocidade do ponteiro"
 msgstr "ポインターの速度"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1536
+#: usr/bin/voidbr-sway-tweaks:1536
 msgid "0 é o padrão."
 msgstr "0 が既定です。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1540
+#: usr/bin/voidbr-sway-tweaks:1540
 msgid "Áreas de trabalho"
 msgstr "ワークスペース"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1541
+#: usr/bin/voidbr-sway-tweaks:1541
 msgid "Sempre na barra"
 msgstr "常にバーに表示"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1542
+#: usr/bin/voidbr-sway-tweaks:1542
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "空でもバーに常に表示するワークスペースの数です。ほかは使うと表示されます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1544
+#: usr/bin/voidbr-sway-tweaks:1544
 msgid "Nomes"
 msgstr "名前"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1544
+#: usr/bin/voidbr-sway-tweaks:1544
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "カンマ区切りで順番に。足りない分は番号だけになります。例: Web, コード, チャット"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1546
+#: usr/bin/voidbr-sway-tweaks:1546
 msgid "Web, Código, Chat"
 msgstr "Web, コード, チャット"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1547
+#: usr/bin/voidbr-sway-tweaks:1547
 msgid "Na barra mostrar"
 msgstr "バーに表示"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1548
+#: usr/bin/voidbr-sway-tweaks:1548
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 でワークスペースへ移動、Super+Shift+1…0 でウィンドウごと移動します。ショートカットは名前に合わせて変わります。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1644
+#: usr/bin/voidbr-sway-tweaks:1644
 msgid "✔ Configuração atual carregada."
 msgstr "✔ 現在の設定を読み込みました。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1645
+#: usr/bin/voidbr-sway-tweaks:1645
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway が動いていません: 変更は次回のログインから有効です。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1680
+#: usr/bin/voidbr-sway-tweaks:1680
 msgid "ℹ️ Nada mudou."
 msgstr "ℹ️ 変更はありません。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1683
+#: usr/bin/voidbr-sway-tweaks:1683
 #, python-format
 msgid "✅ Aplicado: %s. As janelas continuam abertas."
 msgstr "✅ 適用しました: %s。ウィンドウは開いたままです。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1688
+#: usr/bin/voidbr-sway-tweaks:1688
 msgid "Restaurar o padrão VoidBR?"
 msgstr "VoidBR の既定に戻しますか?"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1689
+#: usr/bin/voidbr-sway-tweaks:1689
 msgid "Atalhos, janelas, teclado, barra, tema, cursor, fonte e papel de parede voltam ao padrão do VoidBR."
 msgstr "ショートカット・ウィンドウ・キーボード・バー・テーマ・カーソル・フォント・壁紙が VoidBR の既定に戻ります。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1692
+#: usr/bin/voidbr-sway-tweaks:1692
 msgid "Restaurar o padrão do Sway?"
 msgstr "Sway の既定に戻しますか?"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1693
+#: usr/bin/voidbr-sway-tweaks:1693
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config が Sway 本来のもの（Sway 自身のショートカット・ウィンドウ・swaybar、VoidBR のものなし）に戻ります。キーボード・タッチパッド・カーソル・壁紙はそのままです。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1696
+#: usr/bin/voidbr-sway-tweaks:1696
 #, python-format
 msgid "A configuração atual fica guardada em %s."
 msgstr "現在の設定は %s に保存されます。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1697
+#: usr/bin/voidbr-sway-tweaks:1697
 msgid "Cancelar"
 msgstr "キャンセル"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1697
+#: usr/bin/voidbr-sway-tweaks:1697
 msgid "Restaurar"
 msgstr "戻す"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1724
+#: usr/bin/voidbr-sway-tweaks:1724
 #, python-format
 msgid "✅ Padrão %s restaurado. Backup em %s."
 msgstr "✅ %s の既定に戻しました。バックアップは %s にあります。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1728
+#: usr/bin/voidbr-sway-tweaks:1728
 msgid "Imagem do papel de parede"
 msgstr "壁紙の画像"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1730
+#: usr/bin/voidbr-sway-tweaks:1730
 msgid "Imagens"
 msgstr "画像"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1792
+#: usr/bin/voidbr-sway-tweaks:1792
 msgid ""
 "Ajustes do Sway do VoidBR:\n"
 "janelas, barra em ilha, aparência,\n"
@@ -694,7 +694,7 @@ msgstr ""
 "ウィンドウ・アイランドバー・外観・\n"
 "壁紙・キーボード・ワークスペース。"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1821
+#: usr/bin/voidbr-sway-tweaks:1821
 msgid ""
 "Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
@@ -702,7 +702,7 @@ msgstr ""
 "使い方: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
-#: /home/claude/voidbr-sway-config/usr/bin/voidbr-sway-tweaks:1826
+#: usr/bin/voidbr-sway-tweaks:1826
 #, python-format
 msgid "Padrão restaurado. Backup em %s"
 msgstr "既定に戻しました。バックアップは %s にあります"

@@ -14,22 +14,22 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:23
+#: usr/local/bin/voidbr-sway-power:23
 msgid "Bloquear"
 msgstr "Bloquear"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:25
+#: usr/local/bin/voidbr-sway-power:25
 msgid "Sair"
 msgstr "Sair"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:27
+#: usr/local/bin/voidbr-sway-power:27
 msgid "Suspender"
 msgstr "Suspender"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:29
+#: usr/local/bin/voidbr-sway-power:29
 msgid "Reiniciar"
 msgstr "Reiniciar"
 
-#: /home/claude/voidbr-sway-config/usr/local/bin/voidbr-sway-power:31
+#: usr/local/bin/voidbr-sway-power:31
 msgid "Desligar"
 msgstr "Desligar"
