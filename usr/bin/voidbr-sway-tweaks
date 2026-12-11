@@ -3,7 +3,7 @@
 #
 #   voidbr-sway-tweaks
 #   Created: seg 23 nov 2026 01:21:24 -04
-#   Updated: seg 23 nov 2026 02:14:16 -04
+#   Updated: qui 10 dez 2026 23:59:20 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -32,6 +32,11 @@
 #     sai com sucesso mesmo com comando errado.
 #     Tela de login aparece também com o voidbr-sddm-themes antigo (com o botão
 #     próprio da aba); antes um parâmetro novo derrubava a aba sem aviso.
+#   - v1.4 (2026-12-10): Aba "🌐 Idioma e região" (voidbr-utils: idioma, teclado e fuso
+#     horário, cada um com o próprio botão), a mesma dos outros voidbr-*-tweaks.
+#     O layout do teclado passa a ser o do sistema (/etc/rc.conf), fonte única do
+#     VoidBR: o voidbr-session-keyboard gera o config.d/10-voidbr-keyboard.conf a cada
+#     login. A aba Teclado e touchpad fica com Num Lock, repetição e touchpad.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -101,7 +106,7 @@ import threading
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.3"
+VERSAO = "1.4"
 APP_ID = "org.voidbr.SwayTweaks"
 
 HOME = os.path.expanduser("~")
@@ -114,6 +119,7 @@ SWAY_DIR = os.path.join(CONFIG, "sway")
 SWAY_CONF = os.path.join(SWAY_DIR, "config")
 TWEAKS_CONF = os.path.join(SWAY_DIR, "config.d", "90-voidbr-tweaks.conf")
 INCLUDE = "include ~/.config/sway/config.d/*"
+EXEC_TECLADO = "exec_always /usr/local/bin/voidbr-session-keyboard -q sway"
 SWAY_ORIGINAL = "/etc/sway/config"
 WAYBAR_DIR = os.path.join(CONFIG, "waybar")
 WAYBAR_CSS = os.path.join(WAYBAR_DIR, "style.css")
@@ -163,11 +169,6 @@ CORES = [
 ESTILOS = [("ilha", "Ilha VoidBR (flutuante, cantos arredondados)"),
            ("inteira", "Inteira (de ponta a ponta, colada na borda)")]
 POSICOES = [("top", "Em cima"), ("bottom", "Embaixo")]
-MODELOS = [("abnt2", "ABNT2 (teclado brasileiro com Ç)"), ("pc105", "Internacional (pc105)"),
-           ("pc104", "Americano (pc104)")]
-ALTERNAR = [("grp:alt_shift_toggle", "Alt + Shift"), ("grp:shift_caps_toggle", "Shift + Caps Lock"),
-            ("grp:ctrl_shift_toggle", "Ctrl + Shift"), ("grp:caps_toggle", "Caps Lock"),
-            ("", "Não alternar")]
 FORMATOS_AREAS = [("{icon}", "Ícones (padrão VoidBR)"), ("{value}", "Número e nome (1:Web)"),
                   ("{name}", "Só o nome (Web)")]
 
@@ -426,6 +427,12 @@ def sway_garantir_include():
         saida += ["", "# Ajustes do VoidBR Sway Tweaks (por último, valem por cima do resto)",
                   INCLUDE]
         mudou = True
+    # teclado do sistema (/etc/rc.conf): gera o config.d/10-voidbr-keyboard.conf
+    if shutil.which("voidbr-session-keyboard") and \
+            not any("voidbr-session-keyboard" in linha for linha in saida):
+        saida += ["", "# Teclado do sistema (/etc/rc.conf), igual ao do terminal e da tela de login",
+                  EXEC_TECLADO]
+        mudou = True
     if mudou:
         gravar_texto(SWAY_CONF, "\n".join(saida).rstrip("\n") + "\n")
 
@@ -487,16 +494,10 @@ def tweaks_texto(v, secoes):
     if "papel" in secoes and v.get("papel"):
         l += ["## Papel de parede", f"output * bg {_q(v['papel'])} {v['papel_modo']}", ""]
     if "teclado" in secoes:
-        opcoes = [o for o in v.get("_xkb_opcoes", []) if not o.startswith("grp:")]
-        if v["alternar"]:
-            opcoes.insert(0, v["alternar"])
-        l += ["## Teclado", "input type:keyboard {",
-              f"    xkb_layout {_q(v['layouts'].replace(' ', '') or 'br')}",
-              f"    xkb_variant {_q(v['variante'].replace(' ', ''))}",
-              f"    xkb_model {v['modelo']}"]
-        if opcoes:
-            l.append(f"    xkb_options {_q(','.join(opcoes))}")
-        l += [f"    xkb_numlock {'enabled' if v['numlock'] else 'disabled'}",
+        # o layout é do sistema (/etc/rc.conf): vem do config.d/10-voidbr-keyboard.conf,
+        # gerado pelo voidbr-session-keyboard; aqui só o resto do teclado
+        l += ["## Teclado (layout: aba Idioma e região)", "input type:keyboard {",
+              f"    xkb_numlock {'enabled' if v['numlock'] else 'disabled'}",
               f"    repeat_rate {v['repeticao']}",
               f"    repeat_delay {v['atraso']}", "}", ""]
     if "touchpad" in secoes:
@@ -962,8 +963,6 @@ def valores_atuais():
         nomes.append(nome.split(":", 1)[1] if ":" in nome else nome)
     while len(nomes) > qtd and nomes[-1] == str(len(nomes)):
         nomes.pop()
-    opcoes = [o for o in tc.get("xkb_options", "").split(",") if o]
-    alternar = next((o for o in opcoes if o.startswith("grp:")), "")
     fonte_ui = gs_ler("font-name", "Sans 10") or "Sans 10"
     m = re.match(r"^(.*?)\s+(\d+(?:\.\d+)?)$", fonte_ui)
     fonte = s.get("fonte", "monospace 10")
@@ -977,7 +976,6 @@ def valores_atuais():
         cursor_tam = int(s.get("cursor_tam") or gs_ler("cursor-size", "24") or 24)
     except ValueError:
         cursor_tam = 24
-    variante = tc.get("xkb_variant", "")
     return {
         # janelas
         "borda": s.get("borda", "normal") if s.get("borda") in dict(BORDAS) else "normal",
@@ -1011,10 +1009,6 @@ def valores_atuais():
         "papel": s.get("papel", ""),
         "papel_modo": s.get("papel_modo", "fill"),
         # teclado e touchpad
-        "layouts": tc.get("xkb_layout", "br"),
-        "variante": "" if variante == '""' else variante,
-        "modelo": tc.get("xkb_model", "abnt2"),
-        "alternar": alternar,
         "numlock": sim(tc.get("xkb_numlock", "disabled")),
         "repeticao": num(tc.get("repeat_rate"), 25),
         "atraso": num(tc.get("repeat_delay"), 600),
@@ -1026,7 +1020,6 @@ def valores_atuais():
         "areas_num": qtd,
         "areas_nomes": ", ".join(nomes),
         "areas_formato": formato if formato in dict(FORMATOS_AREAS) else "{icon}",
-        "_xkb_opcoes": opcoes,
     }
 
 
@@ -1037,7 +1030,7 @@ GRUPOS = {
     "aparencia": ("gtk", "icones", "cursor", "cursor_tam", "fonte_ui", "fonte_ui_tam", "escuro"),
     "escala": ("escala",),
     "papel": ("papel", "papel_modo"),
-    "teclado": ("layouts", "variante", "modelo", "alternar", "numlock", "repeticao", "atraso"),
+    "teclado": ("numlock", "repeticao", "atraso"),
     "touchpad": ("toque", "natural", "digitando", "velocidade"),
     "areas": ("areas_num", "areas_nomes", "areas_formato"),
 }
@@ -1269,6 +1262,20 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
             rolagem.set_child(fabrica())
             self.indice_aba[chave] = self.abas.append_page(rolagem, Gtk.Label(label=rotulo))
+        sys.path.insert(0, "/usr/lib/voidbr")
+        # aba "Idioma e região": vem do voidbr-utils (só aparece se ele estiver instalado);
+        # cada parte tem o próprio botão, o ✅ Aplicar daqui não mexe nela
+        try:
+            import voidbr_regiao_aba
+            rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
+            rolagem.set_child(voidbr_regiao_aba.criar_aba(self))
+            self.indice_aba["regiao"] = self.abas.append_page(
+                rolagem, Gtk.Label(label="🌐 Idioma e região"))
+            self.abas.set_scrollable(True)
+        except ImportError:
+            pass  # sem o voidbr-utils novo: o app segue sem a aba
+        except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
+            print(f"aba Idioma e região desligada: {erro}", file=sys.stderr)
         # aba "Tela de login": vem do voidbr-sddm-themes (só aparece se ele estiver instalado)
         self.aba_login = None
         try:
@@ -1490,14 +1497,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
 
     def _aba_teclado(self):
         g = self._grade("Teclado")
-        self.w_layouts = self._texto(g, "Layouts", "Separados por vírgula, na ordem da troca. "
-                                     "\"br\" já é o ABNT2. Ex.: br,us", "br,us")
-        self.w_variante = self._texto(g, "Variantes (opcional)",
-                                      "Uma por layout, na mesma ordem. Ex.: ,intl deixa o us "
-                                      "internacional (com acentos).", ",intl")
-        self.w_modelo = self._lista(g, "Modelo", MODELOS,
-                                    "ABNT2 acerta a tecla /? e o ponto do teclado numérico.")
-        self.w_alternar = self._lista(g, "Trocar de layout com", ALTERNAR)
+        self._aviso(g, "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela "
+                       "de login: troque na aba 🌐 Idioma e região.")
         self.w_numlock = self._chave(g, "Num Lock ligado ao entrar", "Vale no próximo login.")
         self.w_repeticao = self._escala(g, "Velocidade de repetição", 10, 60, 1, "/s",
                                         "Quantas vezes por segundo a tecla segurada se repete.")
@@ -1559,10 +1560,6 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         _escolha(self.w_papel, self.op_papel, v["papel"])
         _escolha(self.w_papel_modo, PAPEL_MODOS, v["papel_modo"])
 
-        self.w_layouts.set_text(v["layouts"])
-        self.w_variante.set_text(v["variante"])
-        _escolha(self.w_modelo, MODELOS, v["modelo"])
-        _escolha(self.w_alternar, ALTERNAR, v["alternar"])
         self.w_numlock.set_active(v["numlock"])
         self.w_repeticao.set_value(v["repeticao"])
         self.w_atraso.set_value(v["atraso"])
@@ -1604,10 +1601,6 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             "escala": int(round(self.w_escala.get_value() / 10) * 10),
             "papel": self._valor_dd(self.w_papel) or a["papel"],
             "papel_modo": self._valor_dd(self.w_papel_modo),
-            "layouts": self.w_layouts.get_text().strip(),
-            "variante": self.w_variante.get_text().strip(),
-            "modelo": self._valor_dd(self.w_modelo),
-            "alternar": self._valor_dd(self.w_alternar),
             "numlock": self.w_numlock.get_active(),
             "repeticao": int(self.w_repeticao.get_value()),
             "atraso": int(self.w_atraso.get_value()),
@@ -1618,7 +1611,6 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             "areas_num": int(self.w_areas_num.get_value()),
             "areas_nomes": self.w_areas_nomes.get_text().strip(),
             "areas_formato": self._valor_dd(self.w_areas_formato),
-            "_xkb_opcoes": a.get("_xkb_opcoes", []),
             "_escala_fixa": a.get("_escala_fixa", False),
         }
 
@@ -1803,7 +1795,7 @@ def main():
         print(f"voidbr-sway-tweaks {VERSAO}")
         return 0
     if "--help" in args or "-h" in args:
-        print("Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|login]\n"
+        print("Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
               "                          [--padrao-voidbr | --padrao-sway]")
         return 0
     if "--padrao-voidbr" in args or "--padrao-sway" in args:

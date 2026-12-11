@@ -13,7 +13,9 @@ url="https://github.com/voidlinuxbr/${pkgname}"
 source=("git+${url}.git")
 md5sums=('SKIP')
 makedepends=()
-depends=()
+depends=(
+	voidbr-utils # voidbr-session-keyboard (teclado do /etc/rc.conf) e aba Idioma e região
+)
 backup=()
 
 package() {
@@ -56,6 +58,21 @@ post_install() {
 
 	# O /etc/sddm.conf.d/wayland.conf (greeter do SDDM em Wayland, compositor
 	# sway) é do voidbr-sddm-themes; este pacote não mexe mais nele.
+
+	# Teclado: passa a vir do /etc/rc.conf (fonte única do VoidBR). Para quem já
+	# tem usuário: o config chama o voidbr-session-keyboard, que gera o
+	# config.d/10-voidbr-keyboard.conf; sai o layout gravado pelo app de ajustes.
+	local dir
+	for dir in /home/*/.config/sway /root/.config/sway; do
+		[ -f "$dir/config" ] || continue
+		grep -q '^[[:space:]]*include .*\.config/sway/config\.d' "$dir/config" ||
+			printf '\n# Ajustes do VoidBR Sway Tweaks (por último, valem por cima do resto)\ninclude ~/.config/sway/config.d/*\n' >>"$dir/config"
+		grep -q 'voidbr-session-keyboard' "$dir/config" ||
+			printf '\n# Teclado do sistema (/etc/rc.conf), igual ao do terminal e da tela de login\nexec_always /usr/local/bin/voidbr-session-keyboard -q sway\n' >>"$dir/config"
+		[ -f "$dir/config.d/90-voidbr-tweaks.conf" ] &&
+			sed -i -E '/^[[:space:]]*xkb_(layout|variant|model|options)[[:space:]]/d' "$dir/config.d/90-voidbr-tweaks.conf"
+	done
+	return 0
 }
 
 pre_upgrade() {
