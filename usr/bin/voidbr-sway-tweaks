@@ -3,7 +3,7 @@
 #
 #   voidbr-sway-tweaks
 #   Created: seg 23 nov 2026 01:21:24 -04
-#   Updated: sex 11 dez 2026 04:05:57 -04
+#   Updated: sáb 12 dez 2026 08:50:00 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -43,6 +43,8 @@
 #     (xdg-user-dirs-update e depois xdg-user-dirs-gtk-update, uma depois da outra),
 #     inclusive depois do "Padrão Sway", que copia o config original sem ela. As duas
 #     linhas separadas antigas (rodavam ao mesmo tempo) viram essa linha só.
+#   - v1.7 (2026-12-12): Na aba "🌐 Idioma e região" a barra de botões de baixo
+#     some (cada parte da aba tem o próprio botão; eram dois "Aplicar").
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -119,7 +121,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.6"
+VERSAO = "1.7"
 APP_ID = "org.voidbr.SwayTweaks"
 
 HOME = os.path.expanduser("~")
@@ -1345,6 +1347,11 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         for b in (b_sway, b_voidbr, self.b_aplicar):
             linha.append(b)
         caixa.append(linha)
+        # na aba "Idioma e região" cada parte tem o próprio botão: a barra daqui some lá
+        try:
+            voidbr_regiao_aba.esconder_na_aba(self.abas, self.indice_aba.get("regiao"), linha)
+        except (NameError, AttributeError):
+            pass  # sem a aba, ou voidbr-utils antigo
 
         self.recarregar()
         if aba_inicial in self.indice_aba:
