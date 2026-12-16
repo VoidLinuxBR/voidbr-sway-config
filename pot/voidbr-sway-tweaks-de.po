@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-sway-tweaks\n"
-"POT-Creation-Date: 2026-12-11 04:40-0400\n"
-"PO-Revision-Date: 2026-12-11 04:40-0400\n"
+"POT-Creation-Date: 2026-12-16 07:23-0400\n"
+"PO-Revision-Date: 2026-12-16 07:23-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: de\n"
@@ -14,677 +14,687 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/bin/voidbr-sway-tweaks:151
+#: usr/local/bin/voidbr-sway-tweaks:163
 msgid "Preencher (corta as sobras)"
 msgstr "Füllen (schneidet Überstand ab)"
 
-#: usr/bin/voidbr-sway-tweaks:151
+#: usr/local/bin/voidbr-sway-tweaks:163
 msgid "Caber (sem cortar)"
 msgstr "Einpassen (ohne Abschneiden)"
 
-#: usr/bin/voidbr-sway-tweaks:152
+#: usr/local/bin/voidbr-sway-tweaks:164
 msgid "Esticar"
 msgstr "Strecken"
 
-#: usr/bin/voidbr-sway-tweaks:152
+#: usr/local/bin/voidbr-sway-tweaks:164
 msgid "Centralizar"
 msgstr "Zentrieren"
 
-#: usr/bin/voidbr-sway-tweaks:152
+#: usr/local/bin/voidbr-sway-tweaks:164
 msgid "Lado a lado"
 msgstr "Nebeneinander"
 
-#: usr/bin/voidbr-sway-tweaks:170
+#: usr/local/bin/voidbr-sway-tweaks:182
 msgid "Só a borda (sem barra de título)"
 msgstr "Nur Rahmen (ohne Titelleiste)"
 
-#: usr/bin/voidbr-sway-tweaks:170
+#: usr/local/bin/voidbr-sway-tweaks:182
 msgid "Com barra de título"
 msgstr "Mit Titelleiste"
 
-#: usr/bin/voidbr-sway-tweaks:171
+#: usr/local/bin/voidbr-sway-tweaks:183
 msgid "Sem borda"
 msgstr "Ohne Rahmen"
 
-#: usr/bin/voidbr-sway-tweaks:172
+#: usr/local/bin/voidbr-sway-tweaks:184
 msgid "Lado a lado (divide a tela)"
 msgstr "Nebeneinander (teilt den Bildschirm)"
 
-#: usr/bin/voidbr-sway-tweaks:172
+#: usr/local/bin/voidbr-sway-tweaks:184
 msgid "Em abas"
 msgstr "Mit Reitern"
 
-#: usr/bin/voidbr-sway-tweaks:173
+#: usr/local/bin/voidbr-sway-tweaks:185
 msgid "Empilhado"
 msgstr "Gestapelt"
 
-#: usr/bin/voidbr-sway-tweaks:176
+#: usr/local/bin/voidbr-sway-tweaks:188
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway-Standard (graublau)"
 
-#: usr/bin/voidbr-sway-tweaks:177
+#: usr/local/bin/voidbr-sway-tweaks:189
 msgid "Azul Tokyo Night"
 msgstr "Tokyo-Night-Blau"
 
-#: usr/bin/voidbr-sway-tweaks:178
+#: usr/local/bin/voidbr-sway-tweaks:190
 msgid "Ciano"
 msgstr "Cyan"
 
-#: usr/bin/voidbr-sway-tweaks:179
+#: usr/local/bin/voidbr-sway-tweaks:191
 msgid "Verde"
 msgstr "Grün"
 
-#: usr/bin/voidbr-sway-tweaks:180
+#: usr/local/bin/voidbr-sway-tweaks:192
 msgid "Lilás"
 msgstr "Flieder"
 
-#: usr/bin/voidbr-sway-tweaks:181
+#: usr/local/bin/voidbr-sway-tweaks:193
 msgid "Laranja"
 msgstr "Orange"
 
-#: usr/bin/voidbr-sway-tweaks:182
+#: usr/local/bin/voidbr-sway-tweaks:194
 msgid "Vermelho"
 msgstr "Rot"
 
-#: usr/bin/voidbr-sway-tweaks:184
+#: usr/local/bin/voidbr-sway-tweaks:196
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR-Insel (schwebend, abgerundete Ecken)"
 
-#: usr/bin/voidbr-sway-tweaks:185
+#: usr/local/bin/voidbr-sway-tweaks:197
 msgid "Inteira (de ponta a ponta, colada na borda)"
 msgstr "Durchgehend (von Rand zu Rand, am Rand anliegend)"
 
-#: usr/bin/voidbr-sway-tweaks:186
+#: usr/local/bin/voidbr-sway-tweaks:198
 msgid "Em cima"
 msgstr "Oben"
 
-#: usr/bin/voidbr-sway-tweaks:186
+#: usr/local/bin/voidbr-sway-tweaks:198
 msgid "Embaixo"
 msgstr "Unten"
 
-#: usr/bin/voidbr-sway-tweaks:187
+#: usr/local/bin/voidbr-sway-tweaks:199
 msgid "Ícones (padrão VoidBR)"
 msgstr "Symbole (VoidBR-Standard)"
 
-#: usr/bin/voidbr-sway-tweaks:187
+#: usr/local/bin/voidbr-sway-tweaks:199
 msgid "Número e nome (1:Web)"
 msgstr "Nummer und Name (1:Web)"
 
-#: usr/bin/voidbr-sway-tweaks:188
+#: usr/local/bin/voidbr-sway-tweaks:200
 msgid "Só o nome (Web)"
 msgstr "Nur der Name (Web)"
 
-#: usr/bin/voidbr-sway-tweaks:192
+#: usr/local/bin/voidbr-sway-tweaks:204
 msgid "Título da janela"
 msgstr "Fenstertitel"
 
-#: usr/bin/voidbr-sway-tweaks:192
+#: usr/local/bin/voidbr-sway-tweaks:204
 msgid "nome da janela em foco no meio da barra"
 msgstr "Name des aktiven Fensters in der Mitte der Leiste"
 
-#: usr/bin/voidbr-sway-tweaks:194
+#: usr/local/bin/voidbr-sway-tweaks:206
 msgid "Botão de aplicativos"
 msgstr "Anwendungsknopf"
 
-#: usr/bin/voidbr-sway-tweaks:194
+#: usr/local/bin/voidbr-sway-tweaks:206
 msgid "abre a grade de apps (nwggrid)"
 msgstr "öffnet das App-Raster (nwggrid)"
 
-#: usr/bin/voidbr-sway-tweaks:195
+#: usr/local/bin/voidbr-sway-tweaks:207
 msgid "Botão de atalhos"
 msgstr "Tastenkürzel-Knopf"
 
-#: usr/bin/voidbr-sway-tweaks:195
+#: usr/local/bin/voidbr-sway-tweaks:207
 msgid "lista dos atalhos (Super+F1)"
 msgstr "Liste der Tastenkürzel (Super+F1)"
 
-#: usr/bin/voidbr-sway-tweaks:196
+#: usr/local/bin/voidbr-sway-tweaks:208
 msgid "Volume e microfone"
 msgstr "Lautstärke und Mikrofon"
 
-#: usr/bin/voidbr-sway-tweaks:198
+#: usr/local/bin/voidbr-sway-tweaks:210
 msgid "Memória"
 msgstr "Arbeitsspeicher"
 
-#: usr/bin/voidbr-sway-tweaks:199
+#: usr/local/bin/voidbr-sway-tweaks:211
 msgid "Bateria"
 msgstr "Akku"
 
-#: usr/bin/voidbr-sway-tweaks:199
+#: usr/local/bin/voidbr-sway-tweaks:211
 msgid "só aparece em notebook"
 msgstr "erscheint nur auf Laptops"
 
-#: usr/bin/voidbr-sway-tweaks:200
+#: usr/local/bin/voidbr-sway-tweaks:212
 msgid "Relógio e calendário"
 msgstr "Uhr und Kalender"
 
-#: usr/bin/voidbr-sway-tweaks:201
+#: usr/local/bin/voidbr-sway-tweaks:213
 msgid "Rede"
 msgstr "Netzwerk"
 
-#: usr/bin/voidbr-sway-tweaks:202
+#: usr/local/bin/voidbr-sway-tweaks:214
 msgid "Bandeja"
 msgstr "Infobereich"
 
-#: usr/bin/voidbr-sway-tweaks:202
+#: usr/local/bin/voidbr-sway-tweaks:214
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "Netzwerk, Bluetooth, USB-Sticks und Hintergrund-Apps"
 
-#: usr/bin/voidbr-sway-tweaks:575
+#: usr/local/bin/voidbr-sway-tweaks:587
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway hat die Konfiguration abgelehnt, nichts wurde geändert:\n"
 
-#: usr/bin/voidbr-sway-tweaks:1060
+#: usr/local/bin/voidbr-sway-tweaks:1072
 msgid "janelas"
 msgstr "Fenster"
 
-#: usr/bin/voidbr-sway-tweaks:1060
+#: usr/local/bin/voidbr-sway-tweaks:1072
 msgid "barra"
 msgstr "Leiste"
 
-#: usr/bin/voidbr-sway-tweaks:1060
+#: usr/local/bin/voidbr-sway-tweaks:1072
 msgid "aparência"
 msgstr "Erscheinungsbild"
 
-#: usr/bin/voidbr-sway-tweaks:1061
+#: usr/local/bin/voidbr-sway-tweaks:1073
 msgid "escala da interface"
 msgstr "Oberflächenskalierung"
 
-#: usr/bin/voidbr-sway-tweaks:1062
+#: usr/local/bin/voidbr-sway-tweaks:1074
 msgid "papel de parede"
 msgstr "Hintergrundbild"
 
-#: usr/bin/voidbr-sway-tweaks:1062
+#: usr/local/bin/voidbr-sway-tweaks:1074
 msgid "teclado"
 msgstr "Tastatur"
 
-#: usr/bin/voidbr-sway-tweaks:1062
+#: usr/local/bin/voidbr-sway-tweaks:1074
 msgid "touchpad"
 msgstr "Touchpad"
 
-#: usr/bin/voidbr-sway-tweaks:1063
+#: usr/local/bin/voidbr-sway-tweaks:1075
 msgid "áreas de trabalho"
 msgstr "Arbeitsflächen"
 
-#: usr/bin/voidbr-sway-tweaks:1076
+#: usr/local/bin/voidbr-sway-tweaks:1088
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Sway-Konfiguration wird geprüft und gespeichert…"
 
-#: usr/bin/voidbr-sway-tweaks:1080
+#: usr/local/bin/voidbr-sway-tweaks:1092
 msgid "Aparência…"
 msgstr "Erscheinungsbild…"
 
-#: usr/bin/voidbr-sway-tweaks:1092
+#: usr/local/bin/voidbr-sway-tweaks:1104
 msgid "Barra…"
 msgstr "Leiste…"
 
-#: usr/bin/voidbr-sway-tweaks:1113
+#: usr/local/bin/voidbr-sway-tweaks:1125
 msgid "Recarregando o Sway…"
 msgstr "Sway wird neu geladen…"
 
-#: usr/bin/voidbr-sway-tweaks:1136
+#: usr/local/bin/voidbr-sway-tweaks:1148
 msgid "Guardando a configuração atual…"
 msgstr "Aktuelle Konfiguration wird gesichert…"
 
-#: usr/bin/voidbr-sway-tweaks:1140
+#: usr/local/bin/voidbr-sway-tweaks:1152
 msgid "Voltando ao padrão VoidBR…"
 msgstr "VoidBR-Standard wird wiederhergestellt…"
 
-#: usr/bin/voidbr-sway-tweaks:1165
+#: usr/local/bin/voidbr-sway-tweaks:1177
 msgid "Voltando ao padrão do Sway…"
 msgstr "Sway-Standard wird wiederhergestellt…"
 
-#: usr/bin/voidbr-sway-tweaks:1189
+#: usr/local/bin/voidbr-sway-tweaks:1201
 #, python-format
 msgid "%s (atual)"
 msgstr "%s (aktuell)"
 
-#: usr/bin/voidbr-sway-tweaks:1231
+#: usr/local/bin/voidbr-sway-tweaks:1243
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "Schrift verkleinern (Strg -)"
 
-#: usr/bin/voidbr-sway-tweaks:1232
+#: usr/local/bin/voidbr-sway-tweaks:1244
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "Normale Größe (Strg 0)"
 
-#: usr/bin/voidbr-sway-tweaks:1233
+#: usr/local/bin/voidbr-sway-tweaks:1245
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "Schrift vergrößern (Strg +)"
 
-#: usr/bin/voidbr-sway-tweaks:1241
+#: usr/local/bin/voidbr-sway-tweaks:1253
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Sway-Konfigurationsordner öffnen"
 
-#: usr/bin/voidbr-sway-tweaks:1242
-msgid "🗂️ Abrir os backups do app"
-msgstr "🗂️ Sicherungen der App öffnen"
+#: usr/local/bin/voidbr-sway-tweaks:1254
+msgid "📝 Editar o config do Sway"
+msgstr "📝 Sway-Konfiguration bearbeiten"
 
-#: usr/bin/voidbr-sway-tweaks:1243
+#: usr/local/bin/voidbr-sway-tweaks:1255
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ Über / Mitwirkende"
 
-#: usr/bin/voidbr-sway-tweaks:1271
+#: usr/local/bin/voidbr-sway-tweaks:1283
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "Fenster, Inselleiste, Erscheinungsbild, Hintergrundbild, Tastatur und Arbeitsflächen"
 
-#: usr/bin/voidbr-sway-tweaks:1279
+#: usr/local/bin/voidbr-sway-tweaks:1291
 msgid "🪟 Janelas"
 msgstr "🪟 Fenster"
 
-#: usr/bin/voidbr-sway-tweaks:1280
+#: usr/local/bin/voidbr-sway-tweaks:1292
 msgid "🧱 Barra"
 msgstr "🧱 Leiste"
 
-#: usr/bin/voidbr-sway-tweaks:1281
+#: usr/local/bin/voidbr-sway-tweaks:1293
 msgid "🎨 Aparência"
 msgstr "🎨 Erscheinungsbild"
 
-#: usr/bin/voidbr-sway-tweaks:1282
+#: usr/local/bin/voidbr-sway-tweaks:1294
 msgid "🖼️ Papel de parede"
 msgstr "🖼️ Hintergrundbild"
 
-#: usr/bin/voidbr-sway-tweaks:1283
+#: usr/local/bin/voidbr-sway-tweaks:1295
 msgid "⌨️ Teclado e touchpad"
 msgstr "⌨️ Tastatur und Touchpad"
 
-#: usr/bin/voidbr-sway-tweaks:1284
+#: usr/local/bin/voidbr-sway-tweaks:1296
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ Arbeitsflächen"
 
-#: usr/bin/voidbr-sway-tweaks:1296
+#: usr/local/bin/voidbr-sway-tweaks:1315
 msgid "🌐 Idioma e região"
 msgstr "🌐 Sprache und Region"
 
-#: usr/bin/voidbr-sway-tweaks:1301
+#: usr/local/bin/voidbr-sway-tweaks:1320
 #, python-format
 msgid "aba Idioma e região desligada: %s"
 msgstr "Reiter Sprache und Region ausgeschaltet: %s"
 
-#: usr/bin/voidbr-sway-tweaks:1314
+#: usr/local/bin/voidbr-sway-tweaks:1333
 msgid "🔐 Tela de login"
 msgstr "🔐 Anmeldebildschirm"
 
-#: usr/bin/voidbr-sway-tweaks:1320
+#: usr/local/bin/voidbr-sway-tweaks:1339
 #, python-format
 msgid "aba Tela de login desligada: %s"
 msgstr "Reiter Anmeldebildschirm deaktiviert: %s"
 
-#: usr/bin/voidbr-sway-tweaks:1330
+#: usr/local/bin/voidbr-sway-tweaks:1349
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway-Standard"
 
-#: usr/bin/voidbr-sway-tweaks:1331
+#: usr/local/bin/voidbr-sway-tweaks:1350
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "Setzt die Konfiguration auf das Original von Sway zurück (Tastenkürzel, Fenster und swaybar von Sway, nichts von VoidBR). Tastatur, Touchpad, Mauszeiger und Hintergrundbild bleiben."
 
-#: usr/bin/voidbr-sway-tweaks:1336
+#: usr/local/bin/voidbr-sway-tweaks:1355
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR-Standard"
 
-#: usr/bin/voidbr-sway-tweaks:1337
+#: usr/local/bin/voidbr-sway-tweaks:1356
 msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores Tokyo Night."
 msgstr "Zurück zum vollständigen VoidBR-Erscheinungsbild: Inselleiste, Tastenkürzel, Design und Tokyo-Night-Farben."
 
-#: usr/bin/voidbr-sway-tweaks:1342
+#: usr/local/bin/voidbr-sway-tweaks:1361
 msgid "✅ Aplicar"
 msgstr "✅ Anwenden"
 
-#: usr/bin/voidbr-sway-tweaks:1434
+#: usr/local/bin/voidbr-sway-tweaks:1462
 msgid "Bordas"
 msgstr "Rahmen"
 
-#: usr/bin/voidbr-sway-tweaks:1435
+#: usr/local/bin/voidbr-sway-tweaks:1463
 msgid "Estilo da borda"
 msgstr "Rahmenstil"
 
-#: usr/bin/voidbr-sway-tweaks:1436
+#: usr/local/bin/voidbr-sway-tweaks:1464
 msgid "Com barra de título mostra o nome da janela em cima dela."
 msgstr "Mit Titelleiste steht der Fenstername darüber."
 
-#: usr/bin/voidbr-sway-tweaks:1437
+#: usr/local/bin/voidbr-sway-tweaks:1465
 msgid "Espessura da borda"
 msgstr "Rahmenbreite"
 
-#: usr/bin/voidbr-sway-tweaks:1439
+#: usr/local/bin/voidbr-sway-tweaks:1467
 msgid "Cor da janela em foco"
 msgstr "Farbe des aktiven Fensters"
 
-#: usr/bin/voidbr-sway-tweaks:1440
+#: usr/local/bin/voidbr-sway-tweaks:1468
 msgid "Esconder a borda com uma janela só"
 msgstr "Rahmen bei nur einem Fenster ausblenden"
 
-#: usr/bin/voidbr-sway-tweaks:1441
+#: usr/local/bin/voidbr-sway-tweaks:1469
 msgid "Sem borda quando a janela ocupa a área sozinha."
 msgstr "Kein Rahmen, wenn das Fenster allein auf der Fläche ist."
 
-#: usr/bin/voidbr-sway-tweaks:1442
+#: usr/local/bin/voidbr-sway-tweaks:1470
 msgid "Espaços entre as janelas"
 msgstr "Abstände zwischen Fenstern"
 
-#: usr/bin/voidbr-sway-tweaks:1443
+#: usr/local/bin/voidbr-sway-tweaks:1471
 msgid "Entre as janelas"
 msgstr "Zwischen den Fenstern"
 
-#: usr/bin/voidbr-sway-tweaks:1444
+#: usr/local/bin/voidbr-sway-tweaks:1472
 msgid "Até a borda da tela"
 msgstr "Bis zum Bildschirmrand"
 
-#: usr/bin/voidbr-sway-tweaks:1445
+#: usr/local/bin/voidbr-sway-tweaks:1473
 msgid "Somado ao espaço entre as janelas."
 msgstr "Kommt zum Abstand zwischen den Fenstern hinzu."
 
-#: usr/bin/voidbr-sway-tweaks:1446
+#: usr/local/bin/voidbr-sway-tweaks:1474
 msgid "Sem espaço com uma janela só"
 msgstr "Keine Abstände bei nur einem Fenster"
 
-#: usr/bin/voidbr-sway-tweaks:1447
+#: usr/local/bin/voidbr-sway-tweaks:1475
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "Ein einzelnes Fenster füllt den ganzen Bildschirm."
 
-#: usr/bin/voidbr-sway-tweaks:1448
+#: usr/local/bin/voidbr-sway-tweaks:1476
 msgid "Fonte do título"
 msgstr "Titelschrift"
 
-#: usr/bin/voidbr-sway-tweaks:1450 usr/bin/voidbr-sway-tweaks:1502
+#: usr/local/bin/voidbr-sway-tweaks:1478 usr/local/bin/voidbr-sway-tweaks:1530
 msgid "Fonte"
 msgstr "Schrift"
 
-#: usr/bin/voidbr-sway-tweaks:1451 usr/bin/voidbr-sway-tweaks:1494 usr/bin/voidbr-sway-tweaks:1503
+#: usr/local/bin/voidbr-sway-tweaks:1479 usr/local/bin/voidbr-sway-tweaks:1522 usr/local/bin/voidbr-sway-tweaks:1531
 msgid "Tamanho"
 msgstr "Größe"
 
-#: usr/bin/voidbr-sway-tweaks:1452
+#: usr/local/bin/voidbr-sway-tweaks:1480
 msgid "Comportamento"
 msgstr "Verhalten"
 
-#: usr/bin/voidbr-sway-tweaks:1453
+#: usr/local/bin/voidbr-sway-tweaks:1481
 msgid "Layout das áreas novas"
 msgstr "Layout neuer Arbeitsflächen"
 
-#: usr/bin/voidbr-sway-tweaks:1454
+#: usr/local/bin/voidbr-sway-tweaks:1482
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "Wie sich Fenster auf einer neuen Arbeitsfläche anordnen. Super+Q (Reiter), Super+S (gestapelt) und Super+E wechseln sofort."
 
-#: usr/bin/voidbr-sway-tweaks:1456
+#: usr/local/bin/voidbr-sway-tweaks:1484
 msgid "Foco segue o mouse"
 msgstr "Fokus folgt der Maus"
 
-#: usr/bin/voidbr-sway-tweaks:1457
+#: usr/local/bin/voidbr-sway-tweaks:1485
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "Das Fenster unter der Maus bekommt die Tastatur, ohne Klick."
 
-#: usr/bin/voidbr-sway-tweaks:1461
+#: usr/local/bin/voidbr-sway-tweaks:1489
 msgid "Estilo"
 msgstr "Stil"
 
-#: usr/bin/voidbr-sway-tweaks:1462
+#: usr/local/bin/voidbr-sway-tweaks:1490
 msgid "Estilo da barra"
 msgstr "Leistenstil"
 
-#: usr/bin/voidbr-sway-tweaks:1463
+#: usr/local/bin/voidbr-sway-tweaks:1491
 msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
 msgstr "VoidBR-Insel: schwebt mit Abstand zum Rand, mit abgerundeten Ecken."
 
-#: usr/bin/voidbr-sway-tweaks:1465
+#: usr/local/bin/voidbr-sway-tweaks:1493
 msgid "Opacidade do fundo"
 msgstr "Deckkraft des Hintergrunds"
 
-#: usr/bin/voidbr-sway-tweaks:1466
+#: usr/local/bin/voidbr-sway-tweaks:1494
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100 % ist ein deckender Hintergrund; weniger lässt das Hintergrundbild durchscheinen."
 
-#: usr/bin/voidbr-sway-tweaks:1468
+#: usr/local/bin/voidbr-sway-tweaks:1496
 msgid "Posição e tamanho"
 msgstr "Position und Größe"
 
-#: usr/bin/voidbr-sway-tweaks:1469
+#: usr/local/bin/voidbr-sway-tweaks:1497
 msgid "Posição na tela"
 msgstr "Position auf dem Bildschirm"
 
-#: usr/bin/voidbr-sway-tweaks:1470
+#: usr/local/bin/voidbr-sway-tweaks:1498
 msgid "Altura"
 msgstr "Höhe"
 
-#: usr/bin/voidbr-sway-tweaks:1471
+#: usr/local/bin/voidbr-sway-tweaks:1499
 msgid "Módulos"
 msgstr "Module"
 
-#: usr/bin/voidbr-sway-tweaks:1475
+#: usr/local/bin/voidbr-sway-tweaks:1503
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "Der VoidBR-Knopf, die Arbeitsflächen, der Knopf dieser App und der Ausschaltknopf bleiben immer in der Leiste."
 
-#: usr/bin/voidbr-sway-tweaks:1480
+#: usr/local/bin/voidbr-sway-tweaks:1508
 msgid "Tema dos aplicativos"
 msgstr "Anwendungsdesign"
 
-#: usr/bin/voidbr-sway-tweaks:1482
+#: usr/local/bin/voidbr-sway-tweaks:1510
 msgid "Tema GTK"
 msgstr "GTK-Design"
 
-#: usr/bin/voidbr-sway-tweaks:1483
+#: usr/local/bin/voidbr-sway-tweaks:1511
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "Erscheinungsbild der GTK-Apps (Thunar, Firefox, diese App…). Gilt über xsettingsd auch für X11-Apps und erscheint in nwg-look."
 
-#: usr/bin/voidbr-sway-tweaks:1485
+#: usr/local/bin/voidbr-sway-tweaks:1513
 msgid "Preferir modo escuro"
 msgstr "Dunklen Modus bevorzugen"
 
-#: usr/bin/voidbr-sway-tweaks:1486
+#: usr/local/bin/voidbr-sway-tweaks:1514
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "Apps, die dem System folgen (Firefox…), öffnen sich dunkel."
 
-#: usr/bin/voidbr-sway-tweaks:1488
+#: usr/local/bin/voidbr-sway-tweaks:1516
 msgid "Ícones"
 msgstr "Symbole"
 
-#: usr/bin/voidbr-sway-tweaks:1489
+#: usr/local/bin/voidbr-sway-tweaks:1517
 msgid "Cursor"
 msgstr "Mauszeiger"
 
-#: usr/bin/voidbr-sway-tweaks:1491
+#: usr/local/bin/voidbr-sway-tweaks:1519
 msgid "Tema do cursor"
 msgstr "Mauszeiger-Design"
 
-#: usr/bin/voidbr-sway-tweaks:1492
+#: usr/local/bin/voidbr-sway-tweaks:1520
 msgid "Tamanho do cursor"
 msgstr "Mauszeigergröße"
 
-#: usr/bin/voidbr-sway-tweaks:1493
+#: usr/local/bin/voidbr-sway-tweaks:1521
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "In bereits geöffneten Apps ändert sich der Mauszeiger bei der nächsten Anmeldung."
 
-#: usr/bin/voidbr-sway-tweaks:1495
+#: usr/local/bin/voidbr-sway-tweaks:1523
 msgid "Escala da interface"
 msgstr "Skalierung der Oberfläche"
 
-#: usr/bin/voidbr-sway-tweaks:1496
+#: usr/local/bin/voidbr-sway-tweaks:1524
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "Vergrößert alles auf dem Bildschirm: Fenster, Leiste, Texte und Mauszeiger (nützlich bei hochauflösenden Bildschirmen). Gilt für alle Bildschirme. Außerhalb von 100 % und 200 % können ältere Apps (X11) etwas unscharf aussehen."
 
-#: usr/bin/voidbr-sway-tweaks:1500
+#: usr/local/bin/voidbr-sway-tweaks:1528
 msgid "Fonte da interface"
 msgstr "Oberflächenschrift"
 
-#: usr/bin/voidbr-sway-tweaks:1507
+#: usr/local/bin/voidbr-sway-tweaks:1535
 msgid "Papel de parede"
 msgstr "Hintergrundbild"
 
-#: usr/bin/voidbr-sway-tweaks:1509
+#: usr/local/bin/voidbr-sway-tweaks:1537
 msgid "Imagem"
 msgstr "Bild"
 
-#: usr/bin/voidbr-sway-tweaks:1510
+#: usr/local/bin/voidbr-sway-tweaks:1538
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "Bilder aus voidbr-wallpapers und ~/.local/share/backgrounds."
 
-#: usr/bin/voidbr-sway-tweaks:1512
+#: usr/local/bin/voidbr-sway-tweaks:1540
 msgid "📂 Escolher outra imagem…"
 msgstr "📂 Anderes Bild wählen…"
 
-#: usr/bin/voidbr-sway-tweaks:1516
+#: usr/local/bin/voidbr-sway-tweaks:1544
 msgid "Ajuste na tela"
 msgstr "Anpassung an den Bildschirm"
 
-#: usr/bin/voidbr-sway-tweaks:1517
+#: usr/local/bin/voidbr-sway-tweaks:1545
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "Wie das Bild den Bildschirm füllt, wenn die Größe nicht passt."
 
-#: usr/bin/voidbr-sway-tweaks:1518
+#: usr/local/bin/voidbr-sway-tweaks:1546
 msgid "Vale para todas as áreas de trabalho e todos os monitores."
 msgstr "Gilt für alle Arbeitsflächen und alle Bildschirme."
 
-#: usr/bin/voidbr-sway-tweaks:1522
+#: usr/local/bin/voidbr-sway-tweaks:1550
 msgid "Teclado"
 msgstr "Tastatur"
 
-#: usr/bin/voidbr-sway-tweaks:1523
+#: usr/local/bin/voidbr-sway-tweaks:1551
 msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
 msgstr "ℹ️ Die Tastaturbelegung ist die des Systems, dieselbe wie im Terminal und auf dem Anmeldebildschirm: Ändern im Reiter 🌐 Sprache und Region."
 
-#: usr/bin/voidbr-sway-tweaks:1525
+#: usr/local/bin/voidbr-sway-tweaks:1553
 msgid "Num Lock ligado ao entrar"
 msgstr "Num-Taste bei der Anmeldung an"
 
-#: usr/bin/voidbr-sway-tweaks:1525
+#: usr/local/bin/voidbr-sway-tweaks:1553
 msgid "Vale no próximo login."
 msgstr "Gilt ab der nächsten Anmeldung."
 
-#: usr/bin/voidbr-sway-tweaks:1526
+#: usr/local/bin/voidbr-sway-tweaks:1554
 msgid "Velocidade de repetição"
 msgstr "Wiederholrate"
 
-#: usr/bin/voidbr-sway-tweaks:1527
+#: usr/local/bin/voidbr-sway-tweaks:1555
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "Wie oft pro Sekunde eine gehaltene Taste wiederholt wird."
 
-#: usr/bin/voidbr-sway-tweaks:1528
+#: usr/local/bin/voidbr-sway-tweaks:1556
 msgid "Espera antes de repetir"
 msgstr "Verzögerung vor der Wiederholung"
 
-#: usr/bin/voidbr-sway-tweaks:1529
+#: usr/local/bin/voidbr-sway-tweaks:1557
 msgid "Touchpad"
 msgstr "Touchpad"
 
-#: usr/bin/voidbr-sway-tweaks:1530
+#: usr/local/bin/voidbr-sway-tweaks:1558
 msgid "Toque para clicar"
 msgstr "Antippen zum Klicken"
 
-#: usr/bin/voidbr-sway-tweaks:1531
+#: usr/local/bin/voidbr-sway-tweaks:1559
 msgid "Rolagem natural"
 msgstr "Natürliches Scrollen"
 
-#: usr/bin/voidbr-sway-tweaks:1532
+#: usr/local/bin/voidbr-sway-tweaks:1560
 msgid "O conteúdo acompanha os dedos, como no celular."
 msgstr "Der Inhalt folgt den Fingern, wie beim Handy."
 
-#: usr/bin/voidbr-sway-tweaks:1533
+#: usr/local/bin/voidbr-sway-tweaks:1561
 msgid "Desligar enquanto digita"
 msgstr "Beim Tippen deaktivieren"
 
-#: usr/bin/voidbr-sway-tweaks:1534
+#: usr/local/bin/voidbr-sway-tweaks:1562
 msgid "Evita clique sem querer com a palma da mão."
 msgstr "Verhindert versehentliche Klicks mit dem Handballen."
 
-#: usr/bin/voidbr-sway-tweaks:1535
+#: usr/local/bin/voidbr-sway-tweaks:1563
 msgid "Velocidade do ponteiro"
 msgstr "Zeigergeschwindigkeit"
 
-#: usr/bin/voidbr-sway-tweaks:1536
+#: usr/local/bin/voidbr-sway-tweaks:1564
 msgid "0 é o padrão."
 msgstr "0 ist der Standard."
 
-#: usr/bin/voidbr-sway-tweaks:1540
+#: usr/local/bin/voidbr-sway-tweaks:1568
 msgid "Áreas de trabalho"
 msgstr "Arbeitsflächen"
 
-#: usr/bin/voidbr-sway-tweaks:1541
+#: usr/local/bin/voidbr-sway-tweaks:1569
 msgid "Sempre na barra"
 msgstr "Immer in der Leiste"
 
-#: usr/bin/voidbr-sway-tweaks:1542
+#: usr/local/bin/voidbr-sway-tweaks:1570
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "Wie viele Arbeitsflächen fest in der Leiste stehen, auch leer. Die anderen erscheinen bei Benutzung."
 
-#: usr/bin/voidbr-sway-tweaks:1544
+#: usr/local/bin/voidbr-sway-tweaks:1572
 msgid "Nomes"
 msgstr "Namen"
 
-#: usr/bin/voidbr-sway-tweaks:1544
+#: usr/local/bin/voidbr-sway-tweaks:1572
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "Durch Komma getrennt, in der Reihenfolge. Fehlende behalten nur die Nummer. Z. B.: Web, Code, Chat"
 
-#: usr/bin/voidbr-sway-tweaks:1546
+#: usr/local/bin/voidbr-sway-tweaks:1574
 msgid "Web, Código, Chat"
 msgstr "Web, Code, Chat"
 
-#: usr/bin/voidbr-sway-tweaks:1547
+#: usr/local/bin/voidbr-sway-tweaks:1575
 msgid "Na barra mostrar"
 msgstr "In der Leiste anzeigen"
 
-#: usr/bin/voidbr-sway-tweaks:1548
+#: usr/local/bin/voidbr-sway-tweaks:1576
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 wechselt zur Arbeitsfläche; Super+Umschalt+1…0 nimmt das Fenster mit. Die Tastenkürzel folgen den Namen."
 
-#: usr/bin/voidbr-sway-tweaks:1644
+#: usr/local/bin/voidbr-sway-tweaks:1672
 msgid "✔ Configuração atual carregada."
 msgstr "✔ Aktuelle Konfiguration geladen."
 
-#: usr/bin/voidbr-sway-tweaks:1645
+#: usr/local/bin/voidbr-sway-tweaks:1673
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway läuft nicht: Änderungen gelten ab der nächsten Anmeldung."
 
-#: usr/bin/voidbr-sway-tweaks:1680
+#: usr/local/bin/voidbr-sway-tweaks:1715
 msgid "ℹ️ Nada mudou."
 msgstr "ℹ️ Nichts geändert."
 
-#: usr/bin/voidbr-sway-tweaks:1683
+#: usr/local/bin/voidbr-sway-tweaks:1718
 #, python-format
 msgid "✅ Aplicado: %s. As janelas continuam abertas."
 msgstr "✅ Übernommen: %s. Die Fenster bleiben offen."
 
-#: usr/bin/voidbr-sway-tweaks:1688
+#: usr/local/bin/voidbr-sway-tweaks:1723
 msgid "Restaurar o padrão VoidBR?"
 msgstr "VoidBR-Standard wiederherstellen?"
 
-#: usr/bin/voidbr-sway-tweaks:1689
+#: usr/local/bin/voidbr-sway-tweaks:1724
 msgid "Atalhos, janelas, teclado, barra, tema, cursor, fonte e papel de parede voltam ao padrão do VoidBR."
 msgstr "Tastenkürzel, Fenster, Tastatur, Leiste, Design, Mauszeiger, Schrift und Hintergrundbild kehren zum VoidBR-Standard zurück."
 
-#: usr/bin/voidbr-sway-tweaks:1692
+#: usr/local/bin/voidbr-sway-tweaks:1727
 msgid "Restaurar o padrão do Sway?"
 msgstr "Sway-Standard wiederherstellen?"
 
-#: usr/bin/voidbr-sway-tweaks:1693
+#: usr/local/bin/voidbr-sway-tweaks:1728
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "Die Konfiguration kehrt zum Original von Sway zurück: Tastenkürzel, Fenster und swaybar von Sway, ohne die von VoidBR. Tastatur, Touchpad, Mauszeiger und Hintergrundbild bleiben."
 
-#: usr/bin/voidbr-sway-tweaks:1696
+#: usr/local/bin/voidbr-sway-tweaks:1731
 #, python-format
 msgid "A configuração atual fica guardada em %s."
 msgstr "Die aktuelle Konfiguration wird in %s gesichert."
 
-#: usr/bin/voidbr-sway-tweaks:1697
+#: usr/local/bin/voidbr-sway-tweaks:1732
 msgid "Cancelar"
 msgstr "Abbrechen"
 
-#: usr/bin/voidbr-sway-tweaks:1697
+#: usr/local/bin/voidbr-sway-tweaks:1732
 msgid "Restaurar"
 msgstr "Wiederherstellen"
 
-#: usr/bin/voidbr-sway-tweaks:1724
+#: usr/local/bin/voidbr-sway-tweaks:1766
 #, python-format
 msgid "✅ Padrão %s restaurado. Backup em %s."
 msgstr "✅ %s-Standard wiederhergestellt. Sicherung in %s."
 
-#: usr/bin/voidbr-sway-tweaks:1728
+#: usr/local/bin/voidbr-sway-tweaks:1770
 msgid "Imagem do papel de parede"
 msgstr "Hintergrundbild"
 
-#: usr/bin/voidbr-sway-tweaks:1730
+#: usr/local/bin/voidbr-sway-tweaks:1772
 msgid "Imagens"
 msgstr "Bilder"
 
-#: usr/bin/voidbr-sway-tweaks:1792
+#: usr/local/bin/voidbr-sway-tweaks:1795
+#, python-format
+msgid "⚠️ Arquivo não encontrado: %s"
+msgstr "⚠️ Datei nicht gefunden: %s"
+
+#: usr/local/bin/voidbr-sway-tweaks:1799
+#, python-format
+msgid "📝 Abrindo %s"
+msgstr "📝 %s wird geöffnet"
+
+#: usr/local/bin/voidbr-sway-tweaks:1844
 msgid ""
 "Ajustes do Sway do VoidBR:\n"
 "janelas, barra em ilha, aparência,\n"
@@ -694,7 +704,7 @@ msgstr ""
 "Fenster, Inselleiste, Erscheinungsbild,\n"
 "Hintergrundbild, Tastatur und Arbeitsflächen."
 
-#: usr/bin/voidbr-sway-tweaks:1821
+#: usr/local/bin/voidbr-sway-tweaks:1873
 msgid ""
 "Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
@@ -702,7 +712,7 @@ msgstr ""
 "Aufruf: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
-#: usr/bin/voidbr-sway-tweaks:1826
+#: usr/local/bin/voidbr-sway-tweaks:1878
 #, python-format
 msgid "Padrão restaurado. Backup em %s"
 msgstr "Standard wiederhergestellt. Sicherung in %s"

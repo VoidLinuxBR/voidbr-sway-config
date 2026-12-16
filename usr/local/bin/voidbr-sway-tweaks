@@ -3,7 +3,7 @@
 #
 #   voidbr-sway-tweaks
 #   Created: seg 23 nov 2026 01:21:24 -04
-#   Updated: ter 15 dez 2026 12:54:18 -04
+#   Updated: qua 16 dez 2026 07:24:55 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -52,6 +52,9 @@
 #     barra de status.
 #     Os botões de padrão marcam o modo antes de restaurar (ao sair do modo
 #     Usuário, a configuração dele é guardada).
+#   - v1.9 (2026-12-16): Menu: "📝 Editar o config do Sway" abre o arquivo de
+#     configuração no editor; sai o "🗂️ Abrir os backups do app" (o botão
+#     "🗂️ Perfis" já mostra e restaura os backups).
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -128,7 +131,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.8"
+VERSAO = "1.9"
 APP_ID = "org.voidbr.SwayTweaks"
 
 HOME = os.path.expanduser("~")
@@ -1248,14 +1251,14 @@ class JanelaTweaks(Gtk.ApplicationWindow):
 
         menu = Gio.Menu()
         menu.append(_("📂 Abrir a pasta de configuração do Sway"), "win.pasta")
-        menu.append(_("🗂️ Abrir os backups do app"), "win.backups")
+        menu.append(_("📝 Editar o config do Sway"), "win.editar")
         menu.append(_("ℹ️ Sobre / Créditos"), "win.sobre")
         bmenu = Gtk.MenuButton(icon_name="open-menu-symbolic")
         bmenu.set_menu_model(menu)
         cab.pack_end(bmenu)
         for nome, cb in (("sobre", self.ao_clicar_sobre),
                          ("pasta", lambda *_a: self.abrir_pasta(SWAY_DIR)),
-                         ("backups", lambda *_a: self.abrir_pasta(BACKUP_DIR)),
+                         ("editar", lambda *_a: self.editar_config(SWAY_CONF)),
                          ("fonte_mais", lambda *_a: self.mudar_fonte(1)),
                          ("fonte_menos", lambda *_a: self.mudar_fonte(-1)),
                          ("fonte_normal", lambda *_a: self.mudar_fonte(0))):
@@ -1786,6 +1789,16 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             if caminho:
                 _escolha(self.w_papel, self.op_papel, caminho)
         dlg.open(self, None, fim)
+
+    def editar_config(self, arquivo):
+        if not os.path.isfile(arquivo):
+            self.status(_("⚠️ Arquivo não encontrado: %s") % arquivo)
+            return
+        try:
+            em_segundo_plano(["xdg-open", arquivo])
+            self.status(_("📝 Abrindo %s") % arquivo)
+        except OSError:
+            self.status(f"ℹ️ {arquivo}")
 
     def abrir_pasta(self, pasta):
         os.makedirs(pasta, exist_ok=True)
